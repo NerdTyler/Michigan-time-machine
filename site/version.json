@@ -1,0 +1,15 @@
+{
+ "version": "0.3.0",
+ "name": "Michigan Time Machine",
+ "notes": "Delton/Prairieville/Banfield/Plainwell + Kalamazoo County + Battle Creek + Port Huron in proper place; statewide eventually",
+ "builds": {
+  "web": {
+   "url": "https://argutus.party/games/michigan-time-machine/"
+  },
+  "zip": {
+   "url": "https://argutus.party/games/michigan-time-machine/download/michigan-time-machine-0.3.0.zip",
+   "size": 323217304,
+   "sha256": "67b3633591111f4c495635ed88a2f258b3a469b1ed6b07113eb5401c504c525c"
+  }
+ }
+}

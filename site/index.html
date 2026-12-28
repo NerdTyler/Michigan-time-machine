@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Michigan Time Machine — Delton · Kalamazoo County · Battle Creek · Port Huron</title>
+<meta name="description" content="Walkable 1:1 Michigan Time Machine. Delton, Prairieville, Banfield, Plainwell, Kalamazoo County and Battle Creek, with Port Huron in its proper place. Statewide eventually, region by region.">
+<style>
+ html,body{margin:0;height:100%;overflow:hidden;background:#0b1620;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#eef4f8}
+ #c{position:fixed;inset:0;display:block;touch-action:none}
+ .panel{position:fixed;background:rgba(8,20,30,.84);border:1px solid rgba(140,190,220,.35);border-radius:12px;backdrop-filter:blur(6px);padding:10px 12px;z-index:5}
+ #hud{top:calc(10px + env(safe-area-inset-top));left:calc(10px + env(safe-area-inset-left));max-width:min(440px,94vw)}
+ #hud h1{font-size:19px;margin:0 0 2px;letter-spacing:.4px;display:flex;align-items:center;gap:8px}
+ #hud .sub{font-size:12px;opacity:.85;line-height:1.35}
+ #hudtoggle{display:none;margin-left:auto;min-width:44px;min-height:44px}
+ #searchrow{display:flex;gap:6px;margin-top:8px}
+ #q{flex:1;min-width:0;padding:10px;border-radius:8px;border:1px solid #3d647f;background:#0d2233;color:#fff;font-size:16px;min-height:44px;box-sizing:border-box}
+ button{padding:8px 11px;border-radius:8px;border:1px solid #3d647f;background:#14344c;color:#eef4f8;cursor:pointer;font-size:13px;min-height:36px}
+ button:hover{background:#1b4565} button.on{background:#2a6ea3}
+ a.dlbtn{display:inline-flex;align-items:center;gap:6px;padding:8px 11px;border-radius:8px;border:1px solid #3d647f;background:#14344c;color:#eef4f8;text-decoration:none;font-size:13px;min-height:36px;box-sizing:border-box;white-space:nowrap}
+ a.dlbtn:hover{background:#1b4565}
+ a.dlbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+ button svg{width:20px;height:20px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+ #results{margin-top:6px;max-height:38vh;overflow:auto}
+ #results div{padding:9px 8px;border-radius:7px;cursor:pointer;font-size:14px;min-height:24px}
+ #results div:hover{background:#1b4565} #results small{opacity:.7}
+ #chips{margin-top:8px;display:flex;flex-wrap:wrap;gap:5px}
+ #chips button{font-size:12px;padding:6px 9px;white-space:nowrap}
+ #bar{left:10px;bottom:10px;font-size:12.5px;line-height:1.5;max-width:min(580px,94vw);padding-right:52px}
+ #bar b{color:#9fd3f2}
+ #barhide{position:absolute;top:8px;right:8px;min-width:36px;min-height:36px;padding:6px}
+ #barshow{display:none;position:fixed;left:calc(10px + env(safe-area-inset-left));bottom:calc(10px + env(safe-area-inset-bottom));z-index:6;min-width:44px;min-height:44px;padding:8px;background:rgba(8,20,30,.84);backdrop-filter:blur(6px)}
+ body.barhidden #bar{display:none}
+ body.barhidden #barshow{display:block}
+ #sliders{right:10px;bottom:10px;font-size:12.5px;width:min(290px,86vw);max-height:72vh;overflow:auto}
+ #sliders label{display:flex;justify-content:space-between;align-items:center;margin-top:6px;gap:8px}
+ #sliders input[type=range]{width:100%;min-height:32px}
+ #where{top:calc(10px + env(safe-area-inset-top));right:calc(10px + env(safe-area-inset-right));text-align:right;font-size:13px;max-width:46vw}
+ #compass{font-size:20px;font-weight:700;color:#9fd3f2}
+ #perf{opacity:.75;font-size:11px}
+ .lbl{position:fixed;transform:translate(-50%,-100%);pointer-events:none;z-index:3;
+   font-size:12px;font-weight:600;text-shadow:0 1px 3px #000,0 0 8px rgba(0,0,0,.7);white-space:nowrap;color:#fff}
+ .lbl.street{font-size:11px;font-weight:500;color:#cfe8f7;opacity:.92}
+ #loading{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:#0b1620;z-index:20;font-size:16px;text-align:center;padding:20px}
+ #loading .big{font-size:26px;font-weight:700}
+ #loadbar{width:min(420px,84vw);height:10px;border:1px solid #3d647f;border-radius:6px;overflow:hidden}
+ #loadfill{height:100%;width:0%;background:#2a6ea3;transition:width .2s}
+ #touchui{display:none}
+ #joy{position:fixed;left:calc(18px + env(safe-area-inset-left));bottom:calc(96px + env(safe-area-inset-bottom));width:124px;height:124px;border-radius:50%;border:2px solid rgba(160,210,240,.55);background:rgba(10,30,45,.35);z-index:7;touch-action:none}
+ #joyknob{position:absolute;left:50%;top:50%;width:54px;height:54px;border-radius:50%;background:rgba(42,110,163,.75);transform:translate(-50%,-50%)}
+ #touchbtns{position:fixed;right:calc(14px + env(safe-area-inset-right));bottom:calc(96px + env(safe-area-inset-bottom));z-index:7;display:flex;flex-direction:column;gap:8px}
+ #touchbtns button{width:56px;height:56px;border-radius:50%;padding:0}
+ #slidertoggle{display:none;position:fixed;right:calc(14px + env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:8;min-width:56px;min-height:48px}
+ a{color:#9fd3f2}
+ #dlpanel{position:fixed;inset:0;z-index:30;display:none;align-items:center;justify-content:center;background:rgba(4,12,20,.72);padding:16px;box-sizing:border-box}
+ #dlpanel.open{display:flex}
+ #dlcard{background:#0d2233;border:1px solid #3d647f;border-radius:14px;max-width:640px;width:100%;max-height:92vh;overflow:auto;padding:18px;box-sizing:border-box}
+ #dlcard h2{margin:0 0 4px;font-size:20px} #dlcard h3{margin:16px 0 4px;font-size:15px;color:#9fd3f2}
+ #dlcard p{margin:4px 0 8px;font-size:13.5px;line-height:1.5;opacity:.92}
+ #dlcard code{background:#081826;padding:2px 6px;border-radius:5px;font-size:12.5px;word-break:break-all}
+ #dlcard .row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+ #dlclose{float:right}
+ @media (pointer:coarse), (max-width:700px), (max-height:500px){
+  #attr2{display:block !important}
+  #touchui{display:block} #bar{display:none} #barshow{display:none !important}
+  #hud{max-width:calc(100vw - 20px);width:calc(100vw - 20px);box-sizing:border-box}
+  #hud h1{font-size:16px} #hud .sub{display:none}
+  #hudtoggle{display:block}
+  #hud.collapsed #chips,#hud.collapsed #results{display:none}
+  #chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+  #chips button{min-height:44px}
+  #where{top:auto;bottom:calc(18px + env(safe-area-inset-bottom));left:calc(10px + env(safe-area-inset-left));right:auto;text-align:left;max-width:52vw;padding:6px 9px;font-size:12px}
+  #compass{font-size:16px;display:inline;margin-right:6px}
+  #sliders{display:none;left:10px;right:10px;width:auto;bottom:calc(74px + env(safe-area-inset-bottom));max-height:46vh}
+  #sliders.open{display:block}
+  #slidertoggle{display:block}
+ }
+ @media (pointer:coarse), (max-width:700px){
+  button,a.dlbtn{min-height:44px}
+  #results div{min-height:44px;display:flex;align-items:center;box-sizing:border-box}
+  #sliders input[type=range]{min-height:44px}
+  #sliders input[type=checkbox]{width:24px;height:24px;flex:0 0 auto}
+  #sliders summary{min-height:44px;display:flex;align-items:center}
+  #barhide{min-width:44px;min-height:44px}
+  #joy{bottom:calc(150px + env(safe-area-inset-bottom))}
+  #touchbtns{bottom:calc(150px + env(safe-area-inset-bottom))}
+  #where{bottom:calc(76px + env(safe-area-inset-bottom))}
+  #sliders{bottom:calc(76px + env(safe-area-inset-bottom));z-index:9}
+ }
+ /* Steam Deck 1280x800 (and small laptop) landscape: compact HUD, no overlap */
+ @media (orientation:landscape) and (max-width:1400px) and (max-height:900px){
+  #hud{max-width:min(400px,46vw)} #hud .sub{display:none}
+  #bar{max-width:min(520px,52vw);font-size:12px}
+  #sliders{width:min(260px,30vw);max-height:64vh}
+  #chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
+  #chips button{min-height:40px;white-space:nowrap}
+ }
+ @media (pointer:coarse) and (orientation:landscape), (max-width:900px) and (orientation:landscape){
+  #hud{width:min(430px,58vw)} #joy{bottom:calc(24px + env(safe-area-inset-bottom))}
+  #touchbtns{bottom:calc(24px + env(safe-area-inset-bottom));flex-direction:row}
+  #where{display:none}
+  #slidertoggle{top:calc(10px + env(safe-area-inset-top));bottom:auto}
+ }
+
+ /* Michigan-specific sections, styled as Port Huron panels */
+ .region{display:flex;justify-content:space-between;gap:8px;padding:8px;border:1px solid rgba(140,190,220,.25);border-radius:8px;margin-top:6px;font-size:12.5px}
+ .region small{opacity:.75;display:block}
+ .region .townbtns{display:flex;flex-direction:column;gap:4px}
+ #sliders h3{margin:12px 0 2px;font-size:13px;color:#9fd3f2}
+ #sliders details summary{cursor:pointer;min-height:32px}
+ #status{opacity:.85;margin-top:6px}
+ body.largetext{font-size:18px}
+ body.largetext #hud h1{font-size:23px}
+ body.largetext .sub,body.largetext #bar,body.largetext #sliders,body.largetext #where{font-size:15.5px}
+ body.largetext button{font-size:15px}
+ #updatebanner{display:none;position:fixed;top:calc(10px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:15;background:rgba(8,20,30,.92);border:1px solid #3d647f;border-radius:10px;padding:8px 12px;font-size:13px;gap:8px;align-items:center}
+ #updatebanner.open{display:flex}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="loading"><div class="big">Michigan Time Machine, 1:1</div>
+ <div id="loadbar"><div id="loadfill"></div></div>
+ <div id="loadmsg">Loading real terrain, buildings, addresses and trees…</div></div>
+<div id="updatebanner"><span id="updatetext"></span><a href="https://argutus.party/games/michigan-time-machine/">Open live</a><button id="updateclose">Close</button></div>
+
+<div class="panel" id="hud">
+ <h1>Michigan Time Machine — 1:1
+  <button id="hudtoggle" aria-label="Toggle panel"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></h1>
+ <div class="sub">Delton · Prairieville · Banfield · Plainwell · Kalamazoo County · Battle Creek — walkable 1:1, era slider 1830–2026 · v0.3.0. Port Huron sits in its proper place in the statewide frame. Entirety of Michigan eventually, region by region, chunk-streamed.</div>
+ <div id="searchrow"><input id="q" placeholder="Teleport: building name, address, street, or town…" aria-label="Teleport to building by name, address, street, place or landmark" autocomplete="off"><button id="go">Go</button><button id="download" title="Get the Time Machine: browser or self-host zip"><svg viewBox="0 0 24 24"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>Download</button></div>
+ <div id="results"></div>
+ <div id="chips"></div>
+</div>
+
+<div id="dlpanel" role="dialog" aria-modal="true" aria-labelledby="dltitle">
+ <div id="dlcard">
+  <button id="dlclose" aria-label="Close download options">Close</button>
+  <h2 id="dltitle">Get the Michigan Time Machine</h2>
+  <p>Free, no account. Two ways to run it today — pick whichever fits.</p>
+  <h3>1. Play in your browser</h3>
+  <p>Nothing to install, always the latest version, phone and Steam Deck included. You are already here:</p>
+  <div class="row"><a class="dlbtn" id="dl-web" href="./">Play in browser</a></div>
+  <h3>2. Self-host zip (your own network)</h3>
+  <p>Download the zip, unzip it, and serve the folder with any static file server. To share it on your home network, run this inside the unzipped folder:</p>
+  <p><code>python -m http.server 8000 --bind 0.0.0.0</code></p>
+  <p>Then anyone on your network opens <code>http://&lt;this-computer's-address&gt;:8000/</code> in a browser. Keep it on your own network unless you mean to publish it. The copy checks for a newer version when online and banners the new zip; offline it stays silent.</p>
+  <div class="row"><a class="dlbtn" id="dl-zip" href="download/" download>Download self-host zip</a></div>
+  <h3>Standalone app</h3>
+  <p>Queued, not built yet for this map — browser and self-host are the two routes today.</p>
+  <h3>Contribute</h3>
+  <p>Academic research standards, museum-usable: primary sources, checkable citations, confidence tiers never blended.</p>
+  <div class="row"><a class="dlbtn" href="contributing.md">Contributor rules</a></div>
+  <p id="dl-ver"></p>
+ </div>
+</div>
+
+<div class="panel" id="where"><div id="compass">N</div><div id="near">Delton</div><div id="coords"></div><div id="perf"></div></div>
+
+<div class="panel" id="bar">
+ <button id="barhide" aria-label="Hide controls and attribution box" aria-expanded="true" title="Hide this box (H)"><svg viewBox="0 0 24 24"><path d="M4 9l8 8 8-8"/></svg></button>
+ <b>Click</b> to look · <b>W A S D</b> walk · <b>Shift</b> fast · <b>F</b> fly/walk · <b>Space/C</b> up/down (fly) · <b>wheel</b> speed · <b>Esc</b> release · <b>H</b> hide box · <b>T</b> trees/bushes on/off · <b>Touch</b> joystick + drag look, pinch zoom · <b>Gamepad/Deck</b> sticks move/look, A first search result, B close, X fly, Y teleport menu, LB/RB era, triggers down/up, D-pad up trees/bushes, D-pad left aerial · <button id="share">Copy view link</button><br>
+ <span id="attr">OpenStreetMap (ODbL) · Microsoft Building Footprints · USGS 3DEP · USDA NAIP aerial · Barry/Allegan county address points · U.S. Census TIGER/Line 2026 address ranges (estimated interpolation) · Port Huron region synced from its source, never rebaked.</span>
+</div>
+<button id="barshow" aria-label="Show controls and attribution box" aria-expanded="false" title="Show controls and attribution (H)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></button>
+
+<div class="panel" id="sliders">
+ <label><span>Era (year built)</span><b id="eraval">2026</b></label>
+ <input type="range" id="era" min="1830" max="2026" step="1" value="2026">
+ <div id="eranote" style="opacity:.85"></div>
+ <label><span>Time of day</span><b id="todval">10:00</b></label>
+ <input type="range" id="tod" min="0" max="24" step="0.1" value="10">
+ <label><span><input type="checkbox" id="dayauto"> Day cycle</span><button id="flybtn">Fly: off</button></label>
+ <label><span><svg viewBox="0 0 24 24" style="width:18px;height:18px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2"><path d="M12 3l5 7h-3l4 6H6l4-6H7zM12 16v5"/></svg> <input type="checkbox" id="vegOn" checked> Trees &amp; bushes</span><b>T</b></label>
+ <label><span><input type="checkbox" id="aerialOn" checked> Aerial ground (2015+)</span><b>D-pad ←</b></label>
+ <div style="opacity:.8">Aerial is USDA NAIP, vintage sampled 2022 (centre chunk), per-chunk dates not verified, shown 2015+ only.</div>
+ <div id="status">Loading region chunks…</div>
+ <h3>Statewide frame</h3>
+ <div style="opacity:.85">Regions in proper geographic location. New regions added in slices; vector tiles and aerial chunks stream around you.</div>
+ <div class="region"><div><b>Delton + Kalamazoo County + Battle Creek</b><small>42.05–42.58°N · 85.78–85.12°W · this build (rectangle incl. neighbouring-county fringes)</small></div><div class="townbtns"><button data-town="Delton">Delton</button><button data-town="Kalamazoo">Kalamazoo</button><button data-town="Battle Creek">Battle Creek</button></div></div>
+ <div class="region"><div><b>Port Huron region</b><small>42.78–43.30°N · 82.97–82.30°W · <span id="phver">syncing…</span></small></div><a class="dlbtn" href="/PortHuron/">Walk</a></div>
+ <div class="region"><div><b>Rest of Michigan</b><small>Queued region slices — not modeled yet, honestly.</small></div></div>
+ <details><summary>About this map / estimates</summary><div id="notes" style="opacity:.85;margin-top:6px">Era model: 29 buildings have a documented year; the rest is modern mapped stock shown by a stated estimated-stock share per era (1830: 0%, 1900: 8%, 1940: 22%, 1980: 70%, 2026: 100%), not documented history. Roads, water and canopy are modern mapped geometry in every era. Landmarks carry documented/bracketed/estimated tiers in search. Kalamazoo/Calhoun address search interpolates Census TIGER ranges where county address points do not ship (estimated position). Facade and yard-tree archetypes are estimated; no listing photos or address-specific interiors ship. Interiors, traffic, weather, tours and a standalone app are queued, not built yet for this map.</div>
+ <div style="opacity:.85;margin-top:6px">Museum guide below: guided tours, exhibit labels, large text, reduced motion, about and sources. Kiosk mode: add <code>?kiosk=1</code> (attract loop + idle reset), <code>?kiosk=1&amp;lock=1</code> hides the host panels. Nothing has been sent to any museum.</div>
+ <div id="attr2" style="opacity:.75;margin-top:6px;font-size:11px">Sources: OpenStreetMap (ODbL), Microsoft Building Footprints, USGS 3DEP, USDA NAIP, Barry/Allegan county GIS, U.S. Census Bureau TIGER/Line 2026. <a href="contributing.md">Contribute</a> under academic research standards.</div></details>
+</div>
+<button id="slidertoggle" aria-label="Era and time controls"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></button>
+
+<div id="touchui">
+ <div id="joy"><div id="joyknob"></div></div>
+ <div id="touchbtns">
+  <button id="tup" aria-label="Fly up"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+  <button id="tdown" aria-label="Fly down"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button>
+  <button id="tfly" aria-label="Toggle fly"><svg viewBox="0 0 24 24"><path d="M2 12l20-7-6 16-4-6-10-3z"/></svg></button>
+  <button id="tspeed" aria-label="Speed"><svg viewBox="0 0 24 24"><path d="M4 14a8 8 0 1 1 16 0"/><path d="M12 14l4-4"/></svg></button>
+ </div>
+</div>
+<div id="labels"></div>
+
+<script src="museum.js?v=0.3.0"></script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const ORIGIN={lat:42.465,lon:-85.46};
+const TOWNS={Delton:[42.4998,-85.4081],Prairieville:[42.5048,-85.4550],Banfield:[42.4636,-85.2886],Plainwell:[42.4426,-85.6418],Kalamazoo:[42.2917,-85.5872],Portage:[42.2012,-85.5800],'Battle Creek':[42.3193,-85.1824],Richland:[42.3762,-85.4550],MCTI:[42.437,-85.585],'Gull Lake':[42.3709,-85.3867]};
+const toXZ=(lat,lon)=>[(lon-ORIGIN.lon)*82244.91,(ORIGIN.lat-lat)*111082.29]; // bake frame constants (manifest)
+const canvas=document.getElementById('c'),renderer=new THREE.WebGLRenderer({canvas,antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x9fc7e8);scene.fog=new THREE.Fog(0x9fc7e8,800,9000);
+const camera=new THREE.PerspectiveCamera(62,1,0.1,30000);
+scene.add(new THREE.HemisphereLight(0xdff2ff,0x4a6b3a,1.15));
+const sun=new THREE.DirectionalLight(0xfff2d8,2.2);sun.position.set(800,1400,400);scene.add(sun);
+const hemi=scene.children.find(o=>o.isHemisphereLight);
+function setTOD(h){todHour=h;const a=(h-6)/12*Math.PI,el=Math.sin(a),day=Math.max(0,el);
+ sun.position.set(Math.cos(a)*1600,Math.max(60,el*1600),500);sun.intensity=0.15+2.05*day;
+ sun.color.setHSL(0.11,0.55,0.55+0.25*day);if(hemi)hemi.intensity=0.35+0.8*day;
+ const sky=new THREE.Color(0x101c2c).lerp(new THREE.Color(0x9fc7e8),Math.min(1,day*1.6));
+ scene.background.copy(sky);scene.fog.color.copy(sky);
+ const hh=Math.floor(h),mm=Math.floor((h-hh)*60);
+ document.getElementById('todval').textContent=hh+':'+String(mm).padStart(2,'0')}
+const VERSION='0.3.0';
+let yaw=0,pitch=-0.08,fly=false,speedMul=1,treesOn=true,todHour=10,nearLabel='Delton',pos=new THREE.Vector3(...(()=>{const[a,b]=toXZ(...TOWNS.Delton);return[a,42,b]})());
+let year=2026,buildings=[],addresses=[],pois=[],dem=null,groundY=0,treeData=[],roads=[],waterItems=[],landmarks=[],ranges=[],aerialChunks=[],aerialOn=true,tileIndex=null;const loadedTiles=new Map();
+const ERA_CDF=[[1830,0],[1850,.01],[1880,.04],[1900,.08],[1920,.14],[1940,.22],[1960,.45],[1980,.70],[2000,.90],[2026,1]];
+const eraShare=y=>{for(let i=1;i<ERA_CDF.length;i++){const[a,fa]=ERA_CDF[i-1],[b,fb]=ERA_CDF[i];if(y<=b)return fa+(fb-fa)*(y-a)/(b-a)}return 1};
+const hashU=(x,z)=>{let h=Math.imul(Math.round(x*10),374761393)^Math.imul(Math.round(z*10),668265263);h=Math.imul(h^(h>>>13),1274126177);return((h^(h>>>16))>>>0)/4294967296};
+const stockVisible=(x,z,y)=>hashU(x,z)<eraShare(y);
+const eraNote=y=>y<1829?'Before Kalamazoo settlement (1829) and Battle Creek (1831).':y<1846?'Kalamazoo settled 1829, Battle Creek 1831; no railroad yet.':y<1877?'Michigan Central reached Kalamazoo 1846; Delton not yet named (post office 1877).':y<1895?'Delton named 1877; CK&S railroad era from 1888.':y<1903?'Postum founded in Battle Creek 1895.':y<1906?'Western Michigan University established 1903.':y<1917?'Kellogg cereal company founded in Battle Creek 1906.':y<1937?'Camp Custer opened 1917; CK&S railroad era through Delton.':y<2019?'Railroad gone NE of Delton after 1937; M-43 through town.':'M-43 rerouted 2019; old route M-343.';
+function resize(){renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()}addEventListener('resize',resize);resize();
+async function j(u){const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);return r.json()}
+function groundHeight(x,z){if(!dem)return 0;const gx=(x-dem.x0)/dem.dx,gz=(z-dem.z0)/dem.dz;const ix=Math.max(0,Math.min(dem.nx-2,Math.floor(gx))),iz=Math.max(0,Math.min(dem.nz-2,Math.floor(gz)));const fx=Math.min(1,Math.max(0,gx-ix)),fz=Math.min(1,Math.max(0,gz-iz));const h=(a,b)=>dem.h[b*dem.nx+a]||0;return h(ix,iz)*(1-fx)*(1-fz)+h(ix+1,iz)*fx*(1-fz)+h(ix,iz+1)*(1-fx)*fz+h(ix+1,iz+1)*fx*fz}
+function polyMesh(items,color,y,opacity=1){const posArr=[];for(const it of items){const p=it.p||it;if(!p||p.length<3)continue;const sh=new THREE.Shape(p.map(q=>new THREE.Vector2(q[0],q[1])));const g=new THREE.ShapeGeometry(sh);g.rotateX(Math.PI/2);const pa=g.attributes.position;const idx=g.index?g.index.array:[...Array(pa.count).keys()];for(const i of idx)posArr.push(pa.getX(i),y,-pa.getZ(i));g.dispose()}const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(posArr,3));g.computeVertexNormals();return new THREE.Mesh(g,new THREE.MeshLambertMaterial({color,transparent:opacity<1,opacity,side:THREE.DoubleSide}))}
+let buildingMesh=null;
+function buildBuildings(){if(buildingMesh){scene.remove(buildingMesh);buildingMesh.geometry.dispose()}
+ const verts=[],cols=[];const c1=new THREE.Color(0xb8a88e),c2=new THREE.Color(0x8a6f55),c3=new THREE.Color(0xa33f2e),tmp=new THREE.Color();
+ for(const b of buildings){const by=b.year||b.y||null;if(by&&by>year)continue;if(!by&&!stockVisible(b.p[0][0],b.p[0][1],year))continue;
+  const h=b.h||6,base=groundHeight(b.p[0][0],b.p[0][1]);tmp.copy(b.kind&&/school|church|civic/.test(b.kind)?c3:(by&&by<1940?c2:c1));
+  const fac=b.facade;if(fac&&fac.wall){tmp.setHex(fac.wall);if(year<1945)tmp.multiplyScalar(0.82);else if(year<1970)tmp.lerp(new THREE.Color(0xd8cfbc),0.35)}
+  const p=b.p;for(let i=0;i<p.length;i++){const a=p[i],d=p[(i+1)%p.length];
+   verts.push(a[0],base,a[1],d[0],base,d[1],d[0],base+h,d[1],a[0],base,a[1],d[0],base+h,d[1],a[0],base+h,a[1]);
+   for(let k=0;k<6;k++)cols.push(tmp.r,tmp.g,tmp.b)}
+  const sh=new THREE.Shape(p.map(q=>new THREE.Vector2(q[0],q[1])));const g=new THREE.ShapeGeometry(sh);g.rotateX(Math.PI/2);
+  const pa=g.attributes.position,idx=g.index?g.index.array:[...Array(pa.count).keys()];
+  const roofC=fac&&fac.roof?new THREE.Color(fac.roof):tmp.clone().multiplyScalar(0.55);
+  for(const i of idx){verts.push(pa.getX(i),base+h,-pa.getZ(i));cols.push(roofC.r,roofC.g,roofC.b)}g.dispose();
+  // Listing-reference facade dressing (estimated archetype): front door,
+  // windows, and porch/deck slab on the road-facing edge. Original geometry;
+  // no listing photo or address-specific exterior is reproduced.
+  if(fac&&fac.front){const[fx,fz,nx,nz,flen]=fac.front,tx=-nz,tz=nx,trim=new THREE.Color(fac.trim||0xf2eee2),glass=new THREE.Color(0x2c3e46),doorC=new THREE.Color(0x5a4030);
+   const quad=(cx,cy,cz,w,hh,col,off)=>{const x1=cx-tx*w/2+nx*off,z1=cz-tz*w/2+nz*off,x2=cx+tx*w/2+nx*off,z2=cz+tz*w/2+nz*off;
+    verts.push(x1,cy-hh/2,z1,x2,cy-hh/2,z2,x2,cy+hh/2,z2,x1,cy-hh/2,z1,x2,cy+hh/2,z2,x1,cy+hh/2,z1);
+    for(let k=0;k<6;k++)cols.push(col.r,col.g,col.b)};
+   const slab=(depth,y,col)=>{const w=Math.min(flen*0.72,9),x1=fx-tx*w/2,z1=fz-tz*w/2,x2=fx+tx*w/2,z2=fz+tz*w/2,x3=x2+nx*depth,z3=z2+nz*depth,x4=x1+nx*depth,z4=z1+nz*depth;
+    verts.push(x1,y,z1,x2,y,z2,x3,y,z3,x1,y,z1,x3,y,z3,x4,y,z4);for(let k=0;k<6;k++)cols.push(col.r,col.g,col.b)};
+   if(h>2.8&&flen>4){quad(fx,base+1.15,fz,1.0,2.3,doorC,0.08);
+    const nw=flen>11?4:flen>7?3:2;for(let i=0;i<nw;i++){const off=(i-(nw-1)/2)*(flen*0.62/Math.max(nw,1));if(Math.abs(off)<1.1)continue;
+     quad(fx+tx*off,base+Math.min(h-0.8,1.8),fz+tz*off,1.15,1.25,glass,0.08)}
+    if(fac.porch&&year>=1880)slab(1.8,base+2.55,trim);
+    if(fac.deck&&year>=1960)slab(2.6,base+0.45,new THREE.Color(0x8a6a4c))}}}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));g.setAttribute('color',new THREE.Float32BufferAttribute(cols,3));g.computeVertexNormals();
+ buildingMesh=new THREE.Mesh(g,new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide}));scene.add(buildingMesh)}
+
+let waterMesh=null;
+function buildWater(){if(waterMesh){scene.remove(waterMesh);waterMesh.geometry.dispose()}
+ waterMesh=polyMesh(waterItems,0x2e6f9e,1.2);scene.add(waterMesh)}
+let treeMesh=null;
+function buildTrees(){if(treeMesh){scene.remove(treeMesh);treeMesh.geometry.dispose();treeMesh.material.dispose()}
+ if(!treeData.length)return;
+ const inst=new THREE.InstancedMesh(new THREE.ConeGeometry(3.2,10,6),new THREE.MeshLambertMaterial({color:0xffffff}),treeData.length);
+ const m=new THREE.Matrix4(),col=new THREE.Color();
+ treeData.forEach((q,i)=>{const s=(q[2]||6)/6;m.makeScale(s,s,s);m.setPosition(q[0],groundHeight(q[0],q[1])+5*s,q[1]);inst.setMatrixAt(i,m);
+  col.setHSL(0.29+((i*37)%17)/220,0.42,0.24+((i*53)%13)/90);inst.setColorAt(i,col)});
+ inst.visible=treesOn;treeMesh=inst;scene.add(inst)}
+let roadMesh=null;
+function buildRoads(){if(roadMesh){scene.remove(roadMesh);roadMesh.geometry.dispose()}
+ const verts=[];
+ for(const rd of roads){const cls=rd.cls||'';
+  if((cls==='motorway'||cls==='motorway_link'||cls==='trunk')&&year<1961)continue; // US-131 freeway to Plainwell c.1961
+  if(cls==='railway:abandoned'&&(year<1888||year>1937))continue; // CK&S Delton era, estimated for other abandoned segments
+  const p=rd.p||rd,wd=(rd.width||6)/2;
+  for(let i=0;i<p.length-1;i++){const[a1,b1]=p[i],[a2,b2]=p[i+1];let dx=a2-a1,dz=b2-b1;const L=Math.hypot(dx,dz)||1;dx/=L;dz/=L;const nx=-dz*wd,nz=dx*wd,y1=groundHeight(a1,b1)+0.35,y2=groundHeight(a2,b2)+0.35;
+   verts.push(a1+nx,y1,b1+nz,a1-nx,y1,b1-nz,a2-nx,y2,b2-nz,a1+nx,y1,b1+nz,a2-nx,y2,b2-nz,a2+nx,y2,b2+nz)}}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));g.computeVertexNormals();
+ roadMesh=new THREE.Mesh(g,new THREE.MeshLambertMaterial({color:0x555a5e,side:THREE.DoubleSide}));scene.add(roadMesh)}
+let landmarkMesh=null;
+function buildLandmarks(){if(landmarkMesh){scene.remove(landmarkMesh);landmarkMesh.geometry.dispose()}
+ const verts=[],cols=[],tmp=new THREE.Color();
+ const quad=(a,b,c,d,col)=>{verts.push(a[0],a[1],a[2],b[0],b[1],b[2],c[0],c[1],c[2],a[0],a[1],a[2],c[0],c[1],c[2],d[0],d[1],d[2]);for(let k=0;k<6;k++)cols.push(col.r,col.g,col.b)};
+ for(const lm of landmarks){
+  if(lm.year_from&&lm.confidence!=='estimated'&&year<lm.year_from)continue;
+  if(!lm.year_from&&!stockVisible(lm.x,lm.z,year))continue;
+  const p=lm.p,h=lm.h||7,base=groundHeight(lm.x,lm.z);tmp.setHex(lm.wall||0xb8a888);
+  const roofC=tmp.clone().multiplyScalar(0.55);
+  for(let i=0;i<p.length;i++){const a=p[i],d=p[(i+1)%p.length];
+   quad([a[0],base,a[1]],[d[0],base,d[1]],[d[0],base+h,d[1]],[a[0],base+h,a[1]],tmp)}
+  const xs=p.map(q=>q[0]),zs=p.map(q=>q[1]);
+  const cx=(Math.min(...xs)+Math.max(...xs))/2,cz=(Math.min(...zs)+Math.max(...zs))/2;
+  const wdt=Math.max(...xs)-Math.min(...xs),dep=Math.max(...zs)-Math.min(...zs);
+  const ridgeH=h+Math.min(4,Math.max(1.2,Math.min(wdt,dep)*0.22));
+  if(lm.roof==='flat'||lm.roof==='mill'){
+   const sh=new THREE.Shape(p.map(q=>new THREE.Vector2(q[0],q[1])));const g=new THREE.ShapeGeometry(sh);g.rotateX(Math.PI/2);
+   const pa=g.attributes.position,idx=g.index?g.index.array:[...Array(pa.count).keys()];
+   for(const i of idx){verts.push(pa.getX(i),base+h,-pa.getZ(i));cols.push(roofC.r,roofC.g,roofC.b)}g.dispose();
+   if(lm.roof==='mill')for(let k=-1;k<=1;k++){const mx=cx+k*wdt/4;
+    quad([mx-wdt/10,base+h,cz-dep/3],[mx+wdt/10,base+h,cz-dep/3],[mx,base+h+2.2,cz-dep/3],[mx,base+h+2.2,cz-dep/3],roofC);
+    quad([mx-wdt/10,base+h,cz+dep/3],[mx,base+h+2.2,cz+dep/3],[mx+wdt/10,base+h,cz+dep/3],[mx+wdt/10,base+h,cz+dep/3],roofC)}
+  }else{ // gable / hip / spire / cupola / falsefront: ridge along long axis
+   const alongX=wdt>=dep;
+   for(let i=0;i<p.length;i++){const a=p[i],d=p[(i+1)%p.length];
+    const ra=alongX?[a[0],base+ridgeH,cz]:[cx,base+ridgeH,a[1]];
+    const rd2=alongX?[d[0],base+ridgeH,cz]:[cx,base+ridgeH,d[1]];
+    quad([a[0],base+h,a[1]],[d[0],base+h,d[1]],rd2,ra,roofC)}
+   if(lm.roof==='spire'||lm.roof==='cupola'){
+    const tw=lm.roof==='spire'?2.2:1.4,th=lm.roof==='spire'?h+9:h+3.4;
+    const corners=[[cx-tw,cz-tw],[cx+tw,cz-tw],[cx+tw,cz+tw],[cx-tw,cz+tw]];
+    for(let i=0;i<4;i++){const a=corners[i],d=corners[(i+1)%4];
+     quad([a[0],base,a[1]],[d[0],base,d[1]],[d[0],base+th,d[1]],[a[0],base+th,a[1]],tmp);
+     quad([a[0],base+th,a[1]],[d[0],base+th,d[1]],[cx,base+th+(lm.roof==='spire'?6:2),cz],[cx,base+th+(lm.roof==='spire'?6:2),cz],roofC)}}
+   if(lm.roof==='falsefront'){
+    quad([Math.min(...xs),base,Math.min(...zs)],[Math.max(...xs),base,Math.min(...zs)],[Math.max(...xs),base+h+1.6,Math.min(...zs)],[Math.min(...xs),base+h+1.6,Math.min(...zs)],tmp)}}}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));g.setAttribute('color',new THREE.Float32BufferAttribute(cols,3));g.computeVertexNormals();
+ landmarkMesh=new THREE.Mesh(g,new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide}));scene.add(landmarkMesh)}
+const aerialMeshes=new Map(),texLoader=new THREE.TextureLoader();
+function updateAerial(){
+ const want=aerialOn&&year>=2015;
+ for(const c of aerialChunks){
+  const cx=c.x+c.w/2,cz=c.z+c.h/2,d=Math.hypot(cx-pos.x,cz-pos.z),key=c.file;
+  if(want&&d<4200&&!aerialMeshes.has(key)){
+   const geo=new THREE.PlaneGeometry(c.w,c.h,16,16);geo.rotateX(-Math.PI/2);
+   const pa=geo.attributes.position;
+   for(let i=0;i<pa.count;i++)pa.setY(i,groundHeight(cx+pa.getX(i),cz+pa.getZ(i))+0.18);
+   geo.computeVertexNormals();
+   const mat=new THREE.MeshLambertMaterial({color:0x8aa873});
+   const mesh=new THREE.Mesh(geo,mat);mesh.position.set(cx,0,cz);scene.add(mesh);
+   aerialMeshes.set(key,mesh);
+   texLoader.load('data/'+c.file,t=>{t.colorSpace=THREE.SRGBColorSpace;mat.map=t;mat.color.setHex(0xffffff);mat.needsUpdate=true},undefined,()=>{});
+  }else if((!want||d>6000)&&aerialMeshes.has(key)){
+   const mesh=aerialMeshes.get(key);scene.remove(mesh);
+   if(mesh.material.map)mesh.material.map.dispose();
+   mesh.geometry.dispose();mesh.material.dispose();aerialMeshes.delete(key)}}}
+function rebuildLoaded(){
+ buildings=[];roads=[];waterItems=[];treeData=[];
+ const seenR=new Set(),seenW=new Set();
+ for(const[key,recs]of loadedTiles){
+  const layer=key.split(':')[0];
+  if(layer==='buildings')buildings.push(...recs);
+  else if(layer==='trees'||layer==='trees_listing')treeData.push(...recs);
+  else if(layer==='roads'){for(const r of recs){const k=r.src_id+'|'+r.p[0]+'|'+r.p.length;if(!seenR.has(k)){seenR.add(k);roads.push(r)}}}
+  else if(layer==='water'){for(const r of recs){const k=r.src_id+'|'+r.p[0]+'|'+r.p.length;if(!seenW.has(k)){seenW.add(k);waterItems.push(r)}}}}
+ buildBuildings();buildRoads();buildWater();buildTrees();updateStatus()}
+let tilesBusy=false;
+async function updateTiles(){
+ if(!tileIndex||tilesBusy)return;tilesBusy=true;
+ try{
+  const TM=tileIndex.tile_m,want=new Set();
+  for(const[layer,info]of Object.entries(tileIndex.layers)){
+   for(const key of Object.keys(info.tiles)){
+    const[tx,tz]=key.split('_').map(Number);
+    const cx=(tx+0.5)*TM,cz=(tz+0.5)*TM;
+    if(Math.hypot(cx-pos.x,cz-pos.z)<8200)want.add(layer+':'+key)}}
+  let changed=false;
+  for(const key of[...loadedTiles.keys()]){
+   if(!want.has(key)){
+    const[tx,tz]=key.split(':')[1].split('_').map(Number);
+    if(Math.hypot((tx+0.5)*TM-pos.x,(tz+0.5)*TM-pos.z)>11500){loadedTiles.delete(key);changed=true}}}
+  const missing=[...want].filter(k=>!loadedTiles.has(k));
+  if(missing.length){
+   const got=await Promise.allSettled(missing.map(k=>{
+    const[layer,key]=k.split(':');return j('data/tiles/'+layer+'_'+key+'.json')}));
+   got.forEach((g,i)=>{if(g.status==='fulfilled'){loadedTiles.set(missing[i],g.value);changed=true}})}
+  if(changed)rebuildLoaded();
+ }finally{tilesBusy=false}}
+function updateStatus(){
+ const tot=tileIndex?tileIndex.layers:null;
+ const nb=tot?tot.buildings.count:buildings.length;
+ const nt=tot?(tot.trees.count+tot.trees_listing.count):treeData.length;
+ document.getElementById('status').textContent=
+  `${nb.toLocaleString()} buildings · ${addresses.length.toLocaleString()} addresses + ${ranges.length.toLocaleString()} TIGER ranges · ${nt.toLocaleString()} trees · ${landmarks.length} landmarks · vector tiles + aerial ${aerialChunks.length} chunks streaming near you (aerial 2015+) · ${buildings.length.toLocaleString()} buildings loaded here`;
+ document.getElementById('perf').textContent=buildings.length.toLocaleString()+' buildings loaded here'}
+const loadmsg=(t,p)=>{const m=document.getElementById('loadmsg');if(m)m.textContent=t;if(p!=null)document.getElementById('loadfill').style.width=p+'%'};
+async function load(){
+ loadmsg('Loading real terrain, buildings, addresses and trees…',25);
+ try{await j('data/manifest.json')}catch(e){}
+ const [a,p,d,lm,rg,ai,ti]=await Promise.allSettled([j('data/addresses.json'),j('data/pois.json'),j('data/dem_web.json'),j('data/landmarks.json'),j('data/address_ranges.json'),j('data/aerial-index.json'),j('data/tiles/index.json')]);
+ if(d.status==='fulfilled'){dem=d.value;try{const buf=await(await fetch('data/'+(dem.file||'dem.bin'))).arrayBuffer();const u=new Uint16Array(buf);const step=1;const nx=Math.floor(dem.nx/step),nz=Math.floor(dem.nz/step);const h=new Float32Array(nx*nz);for(let r=0;r<nz;r++)for(let c=0;c<nx;c++){const v=u[(r*step)*dem.nx+c*step];h[r*nx+c]=(v===65535?260:dem.datum_m+v/10)-260}dem={nx,nz,x0:dem.x0,z0:dem.z0,dx:dem.dx*step,dz:dem.dz*step,h}}catch(e){dem=null}}
+ // terrain sized/centred from the DEM extent (region rectangle)
+ const W=dem?dem.nx*dem.dx:55000,D=dem?dem.nz*dem.dz:59000;
+ const cxT=dem?dem.x0+W/2:0,czT=dem?dem.z0+D/2:0;
+ const tg=new THREE.PlaneGeometry(W,D,dem?Math.min(220,dem.nx-1):1,dem?Math.min(160,dem.nz-1):1);tg.rotateX(-Math.PI/2);
+ if(dem){const pa=tg.attributes.position;for(let i=0;i<pa.count;i++)pa.setY(i,groundHeight(cxT+pa.getX(i),czT+pa.getZ(i)));tg.computeVertexNormals()}
+ const terrain=new THREE.Mesh(tg,new THREE.MeshLambertMaterial({color:0x6f9a52}));
+ terrain.position.set(cxT,0,czT);scene.add(terrain);
+ if(lm.status==='fulfilled'){landmarks=lm.value;buildLandmarks();landmarkChips()}
+ if(rg.status==='fulfilled')ranges=rg.value;
+ if(ai.status==='fulfilled'){aerialChunks=ai.value.chunks||[];updateAerial()}
+ if(a.status==='fulfilled')addresses=a.value;
+ if(p.status==='fulfilled')pois=p.value;
+ if(ti.status==='fulfilled')tileIndex=ti.value;
+ pos.y=groundHeight(pos.x,pos.z)+2;
+ loadmsg('Streaming vector tiles and aerial chunks near you…',70);
+ await updateTiles();updateStatus();
+ loadmsg('Ready',100);
+ const lp=document.getElementById('loading');if(lp)lp.style.display='none';
+ const qp=new URLSearchParams(location.search);
+ if(qp.has('x')&&qp.has('z')){pos.x=+qp.get('x');pos.z=+qp.get('z');if(qp.has('yaw'))yaw=+qp.get('yaw');
+  if(qp.has('year')){era.value=qp.get('year');era.dispatchEvent(new Event('input'))}
+  pos.y=groundHeight(pos.x,pos.z)+2;updateTiles();updateAerial()}
+ const at=new URLSearchParams(location.search).get('at');if(at)search(at,true);
+}
+function teleport(x,z,label){pos.set(x,groundHeight(x,z)+(fly?120:2),z);if(label)nearLabel=label;document.getElementById('status').textContent=label||'';updateTiles();updateAerial()}
+function rangeHit(q){
+ const m=q.match(/^(\d+)\s+(.+)$/);if(!m)return null;
+ const num=+m[1],tokens=m[2].replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(t=>t&&!['st','street','rd','road','ave','avenue','dr','drive','ln','lane','mi','michigan'].includes(t));
+ if(!tokens.length)return null;
+ for(const rg of ranges){
+  const name=rg.name.toLowerCase();
+  if(!tokens.every(t=>name.includes(t)))continue;
+  for(const side of ['l','r']){
+   const r=rg[side];if(!r)continue;
+   const lo=Math.min(r[0],r[1]),hi=Math.max(r[0],r[1]);
+   if(num<lo||num>hi)continue;
+   const par=side==='l'?rg.parity_l:rg.parity_r;
+   if(par==='E'&&num%2!==0)continue;
+   if(par==='O'&&num%2===0)continue;
+   const f=r[1]===r[0]?0:(num-r[0])/(r[1]-r[0]);
+   const pts=rg.p;let total=0;const segs=[];
+   for(let i=0;i<pts.length-1;i++){const L=Math.hypot(pts[i+1][0]-pts[i][0],pts[i+1][1]-pts[i][1]);segs.push(L);total+=L}
+   let want=f*total,x=pts[0][0],z=pts[0][1],dx=1,dz=0;
+   for(let i=0;i<segs.length;i++){dx=(pts[i+1][0]-pts[i][0])/(segs[i]||1);dz=(pts[i+1][1]-pts[i][1])/(segs[i]||1);
+    if(want<=segs[i]){x=pts[i][0]+dx*want;z=pts[i][1]+dz*want;break}
+    want-=segs[i];x=pts[i+1][0];z=pts[i+1][1]}
+   const off=side==='l'?[dz*12,-dx*12]:[-dz*12,dx*12];
+   return{label:`${num} ${rg.name}`,sub:'estimated position — Census TIGER address range, Kalamazoo/Calhoun',x:x+off[0],z:z+off[1]}}}
+ return null}
+function search(q,auto){q=(q||'').trim().toLowerCase();const box=document.getElementById('results');box.textContent='';if(!q)return;
+ const hits=[];
+ for(const[n,c]of Object.entries(TOWNS))if(n.toLowerCase().includes(q)){const[x,z]=toXZ(...c);hits.push({label:n,sub:'town',x,z})}
+ for(const lm of landmarks)if(lm.name.toLowerCase().includes(q))
+  hits.push({label:lm.name,sub:`landmark · ${lm.town} · ${lm.year_from?(lm.confidence==='bracketed'?'standing by ':'from ')+lm.year_from:'year not documented'} · ${lm.confidence}`,x:lm.x,z:lm.z,note:lm.basis});
+ for(const p of pois)if((p.n||p.name||'').toLowerCase().includes(q))hits.push({label:p.n||p.name,sub:p.kind||'place',x:p.x,z:p.z});
+ for(const a of addresses)if((a.a||'').toLowerCase().includes(q))hits.push({label:a.a,sub:'address',x:a.x,z:a.z});
+ const rh=rangeHit(q);if(rh)hits.push(rh);
+ hits.slice(0,30).forEach(h=>{const d=document.createElement('div');
+  d.textContent=h.label+' ';const sm=document.createElement('small');sm.textContent=h.sub;d.appendChild(sm);
+  d.onclick=()=>{teleport(h.x,h.z,h.label+(h.note?' — '+h.note:''));box.textContent=''};box.appendChild(d)});
+ if(auto&&hits[0])teleport(hits[0].x,hits[0].z,hits[0].label+(hits[0].note?' — '+hits[0].note:''));
+ if(!hits.length){const d=document.createElement('div');d.textContent='No match in this region yet.';box.appendChild(d)}}
+document.getElementById('go').onclick=()=>search(document.getElementById('q').value);
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')search(e.target.value,true)});
+const chips=document.getElementById('chips');
+for(const n of Object.keys(TOWNS)){const b=document.createElement('button');b.textContent=n;b.onclick=()=>{const[x,z]=toXZ(...TOWNS[n]);teleport(x,z,n)};chips.appendChild(b)}
+function landmarkChips(){for(const lm of landmarks){const b=document.createElement('button');b.textContent=lm.name;
+ b.title=lm.town+' · '+(lm.year_from?(lm.confidence==='bracketed'?'standing by ':'from ')+lm.year_from:'year not documented')+' · '+lm.confidence;
+ b.onclick=()=>teleport(lm.x,lm.z,lm.name+(lm.basis?' — '+lm.basis:''));chips.appendChild(b)}}
+document.querySelectorAll('[data-town]').forEach(b=>b.onclick=()=>{const[x,z]=toXZ(...TOWNS[b.dataset.town]);teleport(x,z,b.dataset.town)});
+const dlpanel=document.getElementById('dlpanel');let dlLoaded=false;
+function openDl(){dlpanel.classList.add('open');
+ if(dlLoaded)return;dlLoaded=true;
+ fetch('version.json').then(r=>r.json()).then(v=>{const z=v.builds&&v.builds.zip;
+  if(v.builds&&v.builds.web)document.getElementById('dl-web').href=v.builds.web.url;
+  if(z&&z.url){const a=document.getElementById('dl-zip');a.href=z.url;
+   a.textContent='Download self-host zip'+(z.size?' · '+Math.round(z.size/1048576)+' MB':'');
+   document.getElementById('dl-ver').textContent='Map version '+v.version+(z.sha256?' · zip sha256 '+z.sha256.slice(0,12)+'…':'')}
+ }).catch(()=>{document.getElementById('dl-ver').textContent='Could not load the download list — see version.json.'})}
+document.getElementById('download').onclick=openDl;
+document.getElementById('dlclose').onclick=()=>dlpanel.classList.remove('open');
+dlpanel.addEventListener('click',e=>{if(e.target===dlpanel)dlpanel.classList.remove('open')});
+if(new URLSearchParams(location.search).has('download'))openDl();
+// update banner: embedded version vs live version.json (self-host copies)
+fetch('https://argutus.party/games/michigan-time-machine/version.json').then(r=>r.json()).then(v=>{
+ if(v.version&&v.version!==VERSION&&location.hostname!=='argutus.party'){
+  document.getElementById('updatebanner').classList.add('open');
+  document.getElementById('updatetext').textContent='A newer Michigan Time Machine (v'+v.version+') is live.'}}).catch(()=>{});
+document.getElementById('updateclose').onclick=()=>document.getElementById('updatebanner').classList.remove('open');
+document.getElementById('aerialOn').onchange=e=>{aerialOn=e.target.checked;updateAerial()};
+function setTrees(on){treesOn=on;if(treeMesh)treeMesh.visible=on;document.getElementById('vegOn').checked=on}
+document.getElementById('vegOn').onchange=e=>setTrees(e.target.checked);
+function toggleFly(){fly=!fly;pos.y=groundHeight(pos.x,pos.z)+(fly?120:2);
+ document.getElementById('flybtn').textContent='Fly: '+(fly?'on':'off');
+ document.getElementById('flybtn').classList.toggle('on',fly)}
+document.getElementById('flybtn').onclick=toggleFly;
+document.getElementById('tod').oninput=e=>setTOD(+e.target.value);setTOD(10);
+document.getElementById('hudtoggle').onclick=()=>document.getElementById('hud').classList.toggle('collapsed');
+document.getElementById('slidertoggle').onclick=()=>document.getElementById('sliders').classList.toggle('open');
+document.getElementById('share').onclick=()=>{const u=new URL(location.href);
+ u.search='?x='+Math.round(pos.x)+'&z='+Math.round(pos.z)+'&year='+year+'&yaw='+yaw.toFixed(3);
+ const done=()=>{document.getElementById('share').textContent='Link copied';
+  setTimeout(()=>document.getElementById('share').textContent='Copy view link',1800)};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u.href).then(done).catch(()=>prompt('Copy view link',u.href));
+ else prompt('Copy view link',u.href)};
+fetch('/PortHuron/version.json').then(r=>r.json()).then(v=>document.getElementById('phver').textContent='live v'+v.version+', synced').catch(()=>document.getElementById('phver').textContent='Port Huron live');
+const era=document.getElementById('era');
+let eraTimer=null;
+era.oninput=()=>{year=+era.value;document.getElementById('eraval').textContent=year;
+ document.getElementById('eranote').textContent=eraNote(year)+` Estimated building stock shown: ${Math.round(eraShare(year)*100)}%.`;
+ clearTimeout(eraTimer);eraTimer=setTimeout(()=>{buildBuildings();buildRoads();buildLandmarks();updateAerial()},120)};
+document.getElementById('eranote').textContent=eraNote(2026)+' Estimated building stock shown: 100%.';
+const keys={};
+function setBar(hidden){document.body.classList.toggle('barhidden',hidden);
+ document.getElementById('barhide').setAttribute('aria-expanded',String(!hidden));
+ document.getElementById('barshow').setAttribute('aria-expanded',String(!hidden));
+ try{localStorage.setItem('mitm-bar-hidden',hidden?'1':'0')}catch(e){}}
+document.getElementById('barhide').onclick=()=>setBar(true);
+document.getElementById('barshow').onclick=()=>setBar(false);
+try{if(localStorage.getItem('mitm-bar-hidden')==='1')setBar(true)}catch(e){}
+addEventListener('keydown',e=>{const t=e.target.tagName;
+ if(t==='INPUT'||t==='TEXTAREA')return;
+ keys[e.code]=1;keys[e.key.toLowerCase()]=1;
+ if(e.code==='KeyF')toggleFly();
+ if(e.code==='KeyH')setBar(!document.body.classList.contains('barhidden'));
+ if(e.code==='KeyT')setTrees(!treesOn);
+ if(e.key==='Escape'){dlpanel.classList.remove('open');document.getElementById('results').textContent=''}});
+addEventListener('keyup',e=>{keys[e.code]=0;keys[e.key.toLowerCase()]=0});
+let drag=null;const pointers=new Map();let pinchD=0;
+canvas.addEventListener('pointerdown',e=>{pointers.set(e.pointerId,[e.clientX,e.clientY]);drag=[e.clientX,e.clientY];
+ if(e.pointerType==='mouse'&&matchMedia('(pointer:fine)').matches&&document.pointerLockElement!==canvas)
+  canvas.requestPointerLock&&canvas.requestPointerLock()});
+addEventListener('pointerup',e=>{pointers.delete(e.pointerId);if(!pointers.size)drag=null;pinchD=0});
+addEventListener('pointercancel',e=>{pointers.delete(e.pointerId);drag=null;pinchD=0});
+addEventListener('pointermove',e=>{
+ if(document.pointerLockElement===canvas){yaw-=e.movementX*0.0026;
+  pitch=Math.max(-1.45,Math.min(1.45,pitch-e.movementY*0.0026));return}
+ if(pointers.has(e.pointerId))pointers.set(e.pointerId,[e.clientX,e.clientY]);
+ if(pointers.size===2){const[a,b]=[...pointers.values()];
+  const d=Math.hypot(a[0]-b[0],a[1]-b[1]);
+  if(pinchD)pos.y=Math.max(groundHeight(pos.x,pos.z)+2,Math.min(900,pos.y+(d-pinchD)*0.35));
+  pinchD=d;drag=null;return}
+ if(!drag)return;yaw-=(e.clientX-drag[0])*0.005;
+ pitch=Math.max(-1.45,Math.min(1.45,pitch-(e.clientY-drag[1])*0.005));drag=[e.clientX,e.clientY]});
+addEventListener('wheel',e=>{speedMul=Math.max(0.25,Math.min(8,speedMul*(e.deltaY<0?1.18:0.85)))},{passive:true});
+let joyVec=[0,0],touchUp=false,touchDown=false;
+const joy=document.getElementById('joy'),joyknob=document.getElementById('joyknob');
+function joySet(e){const r=joy.getBoundingClientRect();
+ let dx=(e.clientX-r.left-r.width/2)/(r.width/2),dy=(e.clientY-r.top-r.height/2)/(r.height/2);
+ const m=Math.hypot(dx,dy);if(m>1){dx/=m;dy/=m}joyVec=[dx,dy];
+ joyknob.style.transform=`translate(calc(-50% + ${dx*34}px),calc(-50% + ${dy*34}px))`}
+joy.addEventListener('pointerdown',e=>{joy.setPointerCapture(e.pointerId);joySet(e)});
+joy.addEventListener('pointermove',e=>{if(e.buttons)joySet(e)});
+const joyEnd=()=>{joyVec=[0,0];joyknob.style.transform='translate(-50%,-50%)'};
+joy.addEventListener('pointerup',joyEnd);joy.addEventListener('pointercancel',joyEnd);
+const hold=(id,set)=>{const el=document.getElementById(id);
+ el.addEventListener('pointerdown',e=>{e.preventDefault();set(true)});
+ ['pointerup','pointercancel','pointerleave'].forEach(ev=>el.addEventListener(ev,()=>set(false)))};
+hold('tup',v=>touchUp=v);hold('tdown',v=>touchDown=v);
+document.getElementById('tfly').onclick=toggleFly;
+document.getElementById('tspeed').onclick=()=>{speedMul=speedMul>=4?0.5:speedMul*2;
+ document.getElementById('status').textContent='Speed x'+speedMul};
+let last=performance.now(),lastAerial=0,lastAerialPos=[0,0],lastHud=0,padPrev=[],padEraT=0;
+const labelEls=new Map();
+function updateLabels(){
+ const box=document.getElementById('labels'),want=new Map();
+ const cand=[];
+ for(const[n,c]of Object.entries(TOWNS)){const[x,z]=toXZ(...c);cand.push([n,x,z])}
+ for(const lm of landmarks)cand.push([lm.name,lm.x,lm.z]);
+ for(const[n,x,z]of cand){const d=Math.hypot(x-pos.x,z-pos.z);if(d<2600)want.set(n,[x,z,d])}
+ const sorted=[...want.entries()].sort((a,b)=>a[1][2]-b[1][2]).slice(0,24);
+ const keep=new Set(sorted.map(([n])=>n));
+ for(const[n,el]of labelEls)if(!keep.has(n)){el.remove();labelEls.delete(n)}
+ const v=new THREE.Vector3();
+ for(const[n,[x,z]]of sorted){
+  let el=labelEls.get(n);
+  if(!el){el=document.createElement('div');el.className='lbl';el.textContent=n;box.appendChild(el);labelEls.set(n,el)}
+  v.set(x,groundHeight(x,z)+16,z).project(camera);
+  if(v.z>1||v.x<-1||v.x>1||v.y<-1||v.y>1){el.style.display='none';continue}
+  el.style.display='block';
+  el.style.left=((v.x+1)/2*innerWidth)+'px';el.style.top=((1-v.y)/2*innerHeight)+'px'}}
+function padTick(dt){
+ const gp=navigator.getGamepads?[...navigator.getGamepads()].find(g=>g&&g.connected):null;
+ if(!gp){padPrev=[];return[0,0]}
+ const dz=v=>Math.abs(v)<0.14?0:v,ax=gp.axes||[],bt=gp.buttons||[];
+ const lx=dz(ax[0]||0),ly=dz(ax[1]||0),rx=dz(ax[2]||0),ry=dz(ax[3]||0);
+ yaw-=rx*dt*2.4;pitch=Math.max(-1.45,Math.min(1.45,pitch-ry*dt*1.8));
+ const pressed=i=>!!(bt[i]&&bt[i].pressed),edge=i=>pressed(i)&&!padPrev[i];
+ if(edge(0)){const r=document.querySelector('#results div');if(r)r.click()} // A: first search result
+ if(edge(1)){dlpanel.classList.remove('open');document.getElementById('results').textContent=''} // B: close
+ if(edge(2))toggleFly(); // X
+ if(edge(3)){const hud=document.getElementById('hud');hud.classList.toggle('collapsed'); // Y teleport menu
+  if(!hud.classList.contains('collapsed'))document.getElementById('q').focus()}
+ padEraT-=dt;
+ if((pressed(4)||pressed(5))&&padEraT<=0){padEraT=0.22; // LB/RB era -/+ 5y
+  era.value=Math.max(1830,Math.min(2026,+era.value+(pressed(5)?5:-5)));
+  era.dispatchEvent(new Event('input'))}
+ if(pressed(6))pos.y-=28*speedMul*dt*0.9; // LT down (fly)
+ if(pressed(7))pos.y+=28*speedMul*dt*0.9; // RT up (fly)
+ if(edge(12))setTrees(!treesOn); // D-pad up trees/bushes
+ if(edge(14)){aerialOn=!aerialOn;document.getElementById('aerialOn').checked=aerialOn;updateAerial()} // D-pad left aerial
+ if(edge(9))document.getElementById('sliders').classList.toggle('open'); // Start
+ if(edge(8))setBar(!document.body.classList.contains('barhidden')); // Back
+ padPrev=bt.map(b=>!!b.pressed);
+ return[-ly,lx]}
+function frame(now){requestAnimationFrame(frame);const dt=Math.min(0.05,(now-last)/1000);last=now;
+ const[pf,ps]=padTick(dt);
+ if(document.getElementById('dayauto').checked&&!window.__mitmReduced){
+  let h=todHour+dt*0.05;if(h>=24)h-=24;document.getElementById('tod').value=h;setTOD(h)}
+ const sp=(keys.shift?260:28)*speedMul*dt;
+ let f=(keys.w||keys.arrowup?1:0)-(keys.s||keys.arrowdown?1:0)-joyVec[1]+pf;
+ let s=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+joyVec[0]+ps;
+ pos.x+=(Math.sin(yaw)*f+Math.cos(yaw)*s)*sp;pos.z+=(Math.cos(yaw)*f-Math.sin(yaw)*s)*sp;
+ if(fly){if(keys.Space||touchUp)pos.y+=sp*0.9;if(keys.KeyC||touchDown)pos.y-=sp*0.9;
+  pos.y=Math.max(groundHeight(pos.x,pos.z)+1.2,Math.min(900,pos.y))}
+ else pos.y=groundHeight(pos.x,pos.z)+2;
+ if(now-lastHud>250){lastHud=now;
+  const dirs=['N','NE','E','SE','S','SW','W','NW'];
+  document.getElementById('compass').textContent=dirs[Math.round(((yaw%(Math.PI*2))+Math.PI*2)%(Math.PI*2)/(Math.PI/4))%8];
+  document.getElementById('near').textContent=nearLabel;
+  const lat=ORIGIN.lat-pos.z/111082.29,lon=ORIGIN.lon+pos.x/82244.91;
+  document.getElementById('coords').textContent=lat.toFixed(5)+'°N · '+Math.abs(lon).toFixed(5)+'°W · '+year;
+  updateLabels()}
+ camera.position.copy(pos);camera.rotation.order='YXZ';camera.rotation.y=yaw+Math.PI;camera.rotation.x=pitch;
+ if(now-lastAerial>1500&&Math.hypot(pos.x-lastAerialPos[0],pos.z-lastAerialPos[1])>400){lastAerial=now;lastAerialPos=[pos.x,pos.z];updateAerial();updateTiles()}
+ renderer.render(scene,camera)}
+requestAnimationFrame(frame);load();
+if(window.PHTMMuseum)PHTMMuseum.init({
+ teleportTo:({x,z,label})=>{teleport(x,z,label);
+  const lm=landmarks.reduce((best,l)=>{const d=Math.hypot(l.x-x,l.z-(z-55));return d<best[0]?[d,l]:best},[1e9,null])[1];
+  if(lm)yaw=Math.atan2(lm.x-pos.x,lm.z-pos.z)},
+ setYear:y=>{era.value=y;era.dispatchEvent(new Event('input'))},
+ setTimeOfDay:h=>{document.getElementById('tod').value=h;setTOD(h)},
+ getState:()=>({x:pos.x,z:pos.z,year:year,timeOfDay:todHour})});
+</script></body></html>

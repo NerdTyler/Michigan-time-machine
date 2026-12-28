@@ -1,0 +1,32 @@
+{
+ "name": "Michigan Time Machine",
+ "scope": "Entirety of Michigan eventually, region by region, chunk-streamed",
+ "regions": [
+  {
+   "id": "delton-kalamazoo-battle-creek",
+   "name": "Delton / Prairieville / Banfield / Plainwell + Kalamazoo County + Battle Creek",
+   "bbox": [
+    -85.78,
+    42.05,
+    -85.12,
+    42.58
+   ],
+   "url": "./",
+   "status": "live v0.3.0"
+  },
+  {
+   "id": "port-huron",
+   "name": "Port Huron / Sarnia",
+   "bbox": [
+    -82.97,
+    42.775,
+    -82.3,
+    43.295
+   ],
+   "url": "/PortHuron/",
+   "manifest": "/PortHuron/version.json",
+   "status": "live, synced from Port Huron source"
+  }
+ ],
+ "sync": "Port Huron region is never rebaked here; Michigan Time Machine reads its live version.json and links the canonical build, so Port Huron updates appear automatically. sync_port_huron.py records the synced version."
+}
