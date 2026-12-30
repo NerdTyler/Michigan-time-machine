@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Expand OSM layers into the Kalamazoo County + Battle Creek rectangle.
 
-the maintainer 2026-12-28: "add kalamazoo county" / "i want kalamazoo and battle
+Tyler 2026-12-28: "add kalamazoo county" / "i want kalamazoo and battle
 creek added". Append-only merge: existing v0.1.4 records are never
 rewritten (origin/frame unchanged, so existing coordinates stay
 identical); new elements dedupe by src_id (+ first point/length for
@@ -17,7 +17,7 @@ from fetch_osm import (LAYERS, MIRRORS, tiles, rings, centroid, polyline,
                        area_m2, compose_addr, building_height, building_year,
                        road_width, pip)
 
-OLD = (-85.72, 42.35, -85.20, 42.58)  # v0.1.4 bbox west,south,east,north
+OLD = tuple(float(v) for v in os.environ["MITM_OLD_BBOX"].split(",")) if os.environ.get("MITM_OLD_BBOX") else (-85.72, 42.35, -85.20, 42.58)
 
 def load(n, default=None):
     p = os.path.join(SITE_DATA, n)
@@ -74,7 +74,7 @@ def key_of(rec):
 def main():
     tile_list = expand_tiles()
     print(f"{len(tile_list)} expansion tiles (of 16), new bbox {BBOX}", flush=True)
-    baseline = json.load(open(os.path.join(RAW, "baseline_v014.json")))
+    baseline = json.load(open(os.environ.get("MITM_BASELINE") or os.path.join(RAW, "baseline_v014.json")))
     counts, dropped_keys = {}, {}
     raw = {}
     sidecar_path = os.path.join(FULL, "osm_full_tags.json")
@@ -240,6 +240,8 @@ def main():
     for el in raw["places"]:
         if f"node/{el['id']}" in have:
             continue
+        if not (BBOX[0] <= el["lon"] <= BBOX[2] and BBOX[1] <= el["lat"] <= BBOX[3]):
+            continue
         t, _ = strip_personal(el.get("tags", {}))
         x, z = xz(el["lon"], el["lat"])
         added.append({"n": t.get("name", ""), "x": x, "z": z,
@@ -304,7 +306,7 @@ def main():
                             added_scatter += 1
                 lon += dlon
             lat += dlat
-    counts["trees_before"] = counts.get("trees_before", None)
+    counts["trees_before"] = len(trees) - added_nodes - added_scatter
     write_json(os.path.join(SITE_DATA, "trees.json"), trees)
     counts["trees_nodes_added"] = added_nodes
     counts["trees_scatter_added"] = added_scatter

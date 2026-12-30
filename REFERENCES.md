@@ -42,7 +42,7 @@ never be merged directly.
   detail pass. DEM is bare-earth 3DEP dynamic service, ~10 m.
 - No interiors, no era layers, no Street View reference pass yet.
 
-## Expanded search 2026-12-27 (the maintainer: "Expand your search i guess?")
+## Expanded search 2026-12-27 (Tyler: "Expand your search i guess?")
 - Addresses 631 -> 19,384: Barry County AddressPoints (8,796 in bbox,
   Barry County Open Data licence: non-exclusive limited revocable
   use/reproduce/distribute) + Allegan County address points (10,390,
@@ -59,7 +59,7 @@ never be merged directly.
 - Year-built: no free bulk route found. County parcel layers carry no
   year field; Regrid $300/$500/$150 per county, 56-75% coverage,
   derivative use allowed, raw redistribution forbidden — paid decision
-  for the maintainer. Sanborn LOC public domain: Plainwell 6 editions/14 sheets,
+  for Tyler. Sanborn LOC public domain: Plainwell 6 editions/14 sheets,
   Otsego 6/23, Richland 3/3 (1884-1931); Delton/Martin/Hickory Corners/
   Prairieville/Banfield no LOC edition found. Historic aerial free
   backbone USGS EarthExplorer (1937+ frames, NAPP/DOQQ 1992+1998 MI);
@@ -69,7 +69,7 @@ never be merged directly.
   internal-only, NG911 restricted, Michigan not in USDOT NAD.
 
 ## Realtor / listing exterior reference 2026-12-27
-the maintainer order: realtor pages may be used especially for outside images and
+Tyler order: realtor pages may be used especially for outside images and
 tree placement. Aggregate town-level look-notes only (Delton, Plainwell,
 Prairieville, Banfield/Johnstown; ~20 deduped listing observations,
 current-market/for-sale biased): style, siding/roof material, porch/deck/
@@ -104,7 +104,7 @@ rules v1.2.0 in CONTRIBUTING.md section 1.7).
   in raw/trees_removed_2026-12-28.json, never deployed.
 
 ## Kalamazoo County + Battle Creek expansion 2026-12-28 (v0.2.0)
-the maintainer: "add kalamazoo county" / "i want kalamazoo and battle creek
+Tyler: "add kalamazoo county" / "i want kalamazoo and battle creek
 added". Extent lon -85.78..-85.12, lat 42.05..42.58 (union of slice-1
 bbox, Kalamazoo County bbox + 0.01, Battle Creek city bbox + 0.01,
 rounded outward; rectangle includes neighbouring-county fringes).
@@ -149,3 +149,61 @@ verified unchanged.
   pipeline/tile_layers.py, records unchanged, --merge reconstructs
   full layers). Initial load near Delton 17.25 MB raw / 4.74 MB
   gzip6 excl. aerial (v0.1.4: 24.21 MB / ~5.31 MB).
+
+## Hastings expansion sources (v0.9.0, 2026-12-28)
+- Census TIGERweb Places Jan 1 2026 extents (Hastings GEOID 2637120,
+  Middleville 2653760, Nashville 2656680, Woodland 2688420), cached
+  raw/tiger2026/hastings_extents.json; bbox north to 42.74 from those
+  extents + margin, Nashville western fringe only (centre east of edge).
+- Barry County Open Data BuildingOutlines (non-exclusive limited
+  revocable use/reproduce/distribute) north-strip append +4,394;
+  Barry/Allegan address points as prior licences; Kent/Ionia/Eaton
+  TIGER ranges 0 in-bbox fringe slivers (checked, not claimed).
+- Hastings landmarks/labels/tour: research-hastings.md, primary
+  sources + Michigan markers + NRHP, accessed 2026-12-28; Street View
+  not viewed. Barry County Transit demand-response, no bus stops
+  (agency FAQ + FTA NTD 2023) - no GTFS layer invented.
+- GHCN station USC00203661 HASTINGS added (1893-2026 documented).
+
+## Bottom-up southern counties sources (v1.0.0, 2026-12-29)
+Tyler cap: exactly 10 NEW counties this run — Berrien, Cass,
+St Joseph, Branch, Hillsdale, Lenawee, Monroe, Van Buren,
+Jackson, Washtenaw. Wayne/Detroit is county 11 and was not
+started. Full county extents clipped to Census TIGERweb county
+polygons; sparse TM-frame tiles, bbox lon -86.85..-83.30,
+lat 41.69..42.55 (east edge includes Monroe Lake Erie shoreline;
+records county-clipped).
+- OpenStreetMap via Geofabrik Michigan extract, replication
+  timestamp 2026-12-28T21:21:02Z, ODbL-1.0, (c) OpenStreetMap
+  contributors. Personal keys dropped at bake; shipped manifest
+  carries only the dropped-record count.
+- Microsoft Global ML Building Footprints 2026-02-03 quadkeys.
+  Licence conflict flagged, not blended: fetched repo LICENSE
+  says CLDA Permissive 2.0; CONTRIBUTING records ODbL. Download
+  metadata followed for this bake; licence file hash in band
+  manifest.
+- U.S. Census Bureau TIGER 2026 ADDRFEAT address ranges for the
+  10 counties (93,853 ranges; potential ranges, interpolation
+  estimated) and TIGERweb county polygons for clipping; public
+  domain, acknowledge Census Bureau.
+- USGS 3DEP DEM, public domain: 320 shipped 8 km TM tiles,
+  40 m posting, bilinear resample labelled estimated step.
+- USDA Forest Service NLCD Tree Canopy Cover 2021 via
+  GeoPlatform, public data: 1,134 canopy tiles, 200 m cells;
+  placement estimated, audited modelled/satellite ratios
+  0.951-1.012 across 10 samples.
+- USFWS National Wetlands Inventory, public with acknowledgement:
+  107,241 wetland records, 379,553 acres, 1,068 tiles; open-water
+  classes excluded from wetland layer.
+- NOAA NCEI GHCN-Daily, public data: 8 documented stations
+  (Benton Harbor, South Haven, Three Rivers, Coldwater, Adrian,
+  Monroe, Jackson, Ann Arbor); missing/pre-record days absent,
+  fallback labelled estimated.
+- Landmarks/labels: research-band1-southern-tier.md, 35 landmarks
+  (30 documented / 4 bracketed / 1 estimated), 35 labels, gated
+  items preserved; Street View was not viewed. Proposed Southern
+  Tier tour is not wired into museum tours UI yet.
+- Water elevation: DEM-estimated per body/line profile for
+  22,825 unique src_ids; 466 tile records lack elev_m and use
+  renderer fallback. Detail-region water/canopy upgraded in the
+  same ship.

@@ -15,7 +15,7 @@ from common import BBOX, RAW, FULL, SITE_DATA, xz, write_json
 from fetch_osm import area_m2, centroid
 from fetch_ms import quadkeys
 
-OLD = (-85.72, 42.35, -85.20, 42.58)
+OLD = tuple(float(v) for v in os.environ["MITM_OLD_BBOX"].split(",")) if os.environ.get("MITM_OLD_BBOX") else (-85.72, 42.35, -85.20, 42.58)
 
 def ring_centroid(p):
     return (sum(q[0] for q in p) / len(p), sum(q[1] for q in p) / len(p))

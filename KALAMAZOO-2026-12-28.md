@@ -1,6 +1,6 @@
 # Michigan Time Machine — add Kalamazoo County + Battle Creek, 2026-12-28
 
-the maintainer orders (2026-12-28 12:33 ET): "add kalamazoo county", then seconds
+Tyler orders (2026-12-28 12:33 ET): "add kalamazoo county", then seconds
 later "i want kalamazoo and battle creek added" (right after v0.1.4
  audit/gaps ship). Kalamazoo County fully contained + City of Battle
 Creek fully contained.
@@ -19,7 +19,7 @@ Creek fully contained.
   Kalamazoo landmarks ranked by attention.
 - Destination ~/workspace/delton-time-machine only; free ~48G at
   start; new output cap 4G; check free space before aerial wave;
-  never auto-delete the maintainer's files; old zips retained.
+  never auto-delete Tyler's files; old zips retained.
 - Open/free data only; no paid source, no accounts, no museum
   contact; personal data stripped at bake + scanned; confidence
   tiers never blended; Street View not viewed unless actually viewed
@@ -88,4 +88,4 @@ bbox lon -85.72..-85.20, lat 42.35..42.58; initial load 24.21 MB raw.
   4.74 MB gzip excl. aerial. Failures: first OSM/aerial runs killed
   by service restart (resumed from cache); first rsync quoting error
   (no transfer, retried). Gated: county address licences, Regrid,
-  Sanborn digitising, interiors/standalone/tours, the maintainer QA.
+  Sanborn digitising, interiors/standalone/tours, Tyler QA.

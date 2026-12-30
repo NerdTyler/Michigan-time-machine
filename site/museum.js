@@ -436,7 +436,7 @@
         html += '<button type="button" data-label="' + esc(l.id) + '">' + ICONS.label +
           '<span><span class="phtm-main">' + esc(l.title) + '</span> ' +
           badge(l.confidence) +
-          '<span class="phtm-sub">' + esc(l.era || '') + '</span></span></button>';
+          '<span class="phtm-sub">' + esc((l.category && l.category !== 'landmark' ? l.category + ' · ' : '') + (l.era || '')) + '</span></span></button>';
       });
       html += '</div>';
       openSheet(html, 'phtm-labels-title');
@@ -459,8 +459,14 @@
         else if (r && r.name !== l.title)
           eraCtx = 'In ' + state.year + ' it was known as: ' + r.name + '.';
       }
+      var eraRange = (typeof l.eraFrom === 'number' && typeof state.year === 'number' &&
+          (state.year < l.eraFrom || state.year > l.eraTo))
+        ? 'In ' + state.year + ', this ' + (l.category || 'label') +
+          ' was not in its documented era (' + l.era + '); Travel there sets the year to ' + l.year + '.'
+        : '';
       var html = sheetHead('phtm-label-title', l.title) +
-        '<p class="phtm-meta">' + esc(l.era || '') + ' &nbsp;' + badge(l.confidence) + '</p>' +
+        '<p class="phtm-meta">' + esc((l.category && l.category !== 'landmark' ? l.category + ' · ' : '') + (l.era || '')) + ' &nbsp;' + badge(l.confidence) + '</p>' +
+        (eraRange ? '<p class="phtm-meta">' + esc(eraRange) + '</p>' : '') +
         (eraCtx ? '<p class="phtm-meta">' + esc(eraCtx) + '</p>' : '') +
         '<p>' + esc(l.text) + '</p>' + sourcesHtml(l.sources) +
         '<div class="phtm-nav"><button type="button" data-act="go">' + ICONS.tour +

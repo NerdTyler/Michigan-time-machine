@@ -1,7 +1,13 @@
 # AGENTS.md — Michigan Time Machine
 
 You are contributing to a museum-grade, 1:1, era-aware replica of
-Michigan. Read `CONTRIBUTING.md` in full before any work; it is the
+Michigan. Identity (Tyler, 2026-12-28): Michigan Time Machine is an
+EXTENSION of the Port Huron Time Machine for people outside Port
+Huron — one Time Machine, Port Huron the flagship/home region
+getting specific love (bespoke depth, hero models, interiors, era
+detail concentrate there first); Michigan regions get broader
+coverage, same engine/UI/laws, detail follows attention. New
+bespoke/hero/interior work defaults to Port Huron first. Read `CONTRIBUTING.md` in full before any work; it is the
 contract. Short form:
 
 - Academic standards: primary sources first, full citations,
@@ -23,7 +29,7 @@ contract. Short form:
 - The maintainer is final approver for publication, scope, paid
   sources, and anything sent to a museum. Nothing goes to a museum
   until the maintainer says so.
-- Rules are versioned (CONTRIBUTING.md section 6; current 1.2.0):
+- Rules are versioned (CONTRIBUTING.md section 6; current 1.3.0):
   cite the rules version in checkpoints/reviews, regional
   supplements may only tighten rules, extension goes through the
   section 13 templates, corrections/disputes follow section 11,

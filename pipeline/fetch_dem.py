@@ -98,7 +98,8 @@ def main():
     for name, lat, lon in [("Delton", 42.4998, -85.4081), ("Prairieville", 42.5048, -85.4550),
                            ("Banfield", 42.4636, -85.2886), ("Plainwell", 42.4426, -85.6418),
                            ("Kalamazoo", 42.2917, -85.5872), ("Portage", 42.2012, -85.5800),
-                           ("Battle_Creek", 42.3212, -85.1797)]:
+                           ("Battle_Creek", 42.3212, -85.1797),
+                           ("Hastings", 42.6498, -85.2886), ("Middleville", 42.7133, -85.4699)]:
         col = int((lon - w) / (e - w) * nx); row = int((n - lat) / (n - s) * nz)
         meta[f"elev_{name.lower()}_m"] = round(float(grid[row, col]), 1)
     write_json(os.path.join(SITE_DATA, "dem.json"), meta, compact=False)

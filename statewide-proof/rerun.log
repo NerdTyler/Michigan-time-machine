@@ -1,0 +1,462 @@
+== service metadata ==
+3dep 200
+imageryonly 200
+  meta_naipplus.json: HTTP 200 7632B 6.2s
+naipplus 200
+mi_naip_2014 200
+tigerweb_places 200
+== Marquette 46.543,-87.395 ==
+{
+ "lat": 46.543,
+ "lon": -87.395,
+ "dem": {
+  "status": 200,
+  "bytes": 66700,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": 50,
+  "local_posting_m": 40.0,
+  "merc_side_m": 2907.8,
+  "image_size": [
+   50,
+   50
+  ],
+  "tiepoint": [
+   -9730220.79,
+   5869250.36
+  ],
+  "requested_nw": [
+   -9730220.79,
+   5869250.36
+  ],
+  "scale_merc_m_per_px": [
+   58.156,
+   58.156
+  ],
+  "expected_scale": 58.156,
+  "registration": "PASS tiepoint<1px, scale<1%",
+  "valid_pct": 100.0,
+  "min_m": 182.91,
+  "max_m": 258.61,
+  "mean_m": 206.34,
+  "drape": {
+   "vertices": "41x41 @50m",
+   "nan_vertices": 0,
+   "offset_m": 0.18,
+   "max_impl_deviation_m": 0.0,
+   "assert": "PASS Y==bilinear+0.18 within 0.01m",
+   "max_adjacent_slope_pct": 32.92,
+   "mean_adjacent_slope_pct": 3.27,
+   "max_midpoint_facet_deviation_m": 3.979
+  }
+ },
+ "aerial_usgs": {
+  "service": "USGSImageryOnly",
+  "status": 200,
+  "bytes": 113457,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": [
+   512,
+   512
+  ],
+  "format": "JPEG",
+  "local_m_per_px": 3.91
+ },
+ "overpass": {
+  "status": 200,
+  "bytes": 804,
+  "latency_s": 0.0,
+  "cached": true,
+  "bbox": "46.534017,-87.408060,46.551983,-87.381940",
+  "half_m": 1000,
+  "counts_raw
+== Detroit 42.331,-83.046 ==
+{
+ "lat": 42.331,
+ "lon": -83.046,
+ "dem": {
+  "status": 200,
+  "bytes": 66700,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": 50,
+  "local_posting_m": 40.0,
+  "merc_side_m": 2705.4,
+  "image_size": [
+   50,
+   50
+  ],
+  "tiepoint": [
+   -9245991.12,
+   5212044.01
+  ],
+  "requested_nw": [
+   -9245991.12,
+   5212044.01
+  ],
+  "scale_merc_m_per_px": [
+   54.108,
+   54.108
+  ],
+  "expected_scale": 54.108,
+  "registration": "PASS tiepoint<1px, scale<1%",
+  "valid_pct": 100.0,
+  "min_m": 173.69,
+  "max_m": 186.2,
+  "mean_m": 180.48,
+  "drape": {
+   "vertices": "41x41 @50m",
+   "nan_vertices": 0,
+   "offset_m": 0.18,
+   "max_impl_deviation_m": 0.0,
+   "assert": "PASS Y==bilinear+0.18 within 0.01m",
+   "max_adjacent_slope_pct": 13.03,
+   "mean_adjacent_slope_pct": 1.0,
+   "max_midpoint_facet_deviation_m": 2.578
+  }
+ },
+ "aerial_usgs": {
+  "service": "USGSImageryOnly",
+  "status": 200,
+  "bytes": 100824,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": [
+   512,
+   512
+  ],
+  "format": "JPEG",
+  "local_m_per_px": 3.91
+ },
+ "aerial_mi_2014": {
+  "service": "Michigan_NAIP_2014",
+  "status": 200,
+  "bytes": 53624,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": [
+   512,
+   512
+  ],
+  "format": "JP
+== Grand Rapids 42.963,-85.668 ==
+{
+ "lat": 42.963,
+ "lon": -85.668,
+ "dem": {
+  "status": 200,
+  "bytes": 66700,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": 50,
+  "local_posting_m": 40.0,
+  "merc_side_m": 2733.0,
+  "image_size": [
+   50,
+   50
+  ],
+  "tiepoint": [
+   -9537884.64,
+   5307708.27
+  ],
+  "requested_nw": [
+   -9537884.64,
+   5307708.27
+  ],
+  "scale_merc_m_per_px": [
+   54.66,
+   54.66
+  ],
+  "expected_scale": 54.66,
+  "registration": "PASS tiepoint<1px, scale<1%",
+  "valid_pct": 100.0,
+  "min_m": 180.2,
+  "max_m": 228.4,
+  "mean_m": 200.15,
+  "drape": {
+   "vertices": "41x41 @50m",
+   "nan_vertices": 0,
+   "offset_m": 0.18,
+   "max_impl_deviation_m": 0.0,
+   "assert": "PASS Y==bilinear+0.18 within 0.01m",
+   "max_adjacent_slope_pct": 24.17,
+   "mean_adjacent_slope_pct": 2.3,
+   "max_midpoint_facet_deviation_m": 3.289
+  }
+ },
+ "aerial_usgs": {
+  "service": "USGSImageryOnly",
+  "status": 200,
+  "bytes": 113654,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": [
+   512,
+   512
+  ],
+  "format": "JPEG",
+  "local_m_per_px": 3.91
+ },
+ "overpass": {
+  "status": 200,
+  "bytes": 804,
+  "latency_s": 0.0,
+  "cached": true,
+  "bbox": "42.954017,-85.680275,42.971983,-85.655725",
+  "half_m": 1000,
+  "counts_raw": [
+ 
+== Traverse City 44.763,-85.62 ==
+{
+ "lat": 44.763,
+ "lon": -85.62,
+ "dem": {
+  "status": 200,
+  "bytes": 66700,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": 50,
+  "local_posting_m": 40.0,
+  "merc_side_m": 2816.8,
+  "image_size": [
+   50,
+   50
+  ],
+  "tiepoint": [
+   -9532583.2,
+   5585695.94
+  ],
+  "requested_nw": [
+   -9532583.2,
+   5585695.94
+  ],
+  "scale_merc_m_per_px": [
+   56.336,
+   56.336
+  ],
+  "expected_scale": 56.336,
+  "registration": "PASS tiepoint<1px, scale<1%",
+  "valid_pct": 100.0,
+  "min_m": 176.2,
+  "max_m": 187.82,
+  "mean_m": 180.89,
+  "drape": {
+   "vertices": "41x41 @50m",
+   "nan_vertices": 0,
+   "offset_m": 0.18,
+   "max_impl_deviation_m": 0.0,
+   "assert": "PASS Y==bilinear+0.18 within 0.01m",
+   "max_adjacent_slope_pct": 14.28,
+   "mean_adjacent_slope_pct": 0.7,
+   "max_midpoint_facet_deviation_m": 1.872
+  }
+ },
+ "aerial_usgs": {
+  "service": "USGSImageryOnly",
+  "status": 200,
+  "bytes": 94980,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": [
+   512,
+   512
+  ],
+  "format": "JPEG",
+  "local_m_per_px": 3.91
+ },
+ "overpass": {
+  "status": 200,
+  "bytes": 806,
+  "latency_s": 0.0,
+  "cached": true,
+  "bbox": "44.754017,-85.632652,44.771983,-85.607348",
+  "half_m": 1000,
+  "counts_raw": [
+ 
+== Port Huron 42.977,-82.427 ==
+{
+ "lat": 42.977,
+ "lon": -82.427,
+ "dem": {
+  "status": 200,
+  "bytes": 66700,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": 50,
+  "local_posting_m": 40.0,
+  "merc_side_m": 2733.6,
+  "image_size": [
+   50,
+   50
+  ],
+  "tiepoint": [
+   -9177098.48,
+   5309838.48
+  ],
+  "requested_nw": [
+   -9177098.48,
+   5309838.48
+  ],
+  "scale_merc_m_per_px": [
+   54.673,
+   54.673
+  ],
+  "expected_scale": 54.673,
+  "registration": "PASS tiepoint<1px, scale<1%",
+  "valid_pct": 100.0,
+  "min_m": 175.37,
+  "max_m": 185.58,
+  "mean_m": 180.24,
+  "drape": {
+   "vertices": "41x41 @50m",
+   "nan_vertices": 0,
+   "offset_m": 0.18,
+   "max_impl_deviation_m": 0.0,
+   "assert": "PASS Y==bilinear+0.18 within 0.01m",
+   "max_adjacent_slope_pct": 10.25,
+   "mean_adjacent_slope_pct": 0.79,
+   "max_midpoint_facet_deviation_m": 0.967
+  }
+ },
+ "aerial_usgs": {
+  "service": "USGSImageryOnly",
+  "status": 200,
+  "bytes": 105459,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": [
+   512,
+   512
+  ],
+  "format": "JPEG",
+  "local_m_per_px": 3.91
+ },
+ "overpass": {
+  "status": 200,
+  "bytes": 802,
+  "latency_s": 0.0,
+  "cached": true,
+  "bbox": "42.968017,-82.439278,42.985983,-82.414722",
+  "half_m": 1000,
+  "counts_raw
+== Delton 42.508,-85.489 ==
+{
+ "lat": 42.508,
+ "lon": -85.489,
+ "dem": {
+  "status": 200,
+  "bytes": 66700,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": 50,
+  "local_posting_m": 40.0,
+  "merc_side_m": 2713.0,
+  "image_size": [
+   50,
+   50
+  ],
+  "tiepoint": [
+   -9517948.46,
+   5238738.27
+  ],
+  "requested_nw": [
+   -9517948.46,
+   5238738.27
+  ],
+  "scale_merc_m_per_px": [
+   54.261,
+   54.261
+  ],
+  "expected_scale": 54.261,
+  "registration": "PASS tiepoint<1px, scale<1%",
+  "valid_pct": 100.0,
+  "min_m": 267.3,
+  "max_m": 306.59,
+  "mean_m": 284.03,
+  "drape": {
+   "vertices": "41x41 @50m",
+   "nan_vertices": 0,
+   "offset_m": 0.18,
+   "max_impl_deviation_m": 0.0,
+   "assert": "PASS Y==bilinear+0.18 within 0.01m",
+   "max_adjacent_slope_pct": 22.38,
+   "mean_adjacent_slope_pct": 3.16,
+   "max_midpoint_facet_deviation_m": 1.803
+  }
+ },
+ "aerial_usgs": {
+  "service": "USGSImageryOnly",
+  "status": 200,
+  "bytes": 83945,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": [
+   512,
+   512
+  ],
+  "format": "JPEG",
+  "local_m_per_px": 3.91
+ },
+ "aerial_mi_2014": {
+  "service": "Michigan_NAIP_2014",
+  "status": 200,
+  "bytes": 58117,
+  "latency_s": 0.0,
+  "cached": true,
+  "px": [
+   512,
+   512
+  ],
+  "format": "JP
+== microsoft ==
+{
+ "quadkeys_covering_mi_bbox": 156,
+ "index": "raw/ms_dataset_links.csv (cached 2026-12-27, 2026-02-03 release URLs)",
+ "us_tiles_matched": 126,
+ "tiles_missing": [
+  "030220022",
+  "030220122",
+  "030220123",
+  "030220132",
+  "030220133",
+  "030220300",
+  "030221022",
+  "030221023",
+  "030221032",
+  "030221033",
+  "030221200",
+  "030221201",
+  "030221210",
+  "030221211",
+  "030221212",
+  "030221213",
+  "030221230",
+  "030221231",
+  "030221232",
+  "030221233",
+  "030222102",
+  "030222300",
+  "030223010",
+  "030223011",
+  "030223012",
+  "030223013",
+  "030223031",
+  "030223033",
+  "030223211",
+  "030223213"
+ ],
+ "summed_tile_bytes_approx": 1121963205,
+ "upload_dates": [
+  "2026-02-23"
+ ],
+ "sample_quadkeys": [
+  "021331133",
+  "021331311",
+  "021331313",
+  "021331331",
+  "021331333"
+ ],
+ "michigan_building_count": "unknown - not published in index (no per-tile count column)"
+}
+fresh downloads: 7632 failures: []

@@ -1,0 +1,748 @@
+{
+ "date": "2026-12-28",
+ "points": {
+  "Marquette": {
+   "lat": 46.543,
+   "lon": -87.395,
+   "dem": {
+    "status": 200,
+    "bytes": 66700,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": 50,
+    "local_posting_m": 40.0,
+    "merc_side_m": 2907.8,
+    "image_size": [
+     50,
+     50
+    ],
+    "tiepoint": [
+     -9730220.79,
+     5869250.36
+    ],
+    "requested_nw": [
+     -9730220.79,
+     5869250.36
+    ],
+    "scale_merc_m_per_px": [
+     58.156,
+     58.156
+    ],
+    "expected_scale": 58.156,
+    "registration": "PASS tiepoint<1px, scale<1%",
+    "valid_pct": 100.0,
+    "min_m": 182.91,
+    "max_m": 258.61,
+    "mean_m": 206.34,
+    "drape": {
+     "vertices": "41x41 @50m",
+     "nan_vertices": 0,
+     "offset_m": 0.18,
+     "max_impl_deviation_m": 0.0,
+     "assert": "PASS Y==bilinear+0.18 within 0.01m",
+     "max_adjacent_slope_pct": 32.92,
+     "mean_adjacent_slope_pct": 3.27,
+     "max_midpoint_facet_deviation_m": 3.979
+    }
+   },
+   "aerial_usgs": {
+    "service": "USGSImageryOnly",
+    "status": 200,
+    "bytes": 113457,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": [
+     512,
+     512
+    ],
+    "format": "JPEG",
+    "local_m_per_px": 3.91
+   },
+   "overpass": {
+    "status": 200,
+    "bytes": 804,
+    "latency_s": 0.0,
+    "cached": true,
+    "bbox": "46.534017,-87.408060,46.551983,-87.381940",
+    "half_m": 1000,
+    "counts_raw": [
+     2467,
+     835,
+     14,
+     1
+    ],
+    "counts": {
+     "buildings": 2467,
+     "highway_ways": 835,
+     "water": 14,
+     "place_nodes": 1
+    }
+   },
+   "tiger_places": {
+    "status": 200,
+    "bytes": 11,
+    "latency_s": 0.0,
+    "cached": true,
+    "count": 1
+   }
+  },
+  "Detroit": {
+   "lat": 42.331,
+   "lon": -83.046,
+   "dem": {
+    "status": 200,
+    "bytes": 66700,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": 50,
+    "local_posting_m": 40.0,
+    "merc_side_m": 2705.4,
+    "image_size": [
+     50,
+     50
+    ],
+    "tiepoint": [
+     -9245991.12,
+     5212044.01
+    ],
+    "requested_nw": [
+     -9245991.12,
+     5212044.01
+    ],
+    "scale_merc_m_per_px": [
+     54.108,
+     54.108
+    ],
+    "expected_scale": 54.108,
+    "registration": "PASS tiepoint<1px, scale<1%",
+    "valid_pct": 100.0,
+    "min_m": 173.69,
+    "max_m": 186.2,
+    "mean_m": 180.48,
+    "drape": {
+     "vertices": "41x41 @50m",
+     "nan_vertices": 0,
+     "offset_m": 0.18,
+     "max_impl_deviation_m": 0.0,
+     "assert": "PASS Y==bilinear+0.18 within 0.01m",
+     "max_adjacent_slope_pct": 13.03,
+     "mean_adjacent_slope_pct": 1.0,
+     "max_midpoint_facet_deviation_m": 2.578
+    }
+   },
+   "aerial_usgs": {
+    "service": "USGSImageryOnly",
+    "status": 200,
+    "bytes": 100824,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": [
+     512,
+     512
+    ],
+    "format": "JPEG",
+    "local_m_per_px": 3.91
+   },
+   "aerial_mi_2014": {
+    "service": "Michigan_NAIP_2014",
+    "status": 200,
+    "bytes": 53624,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": [
+     512,
+     512
+    ],
+    "format": "JPEG",
+    "local_m_per_px": 3.91
+   },
+   "overpass": {
+    "status": 200,
+    "bytes": 805,
+    "latency_s": 0.0,
+    "cached": true,
+    "bbox": "42.322017,-83.058151,42.339983,-83.033849",
+    "half_m": 1000,
+    "counts_raw": [
+     643,
+     4017,
+     12,
+     3
+    ],
+    "counts": {
+     "buildings": 643,
+     "highway_ways": 4017,
+     "water": 12,
+     "place_nodes": 3
+    }
+   },
+   "tiger_places": {
+    "status": 200,
+    "bytes": 11,
+    "latency_s": 0.0,
+    "cached": true,
+    "count": 1
+   }
+  },
+  "Grand Rapids": {
+   "lat": 42.963,
+   "lon": -85.668,
+   "dem": {
+    "status": 200,
+    "bytes": 66700,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": 50,
+    "local_posting_m": 40.0,
+    "merc_side_m": 2733.0,
+    "image_size": [
+     50,
+     50
+    ],
+    "tiepoint": [
+     -9537884.64,
+     5307708.27
+    ],
+    "requested_nw": [
+     -9537884.64,
+     5307708.27
+    ],
+    "scale_merc_m_per_px": [
+     54.66,
+     54.66
+    ],
+    "expected_scale": 54.66,
+    "registration": "PASS tiepoint<1px, scale<1%",
+    "valid_pct": 100.0,
+    "min_m": 180.2,
+    "max_m": 228.4,
+    "mean_m": 200.15,
+    "drape": {
+     "vertices": "41x41 @50m",
+     "nan_vertices": 0,
+     "offset_m": 0.18,
+     "max_impl_deviation_m": 0.0,
+     "assert": "PASS Y==bilinear+0.18 within 0.01m",
+     "max_adjacent_slope_pct": 24.17,
+     "mean_adjacent_slope_pct": 2.3,
+     "max_midpoint_facet_deviation_m": 3.289
+    }
+   },
+   "aerial_usgs": {
+    "service": "USGSImageryOnly",
+    "status": 200,
+    "bytes": 113654,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": [
+     512,
+     512
+    ],
+    "format": "JPEG",
+    "local_m_per_px": 3.91
+   },
+   "overpass": {
+    "status": 200,
+    "bytes": 804,
+    "latency_s": 0.0,
+    "cached": true,
+    "bbox": "42.954017,-85.680275,42.971983,-85.655725",
+    "half_m": 1000,
+    "counts_raw": [
+     1358,
+     3047,
+     7,
+     2
+    ],
+    "counts": {
+     "buildings": 1358,
+     "highway_ways": 3047,
+     "water": 7,
+     "place_nodes": 2
+    }
+   },
+   "tiger_places": {
+    "status": 200,
+    "bytes": 11,
+    "latency_s": 0.0,
+    "cached": true,
+    "count": 1
+   }
+  },
+  "Traverse City": {
+   "lat": 44.763,
+   "lon": -85.62,
+   "dem": {
+    "status": 200,
+    "bytes": 66700,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": 50,
+    "local_posting_m": 40.0,
+    "merc_side_m": 2816.8,
+    "image_size": [
+     50,
+     50
+    ],
+    "tiepoint": [
+     -9532583.2,
+     5585695.94
+    ],
+    "requested_nw": [
+     -9532583.2,
+     5585695.94
+    ],
+    "scale_merc_m_per_px": [
+     56.336,
+     56.336
+    ],
+    "expected_scale": 56.336,
+    "registration": "PASS tiepoint<1px, scale<1%",
+    "valid_pct": 100.0,
+    "min_m": 176.2,
+    "max_m": 187.82,
+    "mean_m": 180.89,
+    "drape": {
+     "vertices": "41x41 @50m",
+     "nan_vertices": 0,
+     "offset_m": 0.18,
+     "max_impl_deviation_m": 0.0,
+     "assert": "PASS Y==bilinear+0.18 within 0.01m",
+     "max_adjacent_slope_pct": 14.28,
+     "mean_adjacent_slope_pct": 0.7,
+     "max_midpoint_facet_deviation_m": 1.872
+    }
+   },
+   "aerial_usgs": {
+    "service": "USGSImageryOnly",
+    "status": 200,
+    "bytes": 94980,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": [
+     512,
+     512
+    ],
+    "format": "JPEG",
+    "local_m_per_px": 3.91
+   },
+   "overpass": {
+    "status": 200,
+    "bytes": 806,
+    "latency_s": 0.0,
+    "cached": true,
+    "bbox": "44.754017,-85.632652,44.771983,-85.607348",
+    "half_m": 1000,
+    "counts_raw": [
+     2495,
+     1714,
+     28,
+     4
+    ],
+    "counts": {
+     "buildings": 2495,
+     "highway_ways": 1714,
+     "water": 28,
+     "place_nodes": 4
+    }
+   },
+   "tiger_places": {
+    "status": 200,
+    "bytes": 11,
+    "latency_s": 0.0,
+    "cached": true,
+    "count": 1
+   }
+  },
+  "Port Huron": {
+   "lat": 42.977,
+   "lon": -82.427,
+   "dem": {
+    "status": 200,
+    "bytes": 66700,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": 50,
+    "local_posting_m": 40.0,
+    "merc_side_m": 2733.6,
+    "image_size": [
+     50,
+     50
+    ],
+    "tiepoint": [
+     -9177098.48,
+     5309838.48
+    ],
+    "requested_nw": [
+     -9177098.48,
+     5309838.48
+    ],
+    "scale_merc_m_per_px": [
+     54.673,
+     54.673
+    ],
+    "expected_scale": 54.673,
+    "registration": "PASS tiepoint<1px, scale<1%",
+    "valid_pct": 100.0,
+    "min_m": 175.37,
+    "max_m": 185.58,
+    "mean_m": 180.24,
+    "drape": {
+     "vertices": "41x41 @50m",
+     "nan_vertices": 0,
+     "offset_m": 0.18,
+     "max_impl_deviation_m": 0.0,
+     "assert": "PASS Y==bilinear+0.18 within 0.01m",
+     "max_adjacent_slope_pct": 10.25,
+     "mean_adjacent_slope_pct": 0.79,
+     "max_midpoint_facet_deviation_m": 0.967
+    }
+   },
+   "aerial_usgs": {
+    "service": "USGSImageryOnly",
+    "status": 200,
+    "bytes": 105459,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": [
+     512,
+     512
+    ],
+    "format": "JPEG",
+    "local_m_per_px": 3.91
+   },
+   "overpass": {
+    "status": 200,
+    "bytes": 802,
+    "latency_s": 0.0,
+    "cached": true,
+    "bbox": "42.968017,-82.439278,42.985983,-82.414722",
+    "half_m": 1000,
+    "counts_raw": [
+     147,
+     1036,
+     7,
+     1
+    ],
+    "counts": {
+     "buildings": 147,
+     "highway_ways": 1036,
+     "water": 7,
+     "place_nodes": 1
+    }
+   },
+   "tiger_places": {
+    "status": 200,
+    "bytes": 11,
+    "latency_s": 0.0,
+    "cached": true,
+    "count": 1
+   }
+  },
+  "Delton": {
+   "lat": 42.508,
+   "lon": -85.489,
+   "dem": {
+    "status": 200,
+    "bytes": 66700,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": 50,
+    "local_posting_m": 40.0,
+    "merc_side_m": 2713.0,
+    "image_size": [
+     50,
+     50
+    ],
+    "tiepoint": [
+     -9517948.46,
+     5238738.27
+    ],
+    "requested_nw": [
+     -9517948.46,
+     5238738.27
+    ],
+    "scale_merc_m_per_px": [
+     54.261,
+     54.261
+    ],
+    "expected_scale": 54.261,
+    "registration": "PASS tiepoint<1px, scale<1%",
+    "valid_pct": 100.0,
+    "min_m": 267.3,
+    "max_m": 306.59,
+    "mean_m": 284.03,
+    "drape": {
+     "vertices": "41x41 @50m",
+     "nan_vertices": 0,
+     "offset_m": 0.18,
+     "max_impl_deviation_m": 0.0,
+     "assert": "PASS Y==bilinear+0.18 within 0.01m",
+     "max_adjacent_slope_pct": 22.38,
+     "mean_adjacent_slope_pct": 3.16,
+     "max_midpoint_facet_deviation_m": 1.803
+    }
+   },
+   "aerial_usgs": {
+    "service": "USGSImageryOnly",
+    "status": 200,
+    "bytes": 83945,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": [
+     512,
+     512
+    ],
+    "format": "JPEG",
+    "local_m_per_px": 3.91
+   },
+   "aerial_mi_2014": {
+    "service": "Michigan_NAIP_2014",
+    "status": 200,
+    "bytes": 58117,
+    "latency_s": 0.0,
+    "cached": true,
+    "px": [
+     512,
+     512
+    ],
+    "format": "JPEG",
+    "local_m_per_px": 3.91
+   },
+   "overpass": {
+    "status": 200,
+    "bytes": 794,
+    "latency_s": 0.0,
+    "cached": true,
+    "bbox": "42.499017,-85.501186,42.516983,-85.476814",
+    "half_m": 1000,
+    "counts_raw": [
+     0,
+     27,
+     2,
+     0
+    ],
+    "counts": {
+     "buildings": 0,
+     "highway_ways": 27,
+     "water": 2,
+     "place_nodes": 0
+    }
+   },
+   "tiger_places": {
+    "status": 200,
+    "bytes": 11,
+    "latency_s": 0.0,
+    "cached": true,
+    "count": 0
+   }
+  }
+ },
+ "services": {
+  "3dep": {
+   "status": 200,
+   "bytes": 11124,
+   "copyrightText": "USGS National Map 3D Elevation Program (3DEP). December 22, 2026.",
+   "description": "The USGS 3D Elevation Program (3DEP) Bare Earth DEM Dynamic service is based on multi-resolution USGS DEM sources and provides dynamic functions for visualization. These functions include: Hillshade, Aspect Map, Hillshade Stretched, Multi-directional Hillshade, Slope Map, Elevation Tinted Hillshade, Contour. In addition the OGC Web Map Service (WMS) and Web Coverage Service (WCS) interfaces are en",
+   "serviceDescription": "The USGS 3D Elevation Program (3DEP) Bare Earth DEM Dynamic service is based on multi-resolution USGS DEM sources and provides dynamic functions for visualization. These functions include: Hillshade, Aspect Map, Hillshade Stretched, Multi-directional Hillshade, Slope Map, Elevation Tinted Hillshade, Contour. In addition the OGC Web Map Service (WMS) and Web Coverage Service (WCS) interfaces are en",
+   "name": "3DEPElevation"
+  },
+  "imageryonly": {
+   "status": 200,
+   "bytes": 9263,
+   "copyrightText": "USDA, USGS The National Map: Orthoimagery. Data refreshed June, 2024.v1.2",
+   "description": "USGS Imagery Only is a tile cache base map service of orthoimagery in The National Map visible to the 1:9,028 zoom scale. Orthoimagery data are typically high resolution aerial images that combine the visual attributes of an aerial photograph with the spatial accuracy and reliability of a planimetric map. USGS digital orthoimage resolution may vary from 6 inches to 1 meter. In the former resolutio",
+   "serviceDescription": "USGS Imagery Only is a tile cache base map service of orthoimagery in The National Map visible to the 1:9,028 zoom scale. Orthoimagery data are typically high resolution aerial images that combine the visual attributes of an aerial photograph with the spatial accuracy and reliability of a planimetric map. USGS digital orthoimage resolution may vary from 6 inches to 1 meter. In the former resolutio",
+   "layers": [
+    {
+     "id": 0,
+     "name": "Layers"
+    }
+   ]
+  },
+  "naipplus": {
+   "status": 200,
+   "bytes": 7632,
+   "copyrightText": "USGS, USDA, The National Map: Orthoimagery. March 12, 2025.",
+   "description": "The USGS NAIP Plus service from The National Map consists of National Agriculture Imagery Program (NAIP) and high resolution orthoimagery (HRO) that combine the visual attributes of an aerial photograph with the spatial accuracy and reliability of a map. Digital orthoimage resolution may vary from 6 inches to 1 meter. In the former resolution, every pixel in an orthoimage covers a six inch square",
+   "serviceDescription": "The USGS NAIP Plus service from The National Map consists of National Agriculture Imagery Program (NAIP) and high resolution orthoimagery (HRO) that combine the visual attributes of an aerial photograph with the spatial accuracy and reliability of a map. Digital orthoimage resolution may vary from 6 inches to 1 meter. In the former resolution, every pixel in an orthoimage covers a six inch square",
+   "name": "USGSNAIPPlus"
+  },
+  "mi_naip_2014": {
+   "status": 200,
+   "bytes": 4443,
+   "description": "Image service containing 2014 NAIP data for the state of Michigan. The default view is natural color imagery with an optional color IR view available.",
+   "serviceDescription": "Image service containing 2014 NAIP data for the state of Michigan. The default view is natural color imagery with an optional color IR view available.",
+   "name": "Michigan_NAIP_2014"
+  },
+  "tigerweb_places": {
+   "status": 200,
+   "bytes": 11804,
+   "copyrightText": "Source: U.S. Census Bureau",
+   "description": "Estates, County Subdivisions, Subbarrios, Consolidated Cities, Incorporated Places, and Census Designated Places",
+   "serviceDescription": "Estates, County Subdivisions, Subbarrios, Consolidated Cities, Incorporated Places, and Census Designated Places",
+   "layers": [
+    {
+     "id": 0,
+     "name": "Estates"
+    },
+    {
+     "id": 1,
+     "name": "County Subdivisions"
+    },
+    {
+     "id": 2,
+     "name": "Subbarrios"
+    },
+    {
+     "id": 3,
+     "name": "Consolidated Cities"
+    },
+    {
+     "id": 4,
+     "name": "Incorporated Places"
+    },
+    {
+     "id": 5,
+     "name": "Census Designated Places"
+    },
+    {
+     "id": 6,
+     "name": "ACS 2026"
+    },
+    {
+     "id": 7,
+     "name": "Estates"
+    },
+    {
+     "id": 8,
+     "name": "County Subdivisions"
+    },
+    {
+     "id": 9,
+     "name": "Subbarrios"
+    },
+    {
+     "id": 10,
+     "name": "Consolidated Cities"
+    },
+    {
+     "id": 11,
+     "name": "Incorporated Places"
+    },
+    {
+     "id": 12,
+     "name": "Census Designated Places"
+    },
+    {
+     "id": 13,
+     "name": "ACS 2025"
+    },
+    {
+     "id": 14,
+     "name": "Estates"
+    },
+    {
+     "id": 15,
+     "name": "County Subdivisions"
+    },
+    {
+     "id": 16,
+     "name": "Subbarrios"
+    },
+    {
+     "id": 17,
+     "name": "Consolidated Cities"
+    },
+    {
+     "id": 18,
+     "name": "Incorporated Places"
+    },
+    {
+     "id": 19,
+     "name": "Census Designated Places"
+    },
+    {
+     "id": 20,
+     "name": "Census 2020"
+    },
+    {
+     "id": 21,
+     "name": "Estates"
+    },
+    {
+     "id": 22,
+     "name": "County Subdivisions"
+    },
+    {
+     "id": 23,
+     "name": "Subbarrios"
+    },
+    {
+     "id": 24,
+     "name": "Consolidated Cities"
+    },
+    {
+     "id": 25,
+     "name": "Incorporated Places"
+    },
+    {
+     "id": 26,
+     "name": "Census Designated Places"
+    }
+   ]
+  }
+ },
+ "failures": [],
+ "tiger_incorporated_places_layer": 4,
+ "microsoft": {
+  "quadkeys_covering_mi_bbox": 156,
+  "index": "raw/ms_dataset_links.csv (cached 2026-12-27, 2026-02-03 release URLs)",
+  "us_tiles_matched": 126,
+  "tiles_missing": [
+   "030220022",
+   "030220122",
+   "030220123",
+   "030220132",
+   "030220133",
+   "030220300",
+   "030221022",
+   "030221023",
+   "030221032",
+   "030221033",
+   "030221200",
+   "030221201",
+   "030221210",
+   "030221211",
+   "030221212",
+   "030221213",
+   "030221230",
+   "030221231",
+   "030221232",
+   "030221233",
+   "030222102",
+   "030222300",
+   "030223010",
+   "030223011",
+   "030223012",
+   "030223013",
+   "030223031",
+   "030223033",
+   "030223211",
+   "030223213"
+  ],
+  "summed_tile_bytes_approx": 1121963205,
+  "upload_dates": [
+   "2026-02-23"
+  ],
+  "sample_quadkeys": [
+   "021331133",
+   "021331311",
+   "021331313",
+   "021331331",
+   "021331333"
+  ],
+  "michigan_building_count": "unknown - not published in index (no per-tile count column)"
+ },
+ "fresh_download_bytes": 7632
+}

@@ -1,0 +1,165 @@
+OK   id exists: aerialOn
+OK   id exists: aerialnote
+OK   id exists: barhide
+OK   id exists: barshow
+OK   id exists: c
+OK   id exists: chips
+OK   id exists: compass
+OK   id exists: coords
+OK   id exists: dayauto
+OK   id exists: dl-ver
+OK   id exists: dl-web
+OK   id exists: dl-zip
+OK   id exists: dlclose
+OK   id exists: dlpanel
+OK   id exists: download
+OK   id exists: era
+OK   id exists: eranote
+OK   id exists: eraval
+OK   id exists: flybtn
+OK   id exists: go
+OK   id exists: hud
+OK   id exists: hudtoggle
+OK   id exists: joy
+OK   id exists: joyknob
+OK   id exists: labels
+OK   id exists: loadfill
+OK   id exists: loading
+OK   id exists: loadmsg
+OK   id exists: near
+OK   id exists: perf
+OK   id exists: phver
+OK   id exists: phwalk
+OK   id exists: q
+OK   id exists: results
+OK   id exists: share
+OK   id exists: sliders
+OK   id exists: slidertoggle
+OK   id exists: status
+OK   id exists: tfly
+OK   id exists: tod
+OK   id exists: todval
+OK   id exists: tspeed
+OK   id exists: updatebanner
+OK   id exists: updateclose
+OK   id exists: updatetext
+OK   id exists: vegOn
+OK   id exists: wikpanel
+OK   control wired: aerialOn
+OK   control wired: aerialnote
+OK   control wired: barhide
+OK   control wired: barshow
+OK   control wired: crAnchor
+OK   control wired: crBasis
+OK   control wired: crBox
+OK   control wired: crName
+OK   control wired: crSources
+OK   control wired: crTowns
+OK   control wired: createBtn
+OK   control wired: createBtn2
+OK   control wired: dayauto
+OK   control wired: dl-web
+OK   control wired: dl-zip
+OK   control wired: dlCreate
+OK   control wired: dlImprove
+OK   control wired: dlclose
+OK   control wired: download
+OK   control wired: era
+OK   control wired: flybtn
+OK   control wired: go
+OK   control wired: hudtoggle
+OK   control wired: impBasis
+OK   control wired: impCiteTitle
+OK   control wired: impCiteUrl
+OK   control wired: impCurrent
+OK   control wired: impField
+OK   control wired: impProposed
+OK   control wired: impTarget
+OK   control wired: impTier
+OK   control wired: improveBtn
+OK   control wired: joy
+OK   control wired: loadbar
+OK   control wired: phwalk
+OK   control wired: q
+OK   control wired: share
+OK   control wired: slidertoggle
+OK   control wired: tdown
+OK   control wired: tfly
+OK   control wired: tod
+OK   control wired: tspeed
+OK   control wired: tup
+OK   control wired: updateclose
+OK   control wired: vegOn
+OK   control wired: wikBuild
+OK   control wired: wikCopy
+OK   control wired: wikCreate
+OK   control wired: wikDownload
+OK   control wired: wikGithub
+OK   control wired: wikGithubLink
+OK   control wired: wikImprove
+OK   control wired: wikName
+OK   control wired: wikSign
+OK   control wired: wikTabCreate
+OK   control wired: wikTabImprove
+OK   control wired: wikcard
+OK   control wired: wikclose
+OK   control wired: wikjson
+OK   control wired: wikmsg
+OK   control wired: wikpanel
+OK   control wired: wikrow
+OK   strafe right-hand vector
+OK   compass bearing formula
+OK   look-right signs match Port Huron
+OK   Walk is an in-map transport button, not a page link
+OK   full flagship build secondary link labelled
+OK   switchRegion present
+OK   PH manifest fetched live on transport
+OK   PH layer fetched live: buildings.json
+OK   PH layer fetched live: streets.json
+OK   PH layer fetched live: water.json
+OK   PH layer fetched live: index.json
+OK   PH layer fetched live: trees-index.json
+OK   PH aerial + tree tiles streamed live near camera
+OK   share link encodes region, load restores it
+OK   extension/flagship identity copy in UI
+OK   offline zip honesty for Port Huron region
+OK   version 1.0.0 in index
+OK   parity control present: parSign
+OK   parity control present: parWx
+OK   parity control present: parSound
+OK   parity control present: parTraf
+OK   parity control present: parDensity
+OK   parity control present: parGhost
+OK   parity control present: parDrive
+OK   parity control present: parEnter
+OK   parity control present: parBoat
+OK   parity hooks wired (tick/era/region/tiles)
+OK   canonical parity keys G/E/I + D-pad down
+OK   parity honesty labels in module
+OK   wiki control present: improveBtn
+OK   wiki control present: createBtn
+OK   wiki control present: createBtn2
+OK   wiki control present: wikpanel
+OK   wiki control present: wikBuild
+OK   wiki control present: wikSign
+OK   wiki control present: wikDownload
+OK   wiki control present: wikCopy
+OK   wiki control present: wikGithubLink
+OK   wiki control present: impTarget
+OK   wiki control present: crName
+OK   wiki control present: wikName
+OK   kind 1837 append-only + signer-extension signing
+OK   honest submission paths, no fake success, no nsec form
+OK   gamepad D-pad right improve
+OK   search-result Improve buttons
+OK   client validator mirrors tier law
+OK   pitched roof generator present
+OK   roofs wired in Michigan + Port Huron extension renderers
+OK   roof stats + near/far LOD wired
+OK   no Port Huron data files bundled in Michigan site/data
+OK   southern counties band wired (module + town buttons)
+OK   bands exactly 30 counties, county 31 not started
+OK   normalized address search wired detail+bands, lazy index re-run
+OK   water elevation + canopy aging wired in detail region
+
+RESULT: ALL OK (163 checks)

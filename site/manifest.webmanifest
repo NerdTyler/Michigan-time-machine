@@ -1,0 +1,6 @@
+{"name":"Michigan Time Machine","short_name":"MI Time Machine",
+ "description":"Walkable 1:1 Michigan, era slider 1830-2026. Extension of the Port Huron Time Machine; Port Huron is the flagship region.",
+ "start_url":"./","scope":"./","display":"standalone","background_color":"#102a20",
+ "theme_color":"#102a20",
+ "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+          {"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}

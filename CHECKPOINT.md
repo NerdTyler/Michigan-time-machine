@@ -1,7 +1,7 @@
 # Michigan Time Machine — Delton region data lane CHECKPOINT
 
 Date: 2026-12-27. Status: slice-1 data package baked + validated. **Not deployed.**
-the maintainer order: second time machine Delton/Prairieville/Banfield/Plainwell MI,
+Tyler order: second time machine Delton/Prairieville/Banfield/Plainwell MI,
 called **Michigan Time Machine**; Port Huron map included in proper location,
 kept up to date based on the Port Huron one (referenced/synced, not rebaked).
 
@@ -94,8 +94,8 @@ full_fidelity 20 MB.
 2. Era data: county parcel/year-built (Barry/Allegan/Kalamazoo), Sanborn
    (Plainwell/Delton), directories, historic aerials — OSM year coverage is 1.
 3. Address fill (county E911/address points, open?) — 631 is thin.
-4. Engine/site build + the maintainer/native QA; museum-grade rules carry over.
-5. Deploy only on the maintainer order (none given for this lane).
+4. Engine/site build + Tyler/native QA; museum-grade rules carry over.
+5. Deploy only on Tyler order (none given for this lane).
 
 ## Slice 1 published 2026-12-27
 Michigan Time Machine v0.1.0 live https://argutus.party/games/michigan-time-machine/
@@ -109,7 +109,7 @@ Honest cuts: aerial 5/308, addresses 631, year-built ~1, interiors/standalone/
 bespoke landmarks/tours queued slices. Scope: entirety of Michigan eventually.
 
 ## Contributor instructions + academic standards 2026-12-27
-the maintainer: "instructions for other people's agents to contribute to the
+Tyler: "instructions for other people's agents to contribute to the
 Michigan map" + "use academic research standards so the museum can
 use it". CONTRIBUTING.md (repo root + site/contributing.md, linked
 from site panel "Contribute") and AGENTS.md agent brief written:
@@ -131,7 +131,7 @@ next manifest rebuild. This lane deploys contributing.md +
 index.html only.
 
 ## Contributor rules expansion 2026-12-27 (rules v1.1.0)
-the maintainer: "Expand the rules so agents and humans can use it with room
+Tyler: "Expand the rules so agents and humans can use it with room
 for expansion later on and anything you think we should add".
 CONTRIBUTING.md sections 6-14 added: rules versioning/extension
 (patch/minor/major, regional supplements tighten-only), contributor
@@ -143,7 +143,7 @@ errata, archival/preservation/deprecation, expansion templates
 site/contributing.md synced. Publish: contributing.md only, so the
 concurrent expand-search lane is not shipped half-landed.
 
-## Expanded search 2026-12-27 (the maintainer: "Expand your search i guess?")
+## Expanded search 2026-12-27 (Tyler: "Expand your search i guess?")
 - Addresses 631 -> 19,384 (Barry AddressPoints 8,796 + Allegan address
   points 10,390 + OSM, deduped/extent-filtered; Kalamazoo situs fields
   null/redacted public layer, southern-strip gap named).
@@ -157,7 +157,7 @@ concurrent expand-search lane is not shipped half-landed.
 - Year-built/Sanborn/historic inventory: research-expanded-sources.md.
   Sanborn LOC PD Plainwell 6/14, Otsego 6/23, Richland 3/3; Delton etc
   none found. Year-built no free bulk route; Regrid $300/$500/$150 per
-  county 56-75%, derivative OK raw redistribution forbidden (the maintainer
+  county 56-75%, derivative OK raw redistribution forbidden (Tyler
   paid decision). No statewide open address layer (MGF internal,
   NG911 restricted, MI not in NAD).
 - Manifest absolute-path leak stripped; counts from actual files.
@@ -165,7 +165,7 @@ concurrent expand-search lane is not shipped half-landed.
   111,296,467 B sha256 112c0fa3... and deployed (see below).
 
 ## Realtor/listing exterior + tree reference 2026-12-27 (rules v1.2.0)
-the maintainer: "You can also use realtor pages especially for outside images and
+Tyler: "You can also use realtor pages especially for outside images and
 tree placement". Aggregate town-level look-notes only (~20 deduped listing
 observations: Delton 7, Plainwell 3, Prairieville 6, Banfield/Johnstown 4;
 current-market/for-sale biased; listing/search text + structured fields
@@ -189,11 +189,11 @@ pipeline/listing_reference.py (deterministic).
   deployed v0.1.3 (zip 111,593,976 B sha256 e1525d5c...), live verified:
   version.json 0.1.3, live index sha256 == local, live trees_listing
   9,229, manifest counts match, contributing rule live, zip range 206,
-  page 200. the maintainer QA owed: eye-level Plainwell porch/street trees, Delton
+  page 200. Tyler QA owed: eye-level Plainwell porch/street trees, Delton
   ranch/deck, Prairieville lake canopy, Banfield farmstead fruit trees;
   Deck/phone perf.
 
-## Audit + known-gaps fix 2026-12-28 (the maintainer: "Audit it and fix the known gaps") — v0.1.4 LIVE
+## Audit + known-gaps fix 2026-12-28 (Tyler: "Audit it and fix the known gaps") — v0.1.4 LIVE
 Full audit: AUDIT-2026-12-28.md + pipeline/audit.py + raw/audit-2026-12-28.json.
 Baseline live==local v0.1.3 verified by hash/counts; shipped scan clean
 (personal/home-path/tailnet/LAN/token counts all 0).
@@ -202,7 +202,7 @@ Fixed (before -> after):
   estimated-stock CDF (1830 0% / 1900 8% / 1940 22% / 1980 70% /
   2026 100%, manifest era_model + UI label); motorway/trunk hidden
   pre-1961, abandoned rail gated 1888-1937; modern roads/water/
-  canopy labelled. Year-known still 1/46,907 (Regrid paid = the maintainer).
+  canopy labelled. Year-known still 1/46,907 (Regrid paid = Tyler).
 - Aerial: 308 chunks/96.4 MB shipped but never rendered -> streamed
   near camera (load <4.2 km, unload >6 km), era-gated 2015+,
   vintage labelled (2022 sampled centre, per-chunk unverified).
@@ -241,13 +241,13 @@ Live-verified: version.json 0.1.4, live index sha256 ec5fdc69...
 == local, live manifest counts (46,907 / 19,384 / 1,230 ranges /
 20 landmarks / 35,848 trees / rail 38), live trees 26,619, zip
 range 206/112,503,089, siblings games/ + PortHuron + root hashes
-unchanged. the maintainer QA owed: era slider feel, aerial streaming on
+unchanged. Tyler QA owed: era slider feel, aerial streaming on
 Deck/phone, landmark look, TIGER search in Richland/Gull Lake.
 Gated: Regrid year-built paid decision, Kalamazoo licence
 clarification, Sanborn digitising, interiors/standalone/tours.
 
 ## Kalamazoo County + Battle Creek expansion 2026-12-28 — v0.2.0 LIVE
-the maintainer: "add kalamazoo county" / "i want kalamazoo and battle creek
+Tyler: "add kalamazoo county" / "i want kalamazoo and battle creek
 added". Full record: KALAMAZOO-2026-12-28.md; landmark research:
 research-kalamazoo-battlecreek.md (Street View was not viewed).
 Extent lon -85.78..-85.12, lat 42.05..42.58 (Census TIGERweb Jan 1
@@ -284,14 +284,14 @@ zip range 206/323,187,853, siblings games/ + PortHuron + root
 hashes unchanged.
 Gated: Kalamazoo + Calhoun county address points (licence unstated /
 no point layer), Regrid year-built paid decision, Sanborn
-digitising, interiors/standalone/tours, the maintainer native QA (Kalamazoo/
+digitising, interiors/standalone/tours, Tyler native QA (Kalamazoo/
 Battle Creek eye-level, tile streaming on Deck/phone, era feel).
 Cut landmarks (no anchor): Federal Center/Sanitarium, Old Post
 Office, historic depot, Post plant; Sojourner Truth Monument point
 feature; Fort Custer dispersed.
 
 ## UI parity + museum-grade 2026-12-28 — v0.3.0
-the maintainer: "make the ui the same as the port huron time machine" +
+Tyler: "make the ui the same as the port huron time machine" +
 "michigan time machine will be for museum also". Full record:
 UI-PARITY-2026-12-28.md (inventory table ported/adapted/omitted).
 PH shell ported verbatim (CSS, hud/where/bar/sliders/dlpanel/
@@ -311,9 +311,132 @@ large text/reduced motion/about-sources launcher, acknowledgment
 + credits. Museum queue: enterable era interiors/basements +
 style persistence, hero Blender models, demolished ghosts,
 traffic/weather/soundscape/photo-spots, standalone app, Sanborn
-digitising. Nothing sent to any museum until the maintainer says so.
+digitising. Nothing sent to any museum until Tyler says so.
 Proof: JS syntax OK, wiring audit 84 checks ALL OK
 (ui-proof/wiring-audit.txt), local serve smoke 200s, validate.py
 ALL OK, private scan clean. Screenshots NOT taken: VM chromium
-refuses startup without Hatch WebGL domain policy; the maintainer eye QA
+refuses startup without Hatch WebGL domain policy; Tyler eye QA
 owed (desktop/Deck/phone look + feel, kiosk attract, tour stops).
+
+## Port Huron in-map + controls fix 2026-12-28 — v0.4.0 LIVE
+Tyler: "why does the port huron one open the port huron page instead
+of transporting to port huron region of the map. also why are the
+controls left and right backwards" + architecture ruling: Michigan
+Time Machine is an EXTENSION of Port Huron Time Machine for people
+outside Port Huron, Port Huron flagship getting specific love (one
+Time Machine; bespoke/hero/interior depth defaults Port Huron first;
+Michigan regions broader coverage, same engine/UI/laws). Recorded in
+AGENTS.md, CONTRIBUTING.md + site copy, UI HUD/regions/about/download.
+Full record: REGION-CONTROLS-2026-12-28.md.
+Controls root cause: z-south frame strafe vector was left-hand
+(A/D/arrows/joystick-x/gamepad-left-stick inverted) and compass
+mirrored; mouse/drag/right-stick look and tour atan2 were already
+correct vs Port Huron signs and were not flipped. Fixed strafe to
+right-hand (-cos yaw, sin yaw), compass bearing 180-yaw_deg.
+ui-proof/controls-test.py ALL OK (pre-fix 3 failures).
+Walk now transports in-page to the Port Huron flagship region;
+adapter fetches live /PortHuron/data/* on transport only (synced,
+never rebaked/bundled; Michigan initial load unchanged): buildings
+148,666 (51,437 documented-year gate, 97,229 unknown labelled
+estimated share), streets 29,269 born-gated, water 1,461, trees
+601,375 tile-streamed, modern aerial 2015+ chunk-streamed, search
+89,611 addresses. Way back via Walk toggle/chips/town buttons;
+museum tours switch back; share link carries region. Cuts named in
+UI: flat extension ground (dem.bin 69.68MB uncompressed; relief in
+full flagship build), interiors/traffic/weather/ghosts/heroes/
+era-aerial/footways stay in full Port Huron build (secondary link).
+Self-host zip: Port Huron needs live connection, not bundled.
+Proof: wiring audit 88 checks, region-transport-test ALL OK,
+validate.py ALL OK, private scan clean, zip 323,222,383 B sha256
+926fd5ab..., deployed rsync, live version 0.4.0 + index hash ==
+local + manifest counts + zip range 206 + PH endpoints 200 +
+siblings unchanged. Screenshots not taken (renderer blocked).
+Tyler QA owed: D/mouse feel, Walk there and back, Deck/phone.
+
+## Wikipedia regions phase 2 2026-12-28 — v0.5.0 LIVE
+Improve/Create-a-region UI in Port Huron shell (HUD, search-result
+Improve, D-pad right), proposal builder mirroring validator,
+kind 1837 append-only signed proposals via signer extension,
+signed-event export + GitHub issue working today; relay publish
+honestly gated (flat whitelist, no per-kind exemption in
+nostr-rs-relay — separate proposal relay/proxy is the route).
+Rules v1.3.0 s15, publish-gate region approval. Wiring 142,
+validate ALL OK, zip 323,229,328 sha256 069ef138..., live index
+hash == local, counts unchanged. Record: WIKI-REGIONS-2026-12-28.md.
+Index released to parity lane. Tyler QA: forms + signing + Deck.
+
+## Parity build slices 2026-12-28 — v0.6.0/v0.7.0/v0.8.0 LIVE
+Port Huron systems parity in Michigan regions (parity.js): signage
+12,146 measured OSM nodes; NOAA GHCN weather 6 stations/72,542
+station-days documented + estimated fallback labelled; procedural
+soundscape off-default; era traffic/people fictional aggregate +
+density; drive E; ghosts G estimated; archetype interiors I
+private-home boundary; hero system 48 placements; dressing
+flags/poles/animals/storefronts/pools/playgrounds; boat/swim; rail
+trains; era aerial epochs 1998-2014 streamed Michigan imagery
+services; GTFS transit 1,051 stops/26 routes modern-only; PWA
+standalone; photo spots 11 LOC rights-cleared (36/48 checked).
+Scoreboard 27 have / 11 partial / 3 missing of 38. Validate ALL OK,
+wiring 156, controls+transport ALL OK, runtime test ALL OK, live
+hashes == local. Screenshots not taken (renderer blocked).
+Record: PARITY-2026-12-28.md. Tyler QA: eye-level/Deck/phone/kiosk,
+drive/ghost/interior keys, weather dates, photo fade, PWA install.
+
+## Content gates 2026-12-28 — v0.8.1 LIVE
+Photo rights complete: 137/137 LOC candidates checked, 96 cleared /
+22 qualified / 19 not cleared; 14 spots shipped (+Kellogg HQ 1987,
+Campus Talk, Federal Center lobby). Research files:
+research-landmark-interiors-statues-events.md (44 candidates, 36
+label-ready, 8 gated), research-pre1998-aerial-pricing.md (1992-93
+USGS DOQ/NAPP likely free/public-domain, ERS account Tyler step;
+MSU $30/frame licence unpublished; nothing bought). Validate ALL
+OK, wiring 156, controls+transport ALL OK, live hash == local,
+zip range 206. Record: PARITY-2026-12-28.md.
+
+## Interiors/statues/events labels 2026-12-28 — v0.8.2 LIVE
+Tyler approved shipping the 36 ship-ready labels: 9 interiors,
+9 statues/monuments, 18 events appended to exhibit labels
+(84 total with 48 landmark), documented tier, estimated placement
+labelled, eraFrom/eraTo gating, search integration, text only —
+no photo/plan/sculpture geometry (rights gated). S-grade sources
+opened and checked before publish; conflicts preserved (Chenery
+seats, City Hall 1931 vs marker 1933, Fountain controversy both
+sides, founding labels carry Potawatomi presence). Gated 8 named
+in PARITY-2026-12-28.md. Validate/wiring156/controls/transport/
+wiki ALL OK, zip 329,877,676 sha256 1bb6d707..., live hash ==
+local. Record: PARITY-2026-12-28.md, pipeline/build_content_labels.py.
+
+## Underground Railroad Memorial label 2026-12-28 — v0.8.3 LIVE
+Tyler: "Underground Railroad didnt happen?" Clarified: the gate was
+the memorial dedication-date conflict (1993 vs 1994), never the
+history. Plaque dated 1993 + installed Oct 1993 (WMU/Clio) wins era
+start; 1994 catalogue claims preserved in label text. Labels 85,
+gated 7 remain. Validate/wiring156/controls/transport/wiki ALL OK,
+live hash == local. Record: PARITY-2026-12-28.md.
+
+## Roofs + aerial drape 2026-12-28 — v0.8.4 LIVE
+Tyler QA: "why no roofs on the buildings?" + satellite drape check.
+Generic buildings had flat caps only; now pitched gable/hip
+estimated-archetype roofs (93,653 gable / 98,418 hip / 11,633 flat
+of 203,704 classified; flat retained commercial/industrial/school/
+large; near pitched, far flat LOD), Michigan + Port Huron extension
+view. Aerial chunks drape 48x48 (~41.7 m) on 40 m DEM +0.18 m,
+terrain mesh ~150 m spacing. Tests ui-proof/roofs-test.mjs +
+drape-test.mjs ALL OK; validate/wiring 159/controls/transport/wiki
+ALL OK; zip 329,881,725 sha256 fac901f7...; live-verified hash ==
+local, counts intact, siblings unchanged. Record PARITY-2026-12-28.md.
+
+## v0.9.0 Hastings expansion (2026-12-28, Tyler "expand to hastings")
+- Bbox lon -85.78..-85.12, lat 42.05..42.74 (Census extents + margin;
+  Hastings/Middleville/Woodland/Wayland in, Nashville western fringe
+  only labelled). Frame/origin unchanged, append-only, baseline
+  sample unchanged.
+- Buildings 203,704 -> 246,152 (OSM +10,383, Microsoft +27,671,
+  Barry outlines +4,394); roads 89,509; water 5,007 (Thornapple);
+  addresses 53,553; POIs 14,816; places 135; trees 166,046
+  violations 0; facades 70,502 estimated; DEM 5428x7684 100% valid;
+  aerial 1,120/1,120; signage 13,933; weather 7 stations incl
+  Hastings GHCN; transit unchanged (Barry demand-response, no stops).
+- Landmarks 62 (doc 40/brack 7/est 15, +14 Hastings), labels 101
+  (+16 incl 2 Thornapple bridges), tours 5 (Hastings 10 stops),
+  heroes 62. Street View not viewed. Detail HASTINGS-2026-12-28.md.

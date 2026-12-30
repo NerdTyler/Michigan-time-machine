@@ -1,0 +1,70 @@
+{
+ "source": "USDA Forest Service NLCD TCC via GeoPlatform ImageServer, accessed 2026-12-28",
+ "service": "https://imagery.geoplatform.gov/iipp/rest/services/Vegetation/USFS_EDW_NLCD_TCC_CONUS/ImageServer",
+ "samples": [
+  {
+   "sample": "yankee-springs",
+   "class": "forest",
+   "lat": 42.625,
+   "lon": -85.51,
+   "box_m": 2000.0,
+   "tcc_mean_pct": 55.38,
+   "tcc_valid_px": 65536,
+   "current_trees": 19,
+   "current_coverage_pct": 0.03,
+   "current_ratio": 0.0,
+   "placed_trees": 61500,
+   "placed_coverage_pct": 54.42,
+   "placed_ratio": 0.983,
+   "density_per_km2": 15375
+  },
+  {
+   "sample": "delton",
+   "class": "village/residential",
+   "lat": 42.508,
+   "lon": -85.403,
+   "box_m": 2000.0,
+   "tcc_mean_pct": 23.74,
+   "tcc_valid_px": 65536,
+   "current_trees": 459,
+   "current_coverage_pct": 0.93,
+   "current_ratio": 0.039,
+   "placed_trees": 22500,
+   "placed_coverage_pct": 22.77,
+   "placed_ratio": 0.96,
+   "density_per_km2": 5625
+  },
+  {
+   "sample": "kalamazoo-downtown",
+   "class": "urban",
+   "lat": 42.291,
+   "lon": -85.585,
+   "box_m": 2000.0,
+   "tcc_mean_pct": 8.77,
+   "tcc_valid_px": 65536,
+   "current_trees": 103,
+   "current_coverage_pct": 0.09,
+   "current_ratio": 0.011,
+   "placed_trees": 5750,
+   "placed_coverage_pct": 7.88,
+   "placed_ratio": 0.898,
+   "density_per_km2": 1438
+  },
+  {
+   "sample": "prairieville-farm",
+   "class": "farm",
+   "lat": 42.472,
+   "lon": -85.39,
+   "box_m": 2000.0,
+   "tcc_mean_pct": 36.3,
+   "tcc_valid_px": 65536,
+   "current_trees": 24,
+   "current_coverage_pct": 0.05,
+   "current_ratio": 0.001,
+   "placed_trees": 38000,
+   "placed_coverage_pct": 35.42,
+   "placed_ratio": 0.976,
+   "density_per_km2": 9500
+  }
+ ]
+}

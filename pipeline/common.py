@@ -1,6 +1,6 @@
 """Shared constants/helpers for the Delton Time Machine data pipeline.
 
-Extent (the maintainer orders 2026-12-27 + 2026-12-28 "add kalamazoo county" /
+Extent (Tyler orders 2026-12-27 + 2026-12-28 "add kalamazoo county" /
 "i want kalamazoo and battle creek added"): Delton / Prairieville /
 Banfield / Plainwell + Kalamazoo County + City of Battle Creek, MI.
 County/city bboxes verified Census TIGERweb Jan 1 2026 vintage
@@ -15,12 +15,12 @@ personal keys at bake; full source metadata is retained in ../full_fidelity/
 import json, math, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE_DATA = os.path.join(ROOT, "site", "data")
+SITE_DATA = os.environ.get("MITM_SITE_DATA") or os.path.join(ROOT, "site", "data")
 RAW = os.path.join(ROOT, "raw")
-FULL = os.path.join(ROOT, "full_fidelity")
+FULL = os.environ.get("MITM_FULL") or os.path.join(ROOT, "full_fidelity")
 
 # bbox: west, south, east, north
-BBOX = (-85.78, 42.05, -85.12, 42.58)  # west, south, east, north
+BBOX = tuple(float(v) for v in os.environ["MITM_BBOX"].split(",")) if os.environ.get("MITM_BBOX") else (-85.78, 42.05, -85.12, 42.74)  # west, south, east, north; Hastings expansion 2026-12-28
 ORIGIN_LAT, ORIGIN_LON = 42.465, -85.46  # slice-1 origin, KEPT unchanged on expansion
 PLACES_SEED = [
     {"name": "Delton", "lat": 42.4917, "lon": -85.4053, "note": "seed approx; OSM place node wins when present"},

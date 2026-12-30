@@ -1,0 +1,1649 @@
+{
+ "meta": {
+  "lane": "Band 3 LANDMARKS/LABELS research, Michigan Time Machine",
+  "date": "2026-12-30",
+  "rules_version": "1.3.0",
+  "counties": [
+   "Clinton",
+   "Shiawassee",
+   "Genesee",
+   "Lapeer",
+   "Muskegon",
+   "Montcalm",
+   "Gratiot",
+   "Sanilac",
+   "Saginaw",
+   "Newaygo"
+  ],
+  "note": "Staged data, coordinator merges. p null: coordinator anchors to nearest building footprint. lat/lon anchors approx./estimated (marker coords rounded where cited); dimensions estimated unless basis says documented. Street View was NOT viewed. Library of Michigan searches QUEUED per Tyler - credential not used or asked. Commercial sites (Bronner's, Holz Brucke, Cadillac House, Gerber) labelled honestly, plain-text names only."
+ },
+ "landmarks": [
+  {
+   "id": "band3-01",
+   "name": "Clinton County Courthouse",
+   "town": "St. Johns",
+   "county": "Clinton",
+   "kind": "courthouse",
+   "lat": 43.001,
+   "lon": -84.561,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 60,
+   "approx_depth_m": 40,
+   "h": 24,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 2000,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "100 E. State St area. Present courthouse work started 1998, dedicated 22 June 2000; cupola clock/bell reportedly from predecessor. Predecessor (cornerstone fall 1869, in use c.1871, sources vary 1871/1872) demolished for replacement - do not show present fabric before 2000, and predecessor era needs its own record. Address variants 100/110 E. State St in sources - conflict preserved.",
+   "gated": "GATED: predecessor courthouse is a separate demolished record; exact predecessor completion year (1871 vs 1872) unverified in this lane.",
+   "sources": [
+    "Clinton County Historical Society highlights tour, https://archives.cchsmichigan.org/cchs/Tours/Highlights%20Tour.pdf accessed 2026-12-30",
+    "Clinton County Courthouse history summary, https://tedshideler.com/2024/08/17/the-clinton-county-michigan-courthouse-2000/ accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-02",
+   "name": "Paine-Gillam-Scott House (Clinton County Historical Museum)",
+   "town": "St. Johns",
+   "county": "Clinton",
+   "kind": "house-museum",
+   "lat": 43.001,
+   "lon": -84.559,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 14,
+   "approx_depth_m": 16,
+   "h": 11,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1860,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "106 Maple St; marker coord approx 43.001,-84.559. Michigan marker L765: John W. Paine built house 1860; Dr Samuel Gillam remodelled 1883; Dr Walter M. Scott joined 1904; historical society restored house 1978, office 1986. Conflict preserved: some tertiary pages say built 1858. Public house-museum; exterior-only record.",
+   "gated": null,
+   "sources": [
+    "Michigan marker L765 transcription, https://www.hmdb.org/m.asp?m=215902 accessed 2026-12-30",
+    "Clinton County Historical Society museum, https://www.cchsmichigan.org/museum/about-the-museum accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-03",
+   "name": "Grand Trunk Depot (Clinton Northern Railway Museum)",
+   "town": "St. Johns",
+   "county": "Clinton",
+   "kind": "depot",
+   "lat": 43.002,
+   "lon": -84.558,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 14,
+   "approx_depth_m": 30,
+   "h": 10,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1920,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "107 E. Railroad St. Bracketed: sources say present brick depot built 1920 in style of 1869 depot destroyed by tornado that year, others say rebuilt 1920-21; earlier wooden depot 1858 burned (date of fire not established here). Passenger service ended 1964, last freight 1992, tracks removed 1996 (one city-video summary gives different abandonment/removal years - conflict preserved).",
+   "gated": "GATED: exact completion 1920 vs 1921 needs primary railroad/city source.",
+   "sources": [
+    "Michigan Association of Railroad Passengers On Track 18 (2013), http://marp.org/ontrack_18.pdf accessed 2026-12-30",
+    "TrailLink Fred Meijer Clinton-Ionia-Shiawassee Trail, https://www.traillink.com/trail/fred-meijer-clinton-ionia-shiawassee-trail accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-04",
+   "name": "Curwood Castle",
+   "town": "Owosso",
+   "county": "Shiawassee",
+   "kind": "house-museum",
+   "lat": 42.996,
+   "lon": -84.176,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 12,
+   "approx_depth_m": 14,
+   "h": 16,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1922,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "224 Curwood Castle Dr. Bracketed: City of Owosso says castle built 1922 as James Oliver Curwood writing studio; other sources say begun 1922, completed 1923. Norman-chateau replica on Shiawassee River; Curwood died 1927; now museum. Exterior/public museum record only.",
+   "gated": "GATED: completion year 1922 vs 1923 conflict preserved; do not upgrade without primary source.",
+   "sources": [
+    "City of Owosso things to do, https://ci.owosso.mi.us/Community/Things-to-do accessed 2026-12-30",
+    "Owosso historic home tour booklet, https://gouldhistoric.com/wp-content/uploads/2024/10/Owosso-Michigan-Historic-Home-Tour.pdf accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-05",
+   "name": "Steam Railroading Institute / Pere Marquette 1225",
+   "town": "Owosso",
+   "county": "Shiawassee",
+   "kind": "locomotive",
+   "lat": 42.992,
+   "lon": -84.172,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 31,
+   "approx_depth_m": 4,
+   "h": 5,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1941,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "405 S. Washington St, former Ann Arbor Railroad steam shops/roundhouse site. Pere Marquette 1225: 2-8-4 Berkshire built Oct 1941 by Lima Locomotive Works, Lima, Ohio (not Owosso); documented 101 ft long, 15 ft 8 in tall. Retired 1951, to Michigan State University 1957, moved to Owosso 1982 per institute (1983 in one secondary source - conflict preserved), under own power 1985. NRHP 94000744 (1994).",
+   "gated": "GATED: locomotive at Owosso only from 1982/83; never show it there in earlier eras. Film association is plain-text label only, no trade dress.",
+   "sources": [
+    "Steam Railroading Institute equipment, https://michigansteamtrain.com/equipment/ accessed 2026-12-30",
+    "Pere Marquette 1225 summary citing NRHP 94000744, https://en.wikipedia.org/wiki/Pere_Marquette_1225 accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-06",
+   "name": "Durand Union Station",
+   "town": "Durand",
+   "county": "Shiawassee",
+   "kind": "depot",
+   "lat": 42.91,
+   "lon": -83.985,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 73,
+   "approx_depth_m": 20,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1905,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Grand Trunk/Ann Arbor depot designed Spier & Rohns, originally built/dedicated 1903, nearly destroyed by fire 17 Apr 1905 and rebuilt as near-replica, reopened 25 Sept 1905 - year_from is standing fabric. Marker: 239 ft long. NRHP 71000419; listing date conflict preserved (6 May vs 6 June 1971 in sources). Amtrak service continues.",
+   "gated": null,
+   "sources": [
+    "Michigan marker S316 transcription, https://www.hmdb.org/m.asp?m=119232 accessed 2026-12-30",
+    "Durand Union Station history, https://www.durandstation.org/about accessed 2026-12-30",
+    "MDOT Michigan Railroad History, https://www.michigan.gov/-/media/Project/Websites/MDOT/Travel/Mobility/Rail/Michigan-Railroad-History.pdf accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-07",
+   "name": "Durant-Dort Factory One",
+   "town": "Flint",
+   "county": "Genesee",
+   "kind": "industry-plant",
+   "lat": 43.017,
+   "lon": -83.695,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 30,
+   "approx_depth_m": 60,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1880,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "303 W. Water St. Built 1880 by Flint Woolen/Cotton Mills as cotton textile factory; leased 1886 by William C. Durant and Josiah Dallas Dort for Flint Road Cart Co.; carriages to 1917, Dort cars 1917-24 (one source says Dort car production from 1915 - conflict preserved). GM bought 2013, reopened 1 May 2017 as archive/event space. Marker L1395 wording (early 1880s; a separate 1888 building) must not be conflated with this fabric. No GM cars were built here.",
+   "gated": null,
+   "sources": [
+    "GM Factory One history, https://www.gmfactoryone.com/history accessed 2026-12-30",
+    "Michigan marker L1395 transcription, https://www.hmdb.org/m.asp?m=182343 accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-08",
+   "name": "Durant-Dort Carriage Company Office",
+   "town": "Flint",
+   "county": "Genesee",
+   "kind": "office",
+   "lat": 43.017,
+   "lon": -83.696,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 12,
+   "approx_depth_m": 18,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1896,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "W. Water St (address conflict 315 vs 316 preserved). NRHP/NHL nomination: construction began 1895, completed 1896; originally two storeys, roof altered c.1900/1904 (sources vary), third storey added after 1906 fire. Documented dims 40 x 60 ft. NRHP 75000943 (1975), NHL 1978. Buick/GM direction from here; plain-text names only.",
+   "gated": null,
+   "sources": [
+    "NRHP/NHL nomination 75000943, https://npgallery.nps.gov/NRHP/GetAsset/NHLS/75000943_text accessed 2026-12-30",
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-GS7 accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-09",
+   "name": "Whaley Historic House Museum",
+   "town": "Flint",
+   "county": "Genesee",
+   "kind": "house-museum",
+   "lat": 43.016,
+   "lon": -83.678,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 16,
+   "approx_depth_m": 18,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1873,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "624 E. Kearsley St. Bracketed: NRHP summary built c.1873, Queen Anne, NRHP 80001855 (1980), Michigan State Historic Site 1977; another account says central portion late 1850s, bought by Robert J. Whaley 1884 and extensively remodelled - fabric phases conflict and are preserved. Museum since 1974; 2015 third-floor fire, reopened 2018 per secondary source. Public house-museum; exterior only.",
+   "gated": "GATED: era form before 1884 remodel and exact build year need NRHP nomination full text / primary source.",
+   "sources": [
+    "Whaley Historic House Museum summary citing NRHP 80001855, https://en.wikipedia.org/wiki/Whaley_Historic_House_Museum accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-10",
+   "name": "Capitol Theatre",
+   "town": "Flint",
+   "county": "Genesee",
+   "kind": "theatre",
+   "lat": 43.012,
+   "lon": -83.686,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 40,
+   "approx_depth_m": 60,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1928,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "140 E. 2nd St. John Eberson atmospheric theatre, construction from 1927 after litigation, opened 19 Jan 1928. NRHP 85000165 (1985), significant year 1928. Closed 1996, restored, reopened Dec 2017 (7 vs 8 Dec in sources - conflict preserved). Indigenous land acknowledgment in operator history is general-area only; no pinpointing beyond published text.",
+   "gated": null,
+   "sources": [
+    "Flint Institute of Music Capitol Theatre history, https://thefim.org/capitol-theatre/history/ accessed 2026-12-30",
+    "NPS NRHP 85000165, https://npgallery.nps.gov/AssetDetail/NRIS/85000165 accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-11",
+   "name": "Sloan Museum of Discovery",
+   "town": "Flint",
+   "county": "Genesee",
+   "kind": "museum",
+   "lat": 43.014,
+   "lon": -83.675,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 70,
+   "approx_depth_m": 50,
+   "h": 16,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1966,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "1221 E. Kearsley St, Flint Cultural Center. Opened Nov 1966 as Sloan Panorama of Transportation, named for Alfred P. Sloan; collections older (Genesee County Historical Society, 1860s) - not building year. Closed 2018, expanded 58,000 to 107,000 sq ft, reopened 16 July 2022 as Sloan Museum of Discovery. Present massing is substantially 2022.",
+   "gated": "GATED: pre-2022 era must not show expanded 2022 massing.",
+   "sources": [
+    "State of Michigan Sloan Museum grant page, https://www.michigan.gov/leo/boards-comms-councils/mcsc/nfr/community-center-grants/flint-institute-of-science-and-history-and-sloan-museum-of-discovery accessed 2026-12-30",
+    "Sloan Museum reopening release via Courier News, https://theflintcouriernews.com/the-sloan-museum-of-discovery-to-open-july-16-with-free-general-admission-to-genesee-county-residents/ accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-12",
+   "name": "Crossroads Village and Huckleberry Railroad",
+   "town": "Flint",
+   "county": "Genesee",
+   "kind": "historic-village",
+   "lat": 43.09,
+   "lon": -83.583,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 200,
+   "approx_depth_m": 200,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1976,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "6140 Bray Rd, Genesee Township near Flint. Living-history village and narrow-gauge railroad opened/dedicated 4 July 1976 as county Bicentennial project; building count conflict preserved (31 vs 34 in sources). Buildings are largely relocated 19th-century structures; railroad uses former Pere Marquette corridor, locomotives from elsewhere (Alaska Railroad 152, Denver & Rio Grande Western 464 in tertiary summary).",
+   "gated": "GATED: moved buildings/locomotives stand here only from their relocation dates, mostly 1967 onward; never render village as an in-situ 1800s town. Per-building provenance gated.",
+   "sources": [
+    "Genesee County Crossroads Village at 50, https://www.geneseecountymi.gov/news_detail_T13_R277.php accessed 2026-12-30",
+    "Crossroads Village summary, https://en.wikipedia.org/wiki/Crossroads_Village_(Michigan) accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-13",
+   "name": "Applewood Estate (Charles Stewart Mott Estate)",
+   "town": "Flint",
+   "county": "Genesee",
+   "kind": "house-museum",
+   "lat": 43.014,
+   "lon": -83.672,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 30,
+   "approx_depth_m": 20,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1916,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "1400 E. Kearsley St. Built 1916 (marker summary 1916-17) for Charles Stewart Mott; originally 64 acres, 34 remaining. NRHP 79001152 (1979), Michigan marker 2016. Public estate/museum; exterior-only record in this lane, no private-home interior modelling beyond public record.",
+   "gated": null,
+   "sources": [
+    "Ruth Mott Foundation Applewood centennial, https://www.ruthmottfoundation.org/ruth-mott-foundation-to-debut-public-tours-inside-home-at-applewood-the-charles-stewart-mott-estate-in-celebration-of-100th-anniversary/ accessed 2026-12-30",
+    "Applewood Estate marker transcription, https://oakcrestheritage.com/markers/michigan/genesee-county/applewood-estate accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-14",
+   "name": "Lapeer County Courthouse",
+   "town": "Lapeer",
+   "county": "Lapeer",
+   "kind": "courthouse",
+   "lat": 43.054,
+   "lon": -83.314,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 24,
+   "approx_depth_m": 16,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1846,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Nepessing at Court St. Greek Revival, built 1845-46, pediment dated 1846; court first held Apr 1847 per city history; county bought 1853 (price conflict $3,000 city vs $4,500 tertiary - preserved, not shipped as fact). Michigan State Historic Site 1957, NRHP 1971. Oldest original courthouse still in use in Michigan per sources. Earlier 1839 courthouse was a different building/site.",
+   "gated": null,
+   "sources": [
+    "City of Lapeer history, https://www.ci.lapeer.mi.us/history1.php accessed 2026-12-30",
+    "Lapeer County Courthouse summary, https://en.wikipedia.org/wiki/Lapeer_County_Courthouse accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-15",
+   "name": "PIX Theatre",
+   "town": "Lapeer",
+   "county": "Lapeer",
+   "kind": "theatre",
+   "lat": 43.054,
+   "lon": -83.313,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 18,
+   "approx_depth_m": 35,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1941,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Downtown Lapeer, Nepessing St. Opened 9 Apr 1941 as movie theatre (George Smith, Streamline Moderne/Art Deco in sources); seat-count conflicts preserved (294/306/512 by era/source, not shipped). Closed/dark 1996, city/DDA restored and reopened 1997 as live-performance venue; 2013 neighbouring fire damaged building. Plain-text name only.",
+   "gated": null,
+   "sources": [
+    "Michigan.org Lapeer architecture, https://www.michigan.org/article/trip-idea/finding-beauty-art-and-architecture-lapeer accessed 2026-12-30",
+    "Lapeer County Hazard Mitigation Plan, https://gcmpc.org/wp-content/uploads/2021/05/Lapeer-County-Hazard-Mitigation-Plan-Draft-for-Public-Comment-v2.pdf accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-16",
+   "name": "Hadley Flour and Feed Mill (Hadley Mill Museum)",
+   "town": "Hadley",
+   "county": "Lapeer",
+   "kind": "mill",
+   "lat": 42.954,
+   "lon": -83.408,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 12,
+   "approx_depth_m": 18,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1874,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "3633 Hadley Rd, Hadley Township. Built 1874 by Peter Slimmer on Mill Creek, third mill on site (1845 and early-1860s predecessors); converted to electric power 1924, ceased operation 1964, later museum; donated to township 2002. NRHP 86002770, listed 25 Sept 1986, significant years 1874/1900.",
+   "gated": null,
+   "sources": [
+    "NPS NRHP 86002770, https://npgallery.nps.gov/AssetDetail/d68657c8-312e-46c9-858d-2adeb964203a/ accessed 2026-12-30",
+    "Hadley Flour and Feed Mill summary, https://en.wikipedia.org/wiki/Hadley_Flour_and_Feed_Mill accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-17",
+   "name": "Hackley House (Hackley & Hume Historic Site)",
+   "town": "Muskegon",
+   "county": "Muskegon",
+   "kind": "house-museum",
+   "lat": 43.234,
+   "lon": -86.258,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 18,
+   "approx_depth_m": 20,
+   "h": 16,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1887,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "484 W. Webster Ave. Bracketed construction 1887-1889 for Charles H. Hackley and partner Thomas Hume (adjoining Hume House and City Barn, David S. Hopkins); some summaries date Hackley House simply 1887. Restored to 1890s appearance. Public house-museum; exterior only. Indigenous/fur-trade context in county museum is general-area acknowledgment only in this lane.",
+   "gated": null,
+   "sources": [
+    "Lakeshore Museum Center Hackley & Hume, https://lakeshoremuseum.org/hackley-hume/ accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-18",
+   "name": "USS Silversides (SS-236)",
+   "town": "Muskegon",
+   "county": "Muskegon",
+   "kind": "submarine",
+   "lat": 43.231,
+   "lon": -86.332,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 95,
+   "approx_depth_m": 9,
+   "h": 10,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1941,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "1346 Bluff St area. Gato-class submarine: keel 4 Nov 1940, launched 26 Aug 1941, commissioned 15 Dec 1941, decommissioned 17 Apr 1946. NRHP 72000453, National Historic Landmark 14 Jan 1986. Museum ship in Chicago, then towed to Muskegon 7 Aug 1987. Length reported 312 ft in press summary.",
+   "gated": "GATED: at Muskegon only from 1987; 2026 dry-dock absence in Wisconsin was temporary per press - coordinator verify current berth before era/current rendering.",
+   "sources": [
+    "Naval Vessel Register Silversides, https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5472 accessed 2026-12-30",
+    "USS Silversides museum walk-through guide, https://silversidesmuseum.org/wp-content/uploads/Museum-Walk-Through-Guide.pdf accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-19",
+   "name": "USS LST-393",
+   "town": "Muskegon",
+   "county": "Muskegon",
+   "kind": "landing-ship",
+   "lat": 43.237,
+   "lon": -86.252,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 100,
+   "approx_depth_m": 15,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1942,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "560 Mart St. LST-1-class tank landing ship: laid down 27 July 1942 Newport News, launched 11 Nov 1942, commissioned 11 Dec 1942; Sicily/Salerno/Normandy service; decommissioned 1 Mar 1946 (5 Mar in one compilation - conflict preserved). Merchant Highway 16 auto ferry after 1948; bow doors welded shut late 1940s, reopened 2007; veterans museum. One of two surviving in original configuration per sources.",
+   "gated": "GATED: Muskegon museum berth is post-war; wartime era placement is not Muskegon.",
+   "sources": [
+    "Visit Muskegon USS LST 393, https://www.visitmuskegon.org/blog/post/uss-lst/ accessed 2026-12-30",
+    "USS LST-393 summary, https://en.wikipedia.org/wiki/USS_LST-393 accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-20",
+   "name": "Muskegon Museum of Art",
+   "town": "Muskegon",
+   "county": "Muskegon",
+   "kind": "museum",
+   "lat": 43.235,
+   "lon": -86.259,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 40,
+   "approx_depth_m": 30,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1912,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "296 W. Webster Ave. Founded/opened 1912 as Hackley Art Gallery (dedicated 21 June 1912 in tertiary source) through Charles Hackley bequest for pictures; Solon S. Beman building. Renamed 1980 after expansion; second expansion 2024-25 roughly doubled size. Contributing to Muskegon Historic District 72000647.",
+   "gated": "GATED: present massing includes 1980 and 2025 expansions; 1912 era is original gallery only.",
+   "sources": [
+    "Muskegon Museum of Art about/history, https://muskegonartmuseum.org/about/ accessed 2026-12-30",
+    "Muskegon Museum of Art summary, https://en.wikipedia.org/wiki/Muskegon_Museum_of_Art accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-21",
+   "name": "Muskegon Union Depot",
+   "town": "Muskegon",
+   "county": "Muskegon",
+   "kind": "depot",
+   "lat": 43.234,
+   "lon": -86.262,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 40,
+   "approx_depth_m": 20,
+   "h": 20,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1895,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Western Ave (address conflict 586/600/610 preserved). Richardsonian Romanesque depot, plans 1893 Sidney J. Osgood, built 1894-95 under Amos W. Rush after Panic of 1893, opened 22 Sept 1895 per secondary source; Pere Marquette took over 1899 - not originally a Pere Marquette-only depot. Closed 1971, restored 1994-95 as visitors bureau. NRHP 00001489 (2000), marker 601.",
+   "gated": null,
+   "sources": [
+    "Michigan marker 601 transcription, https://www.hmdb.org/m.asp?m=107240 accessed 2026-12-30",
+    "SAH Archipedia Muskegon Union Depot, https://sah-archipedia.org/buildings/MI-01-MU8 accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-22",
+   "name": "Flat River Historical Museum",
+   "town": "Greenville",
+   "county": "Montcalm",
+   "kind": "museum",
+   "lat": 43.178,
+   "lon": -85.251,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 16,
+   "approx_depth_m": 24,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1905,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "213 N. Franklin St. Bracketed fabric: site where John Green settled 1844; horse-barn foundation retained; James T. Ridley bought barn 1902, fire 1904 destroyed building above foundation, rebuilt present building and resumed operations by 1905. Museum lease 1971, dedicated 10 Oct 1972. Former Eureka Township Hall moved to property 1981.",
+   "gated": "GATED: moved township hall stands here only from 1981; exact rebuild completion 1904 vs 1905 bracketed.",
+   "sources": [
+    "Flat River Museum timeline, https://flatrivermuseum.org/museum-timeline accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-23",
+   "name": "Montcalm County Courthouse (County Building)",
+   "town": "Stanton",
+   "county": "Montcalm",
+   "kind": "courthouse",
+   "lat": 43.291,
+   "lon": -85.083,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 36,
+   "approx_depth_m": 24,
+   "h": 16,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1910,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "211 W. Main St. Bracketed: SAH dates 1910, Edwyn A. Bowd; other source built 1910-1911, cost $58,280.68. Beaux-Arts/Georgian classical. Earlier courthouses 1861/1870/1879-80 (1881 in one summary - conflict preserved) are separate fabrics. Courts moved c.2008 to new complex north of Stanton; building retains county offices.",
+   "gated": null,
+   "sources": [
+    "SAH Archipedia Montcalm County Building, https://sah-archipedia.org/buildings/MI-01-ML1 accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-24",
+   "name": "Montcalm Heritage Village",
+   "town": "Sidney",
+   "county": "Montcalm",
+   "kind": "historic-village",
+   "lat": 43.259,
+   "lon": -85.145,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 150,
+   "approx_depth_m": 150,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1987,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "2800 College Dr, Montcalm Community College Sidney campus. Established 1987, grown to 28 buildings depicting turn-of-20th-century life; most moved from around Montcalm County, others replicas (village church 2004, print shop 2003, blacksmith shop 2002 in college list).",
+   "gated": "GATED: moved/replica buildings stand here only from relocation/construction dates; never render as in-situ historic village. Per-building provenance gated.",
+   "sources": [
+    "Montcalm Community College Heritage Village, https://www.montcalm.edu/community/heritage-village-festival/ accessed 2026-12-30",
+    "Montcalm Heritage Village buildings, https://montcalmheritagevillage.org/buildings.html accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-25",
+   "name": "Dunning Memorial Chapel, Alma College",
+   "town": "Alma",
+   "county": "Gratiot",
+   "kind": "college-chapel",
+   "lat": 43.38,
+   "lon": -84.67,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 35,
+   "h": 28,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1941,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Alma College campus, W. Superior St. College founded 26 Oct 1886 (SAH essay says established 1885 - conflict preserved), charter/classes 1887; Old Main (1886, burned 1969) is not this building. Dunning Memorial Chapel 1940-41, Charles Z. Klauder, dedicated 1941 per city history summary; red brick, tall steeple, columned semicircular portico. Exterior/campus record only.",
+   "gated": null,
+   "sources": [
+    "SAH Archipedia Heartland essay, https://sah-archipedia.org/essays/MI-01-0001-0009 accessed 2026-12-30",
+    "Alma College marker transcription, https://oakcrestheritage.com/markers/michigan/gratiot-county/alma-college accessed 2026-12-30",
+    "City of Alma history, https://mail.myalma.org/history-city-of-alma.php accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-26",
+   "name": "Gratiot County Courthouse",
+   "town": "Ithaca",
+   "county": "Gratiot",
+   "kind": "courthouse",
+   "lat": 43.291,
+   "lon": -84.605,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 23,
+   "approx_depth_m": 34,
+   "h": 37,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1902,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "214 E. Center St. Built 1900-02, Claire Allen, beige sandstone Classical Revival; documented plan 76 x 112 ft, tower 120 ft. Clock 1905. NRHP 76002291 (1976), Michigan State Historic Site 1957. Replaced 1871-72 wooden courthouse. 1978 fire/second-floor damage and 1995 addition in sources - era fabric gated in detail.",
+   "gated": null,
+   "sources": [
+    "SAH Archipedia Gratiot County Courthouse, https://sah-archipedia.org/buildings/MI-01-GR1 accessed 2026-12-30",
+    "NPS NRHP 76002291, https://npgallery.nps.gov/AssetDetail/c6640871-568b-4723-afb8-31ecd916321b accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-27",
+   "name": "Sanilac County Historic Village and Museum (Loop-Harrison Mansion)",
+   "town": "Port Sanilac",
+   "county": "Sanilac",
+   "kind": "historic-village",
+   "lat": 43.424,
+   "lon": -82.544,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 20,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1872,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "228 S. Ridge St. Bracketed mansion fabric: museum/news say built 1872, other sources construction began 1872 and took three years; Second Empire, mansard, Ontario brick (spelled Otario in one museum page - typo not shipped). Donated with land 1964, museum opened Sept 1964; grounds now hold 16-17 other historic buildings (count conflict preserved), many moved. NRHP 72000654 (1972) for mansion. Public museum; exterior only.",
+   "gated": "GATED: village buildings stand here only from relocation dates; mansion completion 1872 vs c.1875 bracketed.",
+   "sources": [
+    "Sanilac County Museum Loop-Harrison Mansion, https://sanilaccountymuseum.org/mansion/ accessed 2026-12-30",
+    "Loop-Harrison Mansion summary citing NRHP 72000654, https://en.wikipedia.org/wiki/Loop-Harrison_Mansion accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-28",
+   "name": "Port Sanilac Lighthouse",
+   "town": "Port Sanilac",
+   "county": "Sanilac",
+   "kind": "lighthouse",
+   "lat": 43.431,
+   "lon": -82.54,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 8,
+   "approx_depth_m": 20,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1886,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Octagonal brick tower, documented 59 ft tall, focal plane figures conflict (52 ft vs 69 ft above lake in sources - preserved). Construction June-Oct 1886, light first exhibited 20 Oct 1886, fourth-order Fresnel lens. Electrified 1924, automated 1925 (1927 in one account - conflict preserved). Keeper dwelling sold private 1928, tower sold 2000; NRHP listed 1984 per lighthouse history. Active aid; dwelling is private - exterior/label only, no interior.",
+   "gated": "GATED: private dwelling boundary; lens/characteristic changes by era need USCG-grade detail before modelling.",
+   "sources": [
+    "U.S. Coast Guard Historian Port Sanilac Lighthouse, https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1981954/port-sanilac-lighthouse/ accessed 2026-12-30",
+    "Port Sanilac Lighthouse history, https://portsanilaclighthouse.com/history/ accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-29",
+   "name": "Sanilac County Courthouse",
+   "town": "Sandusky",
+   "county": "Sanilac",
+   "kind": "courthouse",
+   "lat": 43.415,
+   "lon": -82.83,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 36,
+   "approx_depth_m": 28,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1916,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "60 W. Sanilac Ave. Present Classical Revival courthouse built 1915-16 after 1879 predecessor burned 17 Jan 1915; cornerstone 6 Aug 1915, accepted/opened 14 Apr 1916. Bond/insurance figures in county history. County seat moved Lexington to Sandusky by 1877 vote / 1880 occupancy (nuance preserved).",
+   "gated": null,
+   "sources": [
+    "Sanilac County courthouse history, https://www.sanilaccounty.gov/community/about_sanilac_county/index.php accessed 2026-12-30",
+    "Sanilac County News courthouse centennial, https://sanilaccountynews.com/articles/celebrate-fireproof-courthouse-april-12/ accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-30",
+   "name": "Cadillac House",
+   "town": "Lexington",
+   "county": "Sanilac",
+   "kind": "hotel",
+   "lat": 43.268,
+   "lon": -82.531,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 24,
+   "approx_depth_m": 18,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1860,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "5502 Main St; marker coord approx 43.268,-82.531. Italianate hotel built 1860 by Jeremiah Jenks and John L. Woods (NRHP nomination emphasises Woods; builder credit conflict preserved), opened 4 July 1860. Hotel rooms closed by 1954/1960s (sources vary), restaurant continued to 2016, rehabilitation 2018 replicated chimneys/porch/cupola, hotel reopened 2018. Marker L2330. Commercial hotel; plain-text name, no trade dress.",
+   "gated": null,
+   "sources": [
+    "Michigan marker L2330 transcription, https://www.hmdb.org/m.asp?m=204024 accessed 2026-12-30",
+    "Cadillac House NRHP nomination, https://npgallery.nps.gov/GetAsset/f3a35a96-105a-41d8-8e92-d4646f867e62 accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-31",
+   "name": "Croswell Swinging Bridge",
+   "town": "Croswell",
+   "county": "Sanilac",
+   "kind": "bridge",
+   "lat": 43.273,
+   "lon": -82.617,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 3,
+   "approx_depth_m": 42,
+   "h": 8,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1905,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "Black River footbridge, documented length 139 ft (42.4 m). Bracketed fabric: built 1905 by Michigan Sugar Company for factory workers per bridge documentation; severely altered, unclear what survives from 1905, deck planks replaced 2006, towers possibly partly original. Longest suspension footbridge in Michigan is a claim, labelled as such.",
+   "gated": "GATED: do not render present fabric as untouched 1905; original-vs-replacement members unverified.",
+   "sources": [
+    "HistoricBridges Croswell Swinging Bridge documentation, https://historicbridges.org/bridges/browser/?bridgebrowser=other/swinging/ accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-32",
+   "name": "Castle Museum of Saginaw County History (Castle Station)",
+   "town": "Saginaw",
+   "county": "Saginaw",
+   "kind": "museum",
+   "lat": 43.434,
+   "lon": -83.938,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 50,
+   "approx_depth_m": 30,
+   "h": 24,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1898,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "500 Federal Ave. French Renaissance Revival former U.S. Post Office, William Martin Aiken, dedicated/opened 3 July 1898. Enlarged 1937 by Carl Macomber (wings, sorting room, one tower removed - present form is 1937, less than half 1898 fabric per museum). NRHP 72000652 (1972); transferred to county 1970 as museum. Indigenous exhibits general-area acknowledgment only in this lane.",
+   "gated": "GATED: 1898 era must not show 1937 wings/sorting room.",
+   "sources": [
+    "Castle Museum about the building, https://www.castlemuseum.org/about-the-building accessed 2026-12-30",
+    "Castle Museum summary citing NRHP 72000652, https://en.wikipedia.org/wiki/Castle_Museum_(Saginaw,_Michigan) accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-33",
+   "name": "Temple Theatre",
+   "town": "Saginaw",
+   "county": "Saginaw",
+   "kind": "theatre",
+   "lat": 43.437,
+   "lon": -83.939,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 40,
+   "approx_depth_m": 60,
+   "h": 20,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1927,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "201 N. Washington Ave. Built for Elf Khurafeh Shriners, Osgood & Osgood, groundbreaking 28 Sept 1926, opened 28 July 1927 with vaudeville/silent films. Seat count then 2,196 vs 1,750 after renovation - era figures preserved. Closed 1977, renovated 2002, reopened 7 Nov 2003. Part of East Saginaw Historic Business District 82002867.",
+   "gated": null,
+   "sources": [
+    "Temple Theatre official site, https://templetheatre.com/ accessed 2026-12-30",
+    "Temple Theatre summary, https://en.wikipedia.org/wiki/Temple_Theatre_(Saginaw,_Michigan) accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-34",
+   "name": "Hoyt Library",
+   "town": "Saginaw",
+   "county": "Saginaw",
+   "kind": "library",
+   "lat": 43.433,
+   "lon": -83.937,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 36,
+   "approx_depth_m": 24,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1890,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "505 Janes Ave. Jesse Hoyt bequest after 1882 death; architect competition 1886, Henry Van Brunt design; building completed 1888, collection organised c.2 years, opened to public 1 Nov 1890 - year_from is opening. Merged with Public Libraries of Saginaw 1921; still main library. Architect firm naming (Van Brunt and Howe vs Henry Van Brunt) preserved.",
+   "gated": null,
+   "sources": [
+    "Castle Museum Hoyt Library 125th anniversary, https://www.castlemuseum.org/pastexhibits/celebrating-the-125th-anniversary-of-hoyt-library accessed 2026-12-30",
+    "Castle Museum Hoyt Library birthday post, https://www.castlemuseum.org/post/celebrating-hoyt-library-s-132-birthday-with-miss-harriett-ames-recipe-for-her-mother-s-baked-beans accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-35",
+   "name": "Saginaw Water Works",
+   "town": "Saginaw",
+   "county": "Saginaw",
+   "kind": "waterworks",
+   "lat": 43.412,
+   "lon": -83.97,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 80,
+   "approx_depth_m": 40,
+   "h": 30,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1929,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "522 Ezra Rust Dr. Collegiate Gothic water treatment plant 1926-29, Victor Andre Matteson, opened 1929 replacing two river plants; Lake Huron intake supply from 1949 (pipeline built 1948 in one source - nuance preserved). Late-1960s addition. Active utility: exterior/label only, no security/operations detail beyond published history. Note: Center Avenue historic district in search results is Bay City, Bay County - outside band 3, not included here.",
+   "gated": "GATED: active water utility - public exterior/history only; future restoration/replacement undecided in 2026 reporting, do not render as demolished or museum.",
+   "sources": [
+    "SAH Archipedia Saginaw Water Works, https://sah-archipedia.org/buildings/MI-01-SA14 accessed 2026-12-30",
+    "WCMU Saginaw water treatment plant future, https://www.wcmu.org/local-regional-news/2026-06-11/saginaw-weighs-future-of-historic-water-treatment-plant accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-36",
+   "name": "Holz Brucke (Frankenmuth Covered Bridge)",
+   "town": "Frankenmuth",
+   "county": "Saginaw",
+   "kind": "bridge",
+   "lat": 43.332,
+   "lon": -83.74,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 10,
+   "approx_depth_m": 73,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1979,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "Cass River, downtown Frankenmuth. Bracketed: modern wooden covered bridge by Milton Graton, Town lattice truss, documented 239 ft (73 m), 163,288 board feet; built 1979, pulled into place Jan 1980, dedicated Sept 1980 - completion-year conflict preserved. Commercial/tourism structure for Zehnder/Bavarian Inn interests; label honestly as 1979-80, never as historic-era bridge. Superlatives are operator/tourism claims.",
+   "gated": "GATED: never show before 1979; commercial plain-text label only, no trade dress.",
+   "sources": [
+    "Frankenmuth covered bridge history, https://www.frankenmuth.org/blog/cross-michigans-largest-covered-wooden-bridge-experience-precious-piece-frankenmuth-history/ accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-37",
+   "name": "Bronner's Christmas Wonderland",
+   "town": "Frankenmuth",
+   "county": "Saginaw",
+   "kind": "retail",
+   "lat": 43.317,
+   "lon": -83.733,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 150,
+   "approx_depth_m": 100,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1977,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "25 Christmas Lane. Commercial retail/tourist attraction, labelled honestly: Wally Bronner sign business from 1945, first permanent showroom 1954 at different site, consolidated at present campus 1977 - year_from is present site, not business founding. Principal complex reported c.2.2 acres retail / 7.35 acres total building on 45-acre site; world's-largest claim is company marketing, labelled as such. Plain-text name only, no logos/trade dress.",
+   "gated": "GATED: commercial site; pre-1977 eras belong at earlier Frankenmuth locations, not Christmas Lane.",
+   "sources": [
+    "Bronner's history via Frankenmuth tourism, https://www.frankenmuth.org/blog/discover-story-behind-worlds-largest-christmas-store-bronners-christmas-wonderland/ accessed 2026-12-30",
+    "Bronner's company blog 80 years, https://www.blog.bronners.com/bronners-making-christmas-memories/ accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-38",
+   "name": "Gerber Products Plant / Fremont Canning Site",
+   "town": "Fremont",
+   "county": "Newaygo",
+   "kind": "industry-plant",
+   "lat": 43.467,
+   "lon": -85.944,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 120,
+   "approx_depth_m": 80,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1928,
+   "year_to": null,
+   "confidence": "estimated",
+   "basis": "Fremont. Estimated tier for standing plant fabric: Fremont Canning Co. founded 1901; Dorothy/Daniel Gerber strained baby food developed 1927, five products launched 1928, nationwide within six months; renamed Gerber Products 1941; sold to Nestle 2007, Fremont operations continue. Plant building-by-building years NOT established in this lane, so 1928 is product/site-history date only. Active food plant: exterior/label only, plain-text name, no logos.",
+   "gated": "GATED: needs primary plant-construction source before assigning 1928 to any standing building; active industrial site, no interior/access modelling.",
+   "sources": [
+    "Gerber Products Company history summary, https://www.referenceforbusiness.com/knowledge/Gerber_Products_Company.html accessed 2026-12-30",
+    "Gerber Guest House Fremont history, https://thegerberguesthouse.com/history/ accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-39",
+   "name": "Croton Dam and Hydroelectric Plant",
+   "town": "Croton",
+   "county": "Newaygo",
+   "kind": "dam",
+   "lat": 43.442,
+   "lon": -85.657,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 120,
+   "approx_depth_m": 30,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1907,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Muskegon River, Croton Township. Earth-filled embankment dam/powerplant built 25 June-3 Sept 1907 by Grand Rapids-Muskegon Power Co. under William D. Fargo (name given William G. Fargo in one passage - conflict preserved); documented 40 ft high, 1,209-acre reservoir. Listed NRHP 1979 per tertiary summary. Hardy Dam (1931) upstream is a separate record not staged here. Active utility: exterior/label only.",
+   "gated": "GATED: active hydroelectric utility; dam-sale/licence future in 2026 reporting undecided - do not render ownership change as fact.",
+   "sources": [
+    "Consumers Energy Hydro Reporter 2026, https://www.consumersenergy.com/-/media/CE/Documents/electric-generation/hydro-reporter.pdf accessed 2026-12-30",
+    "Croton Dam Structurae entry, https://structurae.net/en/structures/croton-dam accessed 2026-12-30"
+   ]
+  },
+  {
+   "id": "band3-40",
+   "name": "Heritage Museum of Newaygo County",
+   "town": "Newaygo",
+   "county": "Newaygo",
+   "kind": "museum",
+   "lat": 43.419,
+   "lon": -85.802,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 24,
+   "h": 9,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1918,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "12 Quarterline St. Bracketed building date: earliest records indicate built sometime around 1918 as auto repair/Sinclair gas station; later DPW, New-Ay Food Mart 1950s, church recreation hall. Museum roots 1964 Croton museum + 1965 historical society, combined 1973 at Old Powerhouse, closed 2006, reopened at Quarterline 2011. Indigenous/logging exhibits general-area acknowledgment only in this lane.",
+   "gated": "GATED: c.1918 is bracketed/approximate in source wording; exact construction year needs primary record.",
+   "sources": [
+    "Heritage Museum of Newaygo County about us, https://www.newaygocountyhistory.org/about-us accessed 2026-12-30"
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "id": "band3-01",
+   "title": "Clinton County Courthouse",
+   "town": "St. Johns",
+   "year": 2000,
+   "confidence": "documented",
+   "text": "100 E. State St area. Present courthouse work started 1998, dedicated 22 June 2000; cupola clock/bell reportedly from predecessor. Predecessor (cornerstone fall 1869, in use c.1871, sources vary 1871/1872) demolished for replacement - do not show present fabric before 2000, and predecessor era needs its own record. Address variants 100/110 E. State St in sources - conflict preserved.",
+   "sources": [
+    "Clinton County Historical Society highlights tour, https://archives.cchsmichigan.org/cchs/Tours/Highlights%20Tour.pdf accessed 2026-12-30",
+    "Clinton County Courthouse history summary, https://tedshideler.com/2024/08/17/the-clinton-county-michigan-courthouse-2000/ accessed 2026-12-30"
+   ],
+   "gated": "GATED: predecessor courthouse is a separate demolished record; exact predecessor completion year (1871 vs 1872) unverified in this lane."
+  },
+  {
+   "id": "band3-02",
+   "title": "Paine-Gillam-Scott House (Clinton County Historical Museum)",
+   "town": "St. Johns",
+   "year": 1860,
+   "confidence": "documented",
+   "text": "106 Maple St; marker coord approx 43.001,-84.559. Michigan marker L765: John W. Paine built house 1860; Dr Samuel Gillam remodelled 1883; Dr Walter M. Scott joined 1904; historical society restored house 1978, office 1986. Conflict preserved: some tertiary pages say built 1858. Public house-museum; exterior-only record.",
+   "sources": [
+    "Michigan marker L765 transcription, https://www.hmdb.org/m.asp?m=215902 accessed 2026-12-30",
+    "Clinton County Historical Society museum, https://www.cchsmichigan.org/museum/about-the-museum accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-03",
+   "title": "Grand Trunk Depot (Clinton Northern Railway Museum)",
+   "town": "St. Johns",
+   "year": 1920,
+   "confidence": "bracketed",
+   "text": "107 E. Railroad St. Bracketed: sources say present brick depot built 1920 in style of 1869 depot destroyed by tornado that year, others say rebuilt 1920-21; earlier wooden depot 1858 burned (date of fire not established here). Passenger service ended 1964, last freight 1992, tracks removed 1996 (one city-video summary gives different abandonment/removal years - conflict preserved).",
+   "sources": [
+    "Michigan Association of Railroad Passengers On Track 18 (2013), http://marp.org/ontrack_18.pdf accessed 2026-12-30",
+    "TrailLink Fred Meijer Clinton-Ionia-Shiawassee Trail, https://www.traillink.com/trail/fred-meijer-clinton-ionia-shiawassee-trail accessed 2026-12-30"
+   ],
+   "gated": "GATED: exact completion 1920 vs 1921 needs primary railroad/city source."
+  },
+  {
+   "id": "band3-04",
+   "title": "Curwood Castle",
+   "town": "Owosso",
+   "year": 1922,
+   "confidence": "bracketed",
+   "text": "224 Curwood Castle Dr. Bracketed: City of Owosso says castle built 1922 as James Oliver Curwood writing studio; other sources say begun 1922, completed 1923. Norman-chateau replica on Shiawassee River; Curwood died 1927; now museum. Exterior/public museum record only.",
+   "sources": [
+    "City of Owosso things to do, https://ci.owosso.mi.us/Community/Things-to-do accessed 2026-12-30",
+    "Owosso historic home tour booklet, https://gouldhistoric.com/wp-content/uploads/2024/10/Owosso-Michigan-Historic-Home-Tour.pdf accessed 2026-12-30"
+   ],
+   "gated": "GATED: completion year 1922 vs 1923 conflict preserved; do not upgrade without primary source."
+  },
+  {
+   "id": "band3-05",
+   "title": "Steam Railroading Institute / Pere Marquette 1225",
+   "town": "Owosso",
+   "year": 1941,
+   "confidence": "documented",
+   "text": "405 S. Washington St, former Ann Arbor Railroad steam shops/roundhouse site. Pere Marquette 1225: 2-8-4 Berkshire built Oct 1941 by Lima Locomotive Works, Lima, Ohio (not Owosso); documented 101 ft long, 15 ft 8 in tall. Retired 1951, to Michigan State University 1957, moved to Owosso 1982 per institute (1983 in one secondary source - conflict preserved), under own power 1985. NRHP 94000744 (1994).",
+   "sources": [
+    "Steam Railroading Institute equipment, https://michigansteamtrain.com/equipment/ accessed 2026-12-30",
+    "Pere Marquette 1225 summary citing NRHP 94000744, https://en.wikipedia.org/wiki/Pere_Marquette_1225 accessed 2026-12-30"
+   ],
+   "gated": "GATED: locomotive at Owosso only from 1982/83; never show it there in earlier eras. Film association is plain-text label only, no trade dress."
+  },
+  {
+   "id": "band3-06",
+   "title": "Durand Union Station",
+   "town": "Durand",
+   "year": 1905,
+   "confidence": "documented",
+   "text": "Grand Trunk/Ann Arbor depot designed Spier & Rohns, originally built/dedicated 1903, nearly destroyed by fire 17 Apr 1905 and rebuilt as near-replica, reopened 25 Sept 1905 - year_from is standing fabric. Marker: 239 ft long. NRHP 71000419; listing date conflict preserved (6 May vs 6 June 1971 in sources). Amtrak service continues.",
+   "sources": [
+    "Michigan marker S316 transcription, https://www.hmdb.org/m.asp?m=119232 accessed 2026-12-30",
+    "Durand Union Station history, https://www.durandstation.org/about accessed 2026-12-30",
+    "MDOT Michigan Railroad History, https://www.michigan.gov/-/media/Project/Websites/MDOT/Travel/Mobility/Rail/Michigan-Railroad-History.pdf accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-07",
+   "title": "Durant-Dort Factory One",
+   "town": "Flint",
+   "year": 1880,
+   "confidence": "documented",
+   "text": "303 W. Water St. Built 1880 by Flint Woolen/Cotton Mills as cotton textile factory; leased 1886 by William C. Durant and Josiah Dallas Dort for Flint Road Cart Co.; carriages to 1917, Dort cars 1917-24 (one source says Dort car production from 1915 - conflict preserved). GM bought 2013, reopened 1 May 2017 as archive/event space. Marker L1395 wording (early 1880s; a separate 1888 building) must not be conflated with this fabric. No GM cars were built here.",
+   "sources": [
+    "GM Factory One history, https://www.gmfactoryone.com/history accessed 2026-12-30",
+    "Michigan marker L1395 transcription, https://www.hmdb.org/m.asp?m=182343 accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-08",
+   "title": "Durant-Dort Carriage Company Office",
+   "town": "Flint",
+   "year": 1896,
+   "confidence": "documented",
+   "text": "W. Water St (address conflict 315 vs 316 preserved). NRHP/NHL nomination: construction began 1895, completed 1896; originally two storeys, roof altered c.1900/1904 (sources vary), third storey added after 1906 fire. Documented dims 40 x 60 ft. NRHP 75000943 (1975), NHL 1978. Buick/GM direction from here; plain-text names only.",
+   "sources": [
+    "NRHP/NHL nomination 75000943, https://npgallery.nps.gov/NRHP/GetAsset/NHLS/75000943_text accessed 2026-12-30",
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-GS7 accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-09",
+   "title": "Whaley Historic House Museum",
+   "town": "Flint",
+   "year": 1873,
+   "confidence": "bracketed",
+   "text": "624 E. Kearsley St. Bracketed: NRHP summary built c.1873, Queen Anne, NRHP 80001855 (1980), Michigan State Historic Site 1977; another account says central portion late 1850s, bought by Robert J. Whaley 1884 and extensively remodelled - fabric phases conflict and are preserved. Museum since 1974; 2015 third-floor fire, reopened 2018 per secondary source. Public house-museum; exterior only.",
+   "sources": [
+    "Whaley Historic House Museum summary citing NRHP 80001855, https://en.wikipedia.org/wiki/Whaley_Historic_House_Museum accessed 2026-12-30"
+   ],
+   "gated": "GATED: era form before 1884 remodel and exact build year need NRHP nomination full text / primary source."
+  },
+  {
+   "id": "band3-10",
+   "title": "Capitol Theatre",
+   "town": "Flint",
+   "year": 1928,
+   "confidence": "documented",
+   "text": "140 E. 2nd St. John Eberson atmospheric theatre, construction from 1927 after litigation, opened 19 Jan 1928. NRHP 85000165 (1985), significant year 1928. Closed 1996, restored, reopened Dec 2017 (7 vs 8 Dec in sources - conflict preserved). Indigenous land acknowledgment in operator history is general-area only; no pinpointing beyond published text.",
+   "sources": [
+    "Flint Institute of Music Capitol Theatre history, https://thefim.org/capitol-theatre/history/ accessed 2026-12-30",
+    "NPS NRHP 85000165, https://npgallery.nps.gov/AssetDetail/NRIS/85000165 accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-11",
+   "title": "Sloan Museum of Discovery",
+   "town": "Flint",
+   "year": 1966,
+   "confidence": "documented",
+   "text": "1221 E. Kearsley St, Flint Cultural Center. Opened Nov 1966 as Sloan Panorama of Transportation, named for Alfred P. Sloan; collections older (Genesee County Historical Society, 1860s) - not building year. Closed 2018, expanded 58,000 to 107,000 sq ft, reopened 16 July 2022 as Sloan Museum of Discovery. Present massing is substantially 2022.",
+   "sources": [
+    "State of Michigan Sloan Museum grant page, https://www.michigan.gov/leo/boards-comms-councils/mcsc/nfr/community-center-grants/flint-institute-of-science-and-history-and-sloan-museum-of-discovery accessed 2026-12-30",
+    "Sloan Museum reopening release via Courier News, https://theflintcouriernews.com/the-sloan-museum-of-discovery-to-open-july-16-with-free-general-admission-to-genesee-county-residents/ accessed 2026-12-30"
+   ],
+   "gated": "GATED: pre-2022 era must not show expanded 2022 massing."
+  },
+  {
+   "id": "band3-12",
+   "title": "Crossroads Village and Huckleberry Railroad",
+   "town": "Flint",
+   "year": 1976,
+   "confidence": "documented",
+   "text": "6140 Bray Rd, Genesee Township near Flint. Living-history village and narrow-gauge railroad opened/dedicated 4 July 1976 as county Bicentennial project; building count conflict preserved (31 vs 34 in sources). Buildings are largely relocated 19th-century structures; railroad uses former Pere Marquette corridor, locomotives from elsewhere (Alaska Railroad 152, Denver & Rio Grande Western 464 in tertiary summary).",
+   "sources": [
+    "Genesee County Crossroads Village at 50, https://www.geneseecountymi.gov/news_detail_T13_R277.php accessed 2026-12-30",
+    "Crossroads Village summary, https://en.wikipedia.org/wiki/Crossroads_Village_(Michigan) accessed 2026-12-30"
+   ],
+   "gated": "GATED: moved buildings/locomotives stand here only from their relocation dates, mostly 1967 onward; never render village as an in-situ 1800s town. Per-building provenance gated."
+  },
+  {
+   "id": "band3-13",
+   "title": "Applewood Estate (Charles Stewart Mott Estate)",
+   "town": "Flint",
+   "year": 1916,
+   "confidence": "documented",
+   "text": "1400 E. Kearsley St. Built 1916 (marker summary 1916-17) for Charles Stewart Mott; originally 64 acres, 34 remaining. NRHP 79001152 (1979), Michigan marker 2016. Public estate/museum; exterior-only record in this lane, no private-home interior modelling beyond public record.",
+   "sources": [
+    "Ruth Mott Foundation Applewood centennial, https://www.ruthmottfoundation.org/ruth-mott-foundation-to-debut-public-tours-inside-home-at-applewood-the-charles-stewart-mott-estate-in-celebration-of-100th-anniversary/ accessed 2026-12-30",
+    "Applewood Estate marker transcription, https://oakcrestheritage.com/markers/michigan/genesee-county/applewood-estate accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-14",
+   "title": "Lapeer County Courthouse",
+   "town": "Lapeer",
+   "year": 1846,
+   "confidence": "documented",
+   "text": "Nepessing at Court St. Greek Revival, built 1845-46, pediment dated 1846; court first held Apr 1847 per city history; county bought 1853 (price conflict $3,000 city vs $4,500 tertiary - preserved, not shipped as fact). Michigan State Historic Site 1957, NRHP 1971. Oldest original courthouse still in use in Michigan per sources. Earlier 1839 courthouse was a different building/site.",
+   "sources": [
+    "City of Lapeer history, https://www.ci.lapeer.mi.us/history1.php accessed 2026-12-30",
+    "Lapeer County Courthouse summary, https://en.wikipedia.org/wiki/Lapeer_County_Courthouse accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-15",
+   "title": "PIX Theatre",
+   "town": "Lapeer",
+   "year": 1941,
+   "confidence": "documented",
+   "text": "Downtown Lapeer, Nepessing St. Opened 9 Apr 1941 as movie theatre (George Smith, Streamline Moderne/Art Deco in sources); seat-count conflicts preserved (294/306/512 by era/source, not shipped). Closed/dark 1996, city/DDA restored and reopened 1997 as live-performance venue; 2013 neighbouring fire damaged building. Plain-text name only.",
+   "sources": [
+    "Michigan.org Lapeer architecture, https://www.michigan.org/article/trip-idea/finding-beauty-art-and-architecture-lapeer accessed 2026-12-30",
+    "Lapeer County Hazard Mitigation Plan, https://gcmpc.org/wp-content/uploads/2021/05/Lapeer-County-Hazard-Mitigation-Plan-Draft-for-Public-Comment-v2.pdf accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-16",
+   "title": "Hadley Flour and Feed Mill (Hadley Mill Museum)",
+   "town": "Hadley",
+   "year": 1874,
+   "confidence": "documented",
+   "text": "3633 Hadley Rd, Hadley Township. Built 1874 by Peter Slimmer on Mill Creek, third mill on site (1845 and early-1860s predecessors); converted to electric power 1924, ceased operation 1964, later museum; donated to township 2002. NRHP 86002770, listed 25 Sept 1986, significant years 1874/1900.",
+   "sources": [
+    "NPS NRHP 86002770, https://npgallery.nps.gov/AssetDetail/d68657c8-312e-46c9-858d-2adeb964203a/ accessed 2026-12-30",
+    "Hadley Flour and Feed Mill summary, https://en.wikipedia.org/wiki/Hadley_Flour_and_Feed_Mill accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-17",
+   "title": "Hackley House (Hackley & Hume Historic Site)",
+   "town": "Muskegon",
+   "year": 1887,
+   "confidence": "bracketed",
+   "text": "484 W. Webster Ave. Bracketed construction 1887-1889 for Charles H. Hackley and partner Thomas Hume (adjoining Hume House and City Barn, David S. Hopkins); some summaries date Hackley House simply 1887. Restored to 1890s appearance. Public house-museum; exterior only. Indigenous/fur-trade context in county museum is general-area acknowledgment only in this lane.",
+   "sources": [
+    "Lakeshore Museum Center Hackley & Hume, https://lakeshoremuseum.org/hackley-hume/ accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-18",
+   "title": "USS Silversides (SS-236)",
+   "town": "Muskegon",
+   "year": 1941,
+   "confidence": "documented",
+   "text": "1346 Bluff St area. Gato-class submarine: keel 4 Nov 1940, launched 26 Aug 1941, commissioned 15 Dec 1941, decommissioned 17 Apr 1946. NRHP 72000453, National Historic Landmark 14 Jan 1986. Museum ship in Chicago, then towed to Muskegon 7 Aug 1987. Length reported 312 ft in press summary.",
+   "sources": [
+    "Naval Vessel Register Silversides, https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5472 accessed 2026-12-30",
+    "USS Silversides museum walk-through guide, https://silversidesmuseum.org/wp-content/uploads/Museum-Walk-Through-Guide.pdf accessed 2026-12-30"
+   ],
+   "gated": "GATED: at Muskegon only from 1987; 2026 dry-dock absence in Wisconsin was temporary per press - coordinator verify current berth before era/current rendering."
+  },
+  {
+   "id": "band3-19",
+   "title": "USS LST-393",
+   "town": "Muskegon",
+   "year": 1942,
+   "confidence": "documented",
+   "text": "560 Mart St. LST-1-class tank landing ship: laid down 27 July 1942 Newport News, launched 11 Nov 1942, commissioned 11 Dec 1942; Sicily/Salerno/Normandy service; decommissioned 1 Mar 1946 (5 Mar in one compilation - conflict preserved). Merchant Highway 16 auto ferry after 1948; bow doors welded shut late 1940s, reopened 2007; veterans museum. One of two surviving in original configuration per sources.",
+   "sources": [
+    "Visit Muskegon USS LST 393, https://www.visitmuskegon.org/blog/post/uss-lst/ accessed 2026-12-30",
+    "USS LST-393 summary, https://en.wikipedia.org/wiki/USS_LST-393 accessed 2026-12-30"
+   ],
+   "gated": "GATED: Muskegon museum berth is post-war; wartime era placement is not Muskegon."
+  },
+  {
+   "id": "band3-20",
+   "title": "Muskegon Museum of Art",
+   "town": "Muskegon",
+   "year": 1912,
+   "confidence": "documented",
+   "text": "296 W. Webster Ave. Founded/opened 1912 as Hackley Art Gallery (dedicated 21 June 1912 in tertiary source) through Charles Hackley bequest for pictures; Solon S. Beman building. Renamed 1980 after expansion; second expansion 2024-25 roughly doubled size. Contributing to Muskegon Historic District 72000647.",
+   "sources": [
+    "Muskegon Museum of Art about/history, https://muskegonartmuseum.org/about/ accessed 2026-12-30",
+    "Muskegon Museum of Art summary, https://en.wikipedia.org/wiki/Muskegon_Museum_of_Art accessed 2026-12-30"
+   ],
+   "gated": "GATED: present massing includes 1980 and 2025 expansions; 1912 era is original gallery only."
+  },
+  {
+   "id": "band3-21",
+   "title": "Muskegon Union Depot",
+   "town": "Muskegon",
+   "year": 1895,
+   "confidence": "documented",
+   "text": "Western Ave (address conflict 586/600/610 preserved). Richardsonian Romanesque depot, plans 1893 Sidney J. Osgood, built 1894-95 under Amos W. Rush after Panic of 1893, opened 22 Sept 1895 per secondary source; Pere Marquette took over 1899 - not originally a Pere Marquette-only depot. Closed 1971, restored 1994-95 as visitors bureau. NRHP 00001489 (2000), marker 601.",
+   "sources": [
+    "Michigan marker 601 transcription, https://www.hmdb.org/m.asp?m=107240 accessed 2026-12-30",
+    "SAH Archipedia Muskegon Union Depot, https://sah-archipedia.org/buildings/MI-01-MU8 accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-22",
+   "title": "Flat River Historical Museum",
+   "town": "Greenville",
+   "year": 1905,
+   "confidence": "bracketed",
+   "text": "213 N. Franklin St. Bracketed fabric: site where John Green settled 1844; horse-barn foundation retained; James T. Ridley bought barn 1902, fire 1904 destroyed building above foundation, rebuilt present building and resumed operations by 1905. Museum lease 1971, dedicated 10 Oct 1972. Former Eureka Township Hall moved to property 1981.",
+   "sources": [
+    "Flat River Museum timeline, https://flatrivermuseum.org/museum-timeline accessed 2026-12-30"
+   ],
+   "gated": "GATED: moved township hall stands here only from 1981; exact rebuild completion 1904 vs 1905 bracketed."
+  },
+  {
+   "id": "band3-23",
+   "title": "Montcalm County Courthouse (County Building)",
+   "town": "Stanton",
+   "year": 1910,
+   "confidence": "bracketed",
+   "text": "211 W. Main St. Bracketed: SAH dates 1910, Edwyn A. Bowd; other source built 1910-1911, cost $58,280.68. Beaux-Arts/Georgian classical. Earlier courthouses 1861/1870/1879-80 (1881 in one summary - conflict preserved) are separate fabrics. Courts moved c.2008 to new complex north of Stanton; building retains county offices.",
+   "sources": [
+    "SAH Archipedia Montcalm County Building, https://sah-archipedia.org/buildings/MI-01-ML1 accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-24",
+   "title": "Montcalm Heritage Village",
+   "town": "Sidney",
+   "year": 1987,
+   "confidence": "documented",
+   "text": "2800 College Dr, Montcalm Community College Sidney campus. Established 1987, grown to 28 buildings depicting turn-of-20th-century life; most moved from around Montcalm County, others replicas (village church 2004, print shop 2003, blacksmith shop 2002 in college list).",
+   "sources": [
+    "Montcalm Community College Heritage Village, https://www.montcalm.edu/community/heritage-village-festival/ accessed 2026-12-30",
+    "Montcalm Heritage Village buildings, https://montcalmheritagevillage.org/buildings.html accessed 2026-12-30"
+   ],
+   "gated": "GATED: moved/replica buildings stand here only from relocation/construction dates; never render as in-situ historic village. Per-building provenance gated."
+  },
+  {
+   "id": "band3-25",
+   "title": "Dunning Memorial Chapel, Alma College",
+   "town": "Alma",
+   "year": 1941,
+   "confidence": "documented",
+   "text": "Alma College campus, W. Superior St. College founded 26 Oct 1886 (SAH essay says established 1885 - conflict preserved), charter/classes 1887; Old Main (1886, burned 1969) is not this building. Dunning Memorial Chapel 1940-41, Charles Z. Klauder, dedicated 1941 per city history summary; red brick, tall steeple, columned semicircular portico. Exterior/campus record only.",
+   "sources": [
+    "SAH Archipedia Heartland essay, https://sah-archipedia.org/essays/MI-01-0001-0009 accessed 2026-12-30",
+    "Alma College marker transcription, https://oakcrestheritage.com/markers/michigan/gratiot-county/alma-college accessed 2026-12-30",
+    "City of Alma history, https://mail.myalma.org/history-city-of-alma.php accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-26",
+   "title": "Gratiot County Courthouse",
+   "town": "Ithaca",
+   "year": 1902,
+   "confidence": "documented",
+   "text": "214 E. Center St. Built 1900-02, Claire Allen, beige sandstone Classical Revival; documented plan 76 x 112 ft, tower 120 ft. Clock 1905. NRHP 76002291 (1976), Michigan State Historic Site 1957. Replaced 1871-72 wooden courthouse. 1978 fire/second-floor damage and 1995 addition in sources - era fabric gated in detail.",
+   "sources": [
+    "SAH Archipedia Gratiot County Courthouse, https://sah-archipedia.org/buildings/MI-01-GR1 accessed 2026-12-30",
+    "NPS NRHP 76002291, https://npgallery.nps.gov/AssetDetail/c6640871-568b-4723-afb8-31ecd916321b accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-27",
+   "title": "Sanilac County Historic Village and Museum (Loop-Harrison Mansion)",
+   "town": "Port Sanilac",
+   "year": 1872,
+   "confidence": "bracketed",
+   "text": "228 S. Ridge St. Bracketed mansion fabric: museum/news say built 1872, other sources construction began 1872 and took three years; Second Empire, mansard, Ontario brick (spelled Otario in one museum page - typo not shipped). Donated with land 1964, museum opened Sept 1964; grounds now hold 16-17 other historic buildings (count conflict preserved), many moved. NRHP 72000654 (1972) for mansion. Public museum; exterior only.",
+   "sources": [
+    "Sanilac County Museum Loop-Harrison Mansion, https://sanilaccountymuseum.org/mansion/ accessed 2026-12-30",
+    "Loop-Harrison Mansion summary citing NRHP 72000654, https://en.wikipedia.org/wiki/Loop-Harrison_Mansion accessed 2026-12-30"
+   ],
+   "gated": "GATED: village buildings stand here only from relocation dates; mansion completion 1872 vs c.1875 bracketed."
+  },
+  {
+   "id": "band3-28",
+   "title": "Port Sanilac Lighthouse",
+   "town": "Port Sanilac",
+   "year": 1886,
+   "confidence": "documented",
+   "text": "Octagonal brick tower, documented 59 ft tall, focal plane figures conflict (52 ft vs 69 ft above lake in sources - preserved). Construction June-Oct 1886, light first exhibited 20 Oct 1886, fourth-order Fresnel lens. Electrified 1924, automated 1925 (1927 in one account - conflict preserved). Keeper dwelling sold private 1928, tower sold 2000; NRHP listed 1984 per lighthouse history. Active aid; dwelling is private - exterior/label only, no interior.",
+   "sources": [
+    "U.S. Coast Guard Historian Port Sanilac Lighthouse, https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1981954/port-sanilac-lighthouse/ accessed 2026-12-30",
+    "Port Sanilac Lighthouse history, https://portsanilaclighthouse.com/history/ accessed 2026-12-30"
+   ],
+   "gated": "GATED: private dwelling boundary; lens/characteristic changes by era need USCG-grade detail before modelling."
+  },
+  {
+   "id": "band3-29",
+   "title": "Sanilac County Courthouse",
+   "town": "Sandusky",
+   "year": 1916,
+   "confidence": "documented",
+   "text": "60 W. Sanilac Ave. Present Classical Revival courthouse built 1915-16 after 1879 predecessor burned 17 Jan 1915; cornerstone 6 Aug 1915, accepted/opened 14 Apr 1916. Bond/insurance figures in county history. County seat moved Lexington to Sandusky by 1877 vote / 1880 occupancy (nuance preserved).",
+   "sources": [
+    "Sanilac County courthouse history, https://www.sanilaccounty.gov/community/about_sanilac_county/index.php accessed 2026-12-30",
+    "Sanilac County News courthouse centennial, https://sanilaccountynews.com/articles/celebrate-fireproof-courthouse-april-12/ accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-30",
+   "title": "Cadillac House",
+   "town": "Lexington",
+   "year": 1860,
+   "confidence": "documented",
+   "text": "5502 Main St; marker coord approx 43.268,-82.531. Italianate hotel built 1860 by Jeremiah Jenks and John L. Woods (NRHP nomination emphasises Woods; builder credit conflict preserved), opened 4 July 1860. Hotel rooms closed by 1954/1960s (sources vary), restaurant continued to 2016, rehabilitation 2018 replicated chimneys/porch/cupola, hotel reopened 2018. Marker L2330. Commercial hotel; plain-text name, no trade dress.",
+   "sources": [
+    "Michigan marker L2330 transcription, https://www.hmdb.org/m.asp?m=204024 accessed 2026-12-30",
+    "Cadillac House NRHP nomination, https://npgallery.nps.gov/GetAsset/f3a35a96-105a-41d8-8e92-d4646f867e62 accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-31",
+   "title": "Croswell Swinging Bridge",
+   "town": "Croswell",
+   "year": 1905,
+   "confidence": "bracketed",
+   "text": "Black River footbridge, documented length 139 ft (42.4 m). Bracketed fabric: built 1905 by Michigan Sugar Company for factory workers per bridge documentation; severely altered, unclear what survives from 1905, deck planks replaced 2006, towers possibly partly original. Longest suspension footbridge in Michigan is a claim, labelled as such.",
+   "sources": [
+    "HistoricBridges Croswell Swinging Bridge documentation, https://historicbridges.org/bridges/browser/?bridgebrowser=other/swinging/ accessed 2026-12-30"
+   ],
+   "gated": "GATED: do not render present fabric as untouched 1905; original-vs-replacement members unverified."
+  },
+  {
+   "id": "band3-32",
+   "title": "Castle Museum of Saginaw County History (Castle Station)",
+   "town": "Saginaw",
+   "year": 1898,
+   "confidence": "documented",
+   "text": "500 Federal Ave. French Renaissance Revival former U.S. Post Office, William Martin Aiken, dedicated/opened 3 July 1898. Enlarged 1937 by Carl Macomber (wings, sorting room, one tower removed - present form is 1937, less than half 1898 fabric per museum). NRHP 72000652 (1972); transferred to county 1970 as museum. Indigenous exhibits general-area acknowledgment only in this lane.",
+   "sources": [
+    "Castle Museum about the building, https://www.castlemuseum.org/about-the-building accessed 2026-12-30",
+    "Castle Museum summary citing NRHP 72000652, https://en.wikipedia.org/wiki/Castle_Museum_(Saginaw,_Michigan) accessed 2026-12-30"
+   ],
+   "gated": "GATED: 1898 era must not show 1937 wings/sorting room."
+  },
+  {
+   "id": "band3-33",
+   "title": "Temple Theatre",
+   "town": "Saginaw",
+   "year": 1927,
+   "confidence": "documented",
+   "text": "201 N. Washington Ave. Built for Elf Khurafeh Shriners, Osgood & Osgood, groundbreaking 28 Sept 1926, opened 28 July 1927 with vaudeville/silent films. Seat count then 2,196 vs 1,750 after renovation - era figures preserved. Closed 1977, renovated 2002, reopened 7 Nov 2003. Part of East Saginaw Historic Business District 82002867.",
+   "sources": [
+    "Temple Theatre official site, https://templetheatre.com/ accessed 2026-12-30",
+    "Temple Theatre summary, https://en.wikipedia.org/wiki/Temple_Theatre_(Saginaw,_Michigan) accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-34",
+   "title": "Hoyt Library",
+   "town": "Saginaw",
+   "year": 1890,
+   "confidence": "documented",
+   "text": "505 Janes Ave. Jesse Hoyt bequest after 1882 death; architect competition 1886, Henry Van Brunt design; building completed 1888, collection organised c.2 years, opened to public 1 Nov 1890 - year_from is opening. Merged with Public Libraries of Saginaw 1921; still main library. Architect firm naming (Van Brunt and Howe vs Henry Van Brunt) preserved.",
+   "sources": [
+    "Castle Museum Hoyt Library 125th anniversary, https://www.castlemuseum.org/pastexhibits/celebrating-the-125th-anniversary-of-hoyt-library accessed 2026-12-30",
+    "Castle Museum Hoyt Library birthday post, https://www.castlemuseum.org/post/celebrating-hoyt-library-s-132-birthday-with-miss-harriett-ames-recipe-for-her-mother-s-baked-beans accessed 2026-12-30"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band3-35",
+   "title": "Saginaw Water Works",
+   "town": "Saginaw",
+   "year": 1929,
+   "confidence": "documented",
+   "text": "522 Ezra Rust Dr. Collegiate Gothic water treatment plant 1926-29, Victor Andre Matteson, opened 1929 replacing two river plants; Lake Huron intake supply from 1949 (pipeline built 1948 in one source - nuance preserved). Late-1960s addition. Active utility: exterior/label only, no security/operations detail beyond published history. Note: Center Avenue historic district in search results is Bay City, Bay County - outside band 3, not included here.",
+   "sources": [
+    "SAH Archipedia Saginaw Water Works, https://sah-archipedia.org/buildings/MI-01-SA14 accessed 2026-12-30",
+    "WCMU Saginaw water treatment plant future, https://www.wcmu.org/local-regional-news/2026-06-11/saginaw-weighs-future-of-historic-water-treatment-plant accessed 2026-12-30"
+   ],
+   "gated": "GATED: active water utility - public exterior/history only; future restoration/replacement undecided in 2026 reporting, do not render as demolished or museum."
+  },
+  {
+   "id": "band3-36",
+   "title": "Holz Brucke (Frankenmuth Covered Bridge)",
+   "town": "Frankenmuth",
+   "year": 1979,
+   "confidence": "bracketed",
+   "text": "Cass River, downtown Frankenmuth. Bracketed: modern wooden covered bridge by Milton Graton, Town lattice truss, documented 239 ft (73 m), 163,288 board feet; built 1979, pulled into place Jan 1980, dedicated Sept 1980 - completion-year conflict preserved. Commercial/tourism structure for Zehnder/Bavarian Inn interests; label honestly as 1979-80, never as historic-era bridge. Superlatives are operator/tourism claims.",
+   "sources": [
+    "Frankenmuth covered bridge history, https://www.frankenmuth.org/blog/cross-michigans-largest-covered-wooden-bridge-experience-precious-piece-frankenmuth-history/ accessed 2026-12-30"
+   ],
+   "gated": "GATED: never show before 1979; commercial plain-text label only, no trade dress."
+  },
+  {
+   "id": "band3-37",
+   "title": "Bronner's Christmas Wonderland",
+   "town": "Frankenmuth",
+   "year": 1977,
+   "confidence": "documented",
+   "text": "25 Christmas Lane. Commercial retail/tourist attraction, labelled honestly: Wally Bronner sign business from 1945, first permanent showroom 1954 at different site, consolidated at present campus 1977 - year_from is present site, not business founding. Principal complex reported c.2.2 acres retail / 7.35 acres total building on 45-acre site; world's-largest claim is company marketing, labelled as such. Plain-text name only, no logos/trade dress.",
+   "sources": [
+    "Bronner's history via Frankenmuth tourism, https://www.frankenmuth.org/blog/discover-story-behind-worlds-largest-christmas-store-bronners-christmas-wonderland/ accessed 2026-12-30",
+    "Bronner's company blog 80 years, https://www.blog.bronners.com/bronners-making-christmas-memories/ accessed 2026-12-30"
+   ],
+   "gated": "GATED: commercial site; pre-1977 eras belong at earlier Frankenmuth locations, not Christmas Lane."
+  },
+  {
+   "id": "band3-38",
+   "title": "Gerber Products Plant / Fremont Canning Site",
+   "town": "Fremont",
+   "year": 1928,
+   "confidence": "estimated",
+   "text": "Fremont. Estimated tier for standing plant fabric: Fremont Canning Co. founded 1901; Dorothy/Daniel Gerber strained baby food developed 1927, five products launched 1928, nationwide within six months; renamed Gerber Products 1941; sold to Nestle 2007, Fremont operations continue. Plant building-by-building years NOT established in this lane, so 1928 is product/site-history date only. Active food plant: exterior/label only, plain-text name, no logos.",
+   "sources": [
+    "Gerber Products Company history summary, https://www.referenceforbusiness.com/knowledge/Gerber_Products_Company.html accessed 2026-12-30",
+    "Gerber Guest House Fremont history, https://thegerberguesthouse.com/history/ accessed 2026-12-30"
+   ],
+   "gated": "GATED: needs primary plant-construction source before assigning 1928 to any standing building; active industrial site, no interior/access modelling."
+  },
+  {
+   "id": "band3-39",
+   "title": "Croton Dam and Hydroelectric Plant",
+   "town": "Croton",
+   "year": 1907,
+   "confidence": "documented",
+   "text": "Muskegon River, Croton Township. Earth-filled embankment dam/powerplant built 25 June-3 Sept 1907 by Grand Rapids-Muskegon Power Co. under William D. Fargo (name given William G. Fargo in one passage - conflict preserved); documented 40 ft high, 1,209-acre reservoir. Listed NRHP 1979 per tertiary summary. Hardy Dam (1931) upstream is a separate record not staged here. Active utility: exterior/label only.",
+   "sources": [
+    "Consumers Energy Hydro Reporter 2026, https://www.consumersenergy.com/-/media/CE/Documents/electric-generation/hydro-reporter.pdf accessed 2026-12-30",
+    "Croton Dam Structurae entry, https://structurae.net/en/structures/croton-dam accessed 2026-12-30"
+   ],
+   "gated": "GATED: active hydroelectric utility; dam-sale/licence future in 2026 reporting undecided - do not render ownership change as fact."
+  },
+  {
+   "id": "band3-40",
+   "title": "Heritage Museum of Newaygo County",
+   "town": "Newaygo",
+   "year": 1918,
+   "confidence": "bracketed",
+   "text": "12 Quarterline St. Bracketed building date: earliest records indicate built sometime around 1918 as auto repair/Sinclair gas station; later DPW, New-Ay Food Mart 1950s, church recreation hall. Museum roots 1964 Croton museum + 1965 historical society, combined 1973 at Old Powerhouse, closed 2006, reopened at Quarterline 2011. Indigenous/logging exhibits general-area acknowledgment only in this lane.",
+   "sources": [
+    "Heritage Museum of Newaygo County about us, https://www.newaygocountyhistory.org/about-us accessed 2026-12-30"
+   ],
+   "gated": "GATED: c.1918 is bracketed/approximate in source wording; exact construction year needs primary record."
+  }
+ ],
+ "tour": {
+  "name": "Band 3: Carriage Towns, Lumber Ports and the Thumb (proposal)",
+  "stops": [
+   {
+    "landmark_id": "band3-02",
+    "name": "Paine-Gillam-Scott House (Clinton County Historical Museum)",
+    "town": "St. Johns",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band3-05",
+    "name": "Steam Railroading Institute / Pere Marquette 1225",
+    "town": "Owosso",
+    "confidence": "documented",
+    "gated": "GATED: locomotive at Owosso only from 1982/83; never show it there in earlier eras. Film association is plain-text label only, no trade dress."
+   },
+   {
+    "landmark_id": "band3-07",
+    "name": "Durant-Dort Factory One",
+    "town": "Flint",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band3-14",
+    "name": "Lapeer County Courthouse",
+    "town": "Lapeer",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band3-18",
+    "name": "USS Silversides (SS-236)",
+    "town": "Muskegon",
+    "confidence": "documented",
+    "gated": "GATED: at Muskegon only from 1987; 2026 dry-dock absence in Wisconsin was temporary per press - coordinator verify current berth before era/current rendering."
+   },
+   {
+    "landmark_id": "band3-23",
+    "name": "Montcalm County Courthouse (County Building)",
+    "town": "Stanton",
+    "confidence": "bracketed",
+    "gated": null
+   },
+   {
+    "landmark_id": "band3-29",
+    "name": "Sanilac County Courthouse",
+    "town": "Sandusky",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band3-32",
+    "name": "Castle Museum of Saginaw County History (Castle Station)",
+    "town": "Saginaw",
+    "confidence": "documented",
+    "gated": "GATED: 1898 era must not show 1937 wings/sorting room."
+   },
+   {
+    "landmark_id": "band3-36",
+    "name": "Holz Brucke (Frankenmuth Covered Bridge)",
+    "town": "Frankenmuth",
+    "confidence": "bracketed",
+    "gated": "GATED: never show before 1979; commercial plain-text label only, no trade dress."
+   },
+   {
+    "landmark_id": "band3-40",
+    "name": "Heritage Museum of Newaygo County",
+    "town": "Newaygo",
+    "confidence": "bracketed",
+    "gated": "GATED: c.1918 is bracketed/approximate in source wording; exact construction year needs primary record."
+   }
+  ]
+ }
+}

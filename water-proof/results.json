@@ -1,0 +1,425 @@
+{
+ "bbox": [
+  -85.78,
+  42.05,
+  -85.12,
+  42.74
+ ],
+ "summary": {
+  "render_elev_m": 261.2,
+  "polygons_audited": 2259,
+  "error_median_m": -0.17,
+  "error_p10_m": -22.55,
+  "error_p90_m": 32.53,
+  "error_min_m": -41.48,
+  "error_max_m": 59.81,
+  "within_0.5m": 77,
+  "floating_over_2m": 973,
+  "buried_under_2m": 1037,
+  "big_polys_ge_1ha": 825,
+  "big_within_0.5m": 28,
+  "big_floating_over_2m": 406,
+  "big_buried_under_2m": 330,
+  "area_km2": 134.01
+ },
+ "named_lakes": {
+  "Crooked Lake": {
+   "polys": 4,
+   "area_km2": 6.088,
+   "surface_est_m": [
+    282.2,
+    281.7,
+    281.8,
+    272.2
+   ],
+   "render_error_m": [
+    -21.0,
+    -20.5,
+    -20.6,
+    -11.0
+   ]
+  },
+  "Wall Lake": {
+   "polys": 1,
+   "area_km2": 2.237,
+   "surface_est_m": [
+    282.2
+   ],
+   "render_error_m": [
+    -21.0
+   ]
+  },
+  "Gun Lake": {
+   "polys": 1,
+   "area_km2": 11.136,
+   "surface_est_m": [
+    226.2
+   ],
+   "render_error_m": [
+    35.0
+   ]
+  },
+  "Gull Lake": {
+   "polys": 1,
+   "area_km2": 8.536,
+   "surface_est_m": [
+    267.6
+   ],
+   "render_error_m": [
+    -6.4
+   ]
+  },
+  "Long Lake": {
+   "polys": 5,
+   "area_km2": 3.865,
+   "surface_est_m": [
+    226.6,
+    260.3,
+    276.4,
+    276.6,
+    254.78
+   ],
+   "render_error_m": [
+    34.6,
+    0.9,
+    -15.2,
+    -15.4,
+    6.42
+   ]
+  },
+  "Austin Lake": {
+   "polys": 1,
+   "area_km2": 4.448,
+   "surface_est_m": [
+    260.1
+   ],
+   "render_error_m": [
+    1.1
+   ]
+  },
+  "West Lake": {
+   "polys": 2,
+   "area_km2": 1.433,
+   "surface_est_m": [
+    260.6,
+    272.53
+   ],
+   "render_error_m": [
+    0.6,
+    -11.33
+   ]
+  },
+  "Fine Lake": {
+   "polys": 1,
+   "area_km2": 1.333,
+   "surface_est_m": [
+    280.0
+   ],
+   "render_error_m": [
+    -18.8
+   ]
+  }
+ },
+ "rivers": {
+  "Kalamazoo River": {
+   "segs": 24,
+   "elev_min_m": 200.4,
+   "elev_max_m": 291.4,
+   "drop_m": 91.0,
+   "len_km": 139.4,
+   "render_error_at_mouth_m": 60.8,
+   "render_error_at_head_m": -30.2
+  },
+  "Battle Creek": {
+   "segs": 5,
+   "elev_min_m": 249.2,
+   "elev_max_m": 288.9,
+   "drop_m": 39.7,
+   "len_km": 34.7,
+   "render_error_at_mouth_m": 12.0,
+   "render_error_at_head_m": -27.7
+  },
+  "Thornapple River": {
+   "segs": 8,
+   "elev_min_m": 214.5,
+   "elev_max_m": 284.6,
+   "drop_m": 70.1,
+   "len_km": 108.2,
+   "render_error_at_mouth_m": 46.7,
+   "render_error_at_head_m": -23.4
+  },
+  "Gun River": {
+   "segs": 23,
+   "elev_min_m": 212.7,
+   "elev_max_m": 227.5,
+   "drop_m": 14.8,
+   "len_km": 24.3,
+   "render_error_at_mouth_m": 48.5,
+   "render_error_at_head_m": 33.7
+  },
+  "Portage River": {
+   "segs": 25,
+   "elev_min_m": 251.4,
+   "elev_max_m": 290.2,
+   "drop_m": 38.8,
+   "len_km": 60.7,
+   "render_error_at_mouth_m": 9.8,
+   "render_error_at_head_m": -29.0
+  },
+  "Rabbit River": {
+   "segs": 27,
+   "elev_min_m": 202.3,
+   "elev_max_m": 243.9,
+   "drop_m": 41.6,
+   "len_km": 54.2,
+   "render_error_at_mouth_m": 58.9,
+   "render_error_at_head_m": 17.3
+  },
+  "Coldwater River": {
+   "segs": 18,
+   "elev_min_m": 240.3,
+   "elev_max_m": 275.0,
+   "drop_m": 34.6,
+   "len_km": 30.8,
+   "render_error_at_mouth_m": 20.9,
+   "render_error_at_head_m": -13.8
+  },
+  "Augusta Creek": {
+   "segs": 29,
+   "elev_min_m": 242.6,
+   "elev_max_m": 284.2,
+   "drop_m": 41.6,
+   "len_km": 29.1,
+   "render_error_at_mouth_m": 18.6,
+   "render_error_at_head_m": -23.0
+  }
+ },
+ "largest": [
+  {
+   "name": "Gun Lake",
+   "kind": "water",
+   "area_m2": 11135958,
+   "surface_est_m": 226.2,
+   "interior_p10": 226.2,
+   "interior_p90": 226.24,
+   "shore_p10": 226.2,
+   "shore_p50": 226.76,
+   "shore_p90": 228.35,
+   "render_error_m": 35.0,
+   "n_interior": 1600
+  },
+  {
+   "name": "Gull Lake",
+   "kind": "water",
+   "area_m2": 8535898,
+   "surface_est_m": 267.6,
+   "interior_p10": 267.5,
+   "interior_p90": 267.6,
+   "shore_p10": 267.5,
+   "shore_p50": 268.04,
+   "shore_p90": 273.39,
+   "render_error_m": -6.4,
+   "n_interior": 1600
+  },
+  {
+   "name": "Austin Lake",
+   "kind": "water",
+   "area_m2": 4447623,
+   "surface_est_m": 260.1,
+   "interior_p10": 260.1,
+   "interior_p90": 260.37,
+   "shore_p10": 260.1,
+   "shore_p50": 260.57,
+   "shore_p90": 264.02,
+   "render_error_m": 1.1,
+   "n_interior": 1600
+  },
+  {
+   "name": "Morrow Lake",
+   "kind": "water",
+   "area_m2": 3550871,
+   "surface_est_m": 235.9,
+   "interior_p10": 235.9,
+   "interior_p90": 236.91,
+   "shore_p10": 235.9,
+   "shore_p50": 235.9,
+   "shore_p90": 239.62,
+   "render_error_m": 25.3,
+   "n_interior": 1600
+  },
+  {
+   "name": "Crooked Lake",
+   "kind": "water",
+   "area_m2": 3330590,
+   "surface_est_m": 281.8,
+   "interior_p10": 281.8,
+   "interior_p90": 285.54,
+   "shore_p10": 281.8,
+   "shore_p50": 282.57,
+   "shore_p90": 291.71,
+   "render_error_m": -20.6,
+   "n_interior": 1600
+  },
+  {
+   "name": "Indian Lake",
+   "kind": "water",
+   "area_m2": 3287536,
+   "surface_est_m": 257.6,
+   "interior_p10": 257.6,
+   "interior_p90": 258.27,
+   "shore_p10": 257.6,
+   "shore_p50": 258.33,
+   "shore_p90": 261.02,
+   "render_error_m": 3.6,
+   "n_interior": 1600
+  },
+  {
+   "name": "Pine Lake",
+   "kind": "water",
+   "area_m2": 2808631,
+   "surface_est_m": 272.0,
+   "interior_p10": 272.0,
+   "interior_p90": 273.94,
+   "shore_p10": 272.0,
+   "shore_p50": 272.28,
+   "shore_p90": 276.6,
+   "render_error_m": -10.8,
+   "n_interior": 1600
+  },
+  {
+   "name": "Wall Lake",
+   "kind": "water",
+   "area_m2": 2236859,
+   "surface_est_m": 282.2,
+   "interior_p10": 282.2,
+   "interior_p90": 283.1,
+   "shore_p10": 282.2,
+   "shore_p50": 282.32,
+   "shore_p90": 288.21,
+   "render_error_m": -21.0,
+   "n_interior": 1407
+  },
+  {
+   "name": "Union Lake",
+   "kind": "water",
+   "area_m2": 2236588,
+   "surface_est_m": 264.9,
+   "interior_p10": 264.9,
+   "interior_p90": 271.77,
+   "shore_p10": 264.9,
+   "shore_p50": 266.07,
+   "shore_p90": 273.3,
+   "render_error_m": -3.7,
+   "n_interior": 1392
+  },
+  {
+   "name": "Crooked Lake",
+   "kind": "water",
+   "area_m2": 2039118,
+   "surface_est_m": 281.7,
+   "interior_p10": 281.7,
+   "interior_p90": 284.7,
+   "shore_p10": 281.7,
+   "shore_p50": 282.25,
+   "shore_p90": 287.9,
+   "render_error_m": -20.5,
+   "n_interior": 1283
+  },
+  {
+   "name": "Long Lake",
+   "kind": "water",
+   "area_m2": 2013659,
+   "surface_est_m": 260.3,
+   "interior_p10": 260.3,
+   "interior_p90": 261.02,
+   "shore_p10": 260.3,
+   "shore_p50": 260.36,
+   "shore_p90": 263.32,
+   "render_error_m": 0.9,
+   "n_interior": 1259
+  },
+  {
+   "name": "Mud Lake",
+   "kind": "water",
+   "area_m2": 1718960,
+   "surface_est_m": 271.96,
+   "interior_p10": 271.1,
+   "interior_p90": 274.3,
+   "shore_p10": 271.1,
+   "shore_p50": 272.63,
+   "shore_p90": 276.26,
+   "render_error_m": -10.76,
+   "n_interior": 1072
+  },
+  {
+   "name": "Portage Lake",
+   "kind": "water",
+   "area_m2": 1667191,
+   "surface_est_m": 251.4,
+   "interior_p10": 251.4,
+   "interior_p90": 256.32,
+   "shore_p10": 251.4,
+   "shore_p50": 254.75,
+   "shore_p90": 259.74,
+   "render_error_m": 9.8,
+   "n_interior": 1042
+  },
+  {
+   "name": "Thornapple Lake",
+   "kind": "water",
+   "area_m2": 1630697,
+   "surface_est_m": 241.3,
+   "interior_p10": 241.3,
+   "interior_p90": 241.73,
+   "shore_p10": 241.3,
+   "shore_p50": 241.42,
+   "shore_p90": 242.47,
+   "render_error_m": 19.9,
+   "n_interior": 1021
+  },
+  {
+   "name": "Goguac Lake",
+   "kind": "water",
+   "area_m2": 1478863,
+   "surface_est_m": 277.4,
+   "interior_p10": 277.4,
+   "interior_p90": 281.34,
+   "shore_p10": 277.4,
+   "shore_p50": 278.49,
+   "shore_p90": 282.99,
+   "render_error_m": -16.2,
+   "n_interior": 917
+  }
+ ],
+ "kinds": {
+  "water/poly": 2256,
+  "river/line": 188,
+  "drain/line": 635,
+  "ditch/line": 375,
+  "stream/line": 1528,
+  "canal/line": 22,
+  "basin/poly": 3
+ },
+ "method": "DEM interior-median surface estimate vs constant render elev",
+ "completeness_counts": {
+  "nhd_waterbody_large": 1037,
+  "nhd_flowline_large": 3068,
+  "nhd_area_large": 36,
+  "nhd_point": 16,
+  "tiger_areal_hydro": 1727,
+  "tiger_linear_hydro": 3330,
+  "nwi_wetlands": 37639
+ },
+ "completeness_stats": {
+  "nhd_waterbody_area_km2": 124.04,
+  "nhd_flowline_length_km": 3020.6,
+  "nwi_wetland_acres": 177896.1,
+  "nwi_wetland_km2": 719.9,
+  "nhd_waterbody_ftype": {
+   "390_lake_pond": 1022,
+   "436_reservoir": 13,
+   "466_swamp_marsh": 2
+  },
+  "note": "live ArcGIS sum/group queries 2026-12-28; NHD ELEVATION values query timed out, schema verified only"
+ }
+}

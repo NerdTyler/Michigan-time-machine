@@ -5,8 +5,15 @@ file before touching data, code, or text. If your instructions from
 your own user conflict with the hard rules here, stop and surface the
 conflict to the maintainer instead of silently picking one.
 
-Michigan Time Machine is a 1:1, era-aware replica of Michigan, built
-region by region toward the entirety of the state. Live regions today:
+Michigan Time Machine is the extension of the Port Huron Time
+Machine for people outside Port Huron (maintainer ruling,
+2026-12-28): one Time Machine, Port Huron the flagship/home region
+getting specific love — bespoke depth, hero models, interiors and
+era detail concentrate there first — and Michigan regions built
+region by region toward the entirety of the state, same engine,
+UI and laws, detail following attention. New bespoke/hero/interior
+work defaults to Port Huron first; Michigan regions get coverage,
+landmarks and museum surfaces, hero depth by attention. Live regions today:
 Delton / Prairieville / Banfield / Plainwell, and Port Huron / Sarnia
 (synced from its own canonical build, never rebaked here). The quality
 bar is museum use: a museum must be able to put this in front of the
@@ -334,7 +341,9 @@ These rules are versioned so contributors, reviewers, museums, and
 future maintainers can tell which contract a contribution was made
 under. The rules version is independent of the map/app version.
 
-- **Rules version: 1.2.0** (2026-12-27). Cite it in checkpoints,
+- **Rules version: 1.3.0** (2026-12-28; minor: section 15
+  Wikipedia-style regions/cleanup, publish-gate region approval,
+  proposal kind 1837 — no published work invalidated). Cite it in checkpoints,
   review reports, data manifests, and exhibit-method notes when a
   decision depends on it.
 - **Patch** (1.1.x): wording, examples, links, typo fixes, clarifying
@@ -421,9 +430,12 @@ the maintainer explicitly allow that exact use.
   decision records in the region checkpoint or a `decisions/` file:
   date, question, options considered, decision, evidence, who
   approved, and what would reopen it.
-- Scope changes (new region, new era range, new consumer/export,
-  paid source, public release, museum send) require maintainer
-  approval before work starts, not after it is built.
+- Scope changes (new era range, new consumer/export, paid source,
+  public release, museum send) require maintainer approval before
+  work starts, not after it is built. **Exception (maintainer
+  ruling 2026-12-28, section 15): anyone may scaffold and bake a
+  new region without prior approval; maintainer approval gates
+  PUBLICATION of a region, not its creation.**
 - Disagreement is resolved by evidence first: return to the primary
   source, widen the bracket, or label the conflict. Seniority,
   confidence, and repetition are not evidence.
@@ -577,3 +589,77 @@ findings by severity; verdict (publish / fix-first / reject).
 - When unsure whether something may ship, ask before publishing.
   A delayed slice costs an afternoon; a privacy or licence breach
   costs the museum's trust.
+
+## 15. Wikipedia-style regions and local-knowledge cleanup
+
+Maintainer order, 2026-12-28: people can make a region from
+nothing, or clean things up based on their own knowledge — a
+Wikipedia model under museum law. Design record:
+`docs/wiki-regions.md`. This section is the contract.
+
+- **Create a region from nothing.** Lifecycle: proposed ->
+  scaffolded -> baked -> validated -> reviewed -> published ->
+  maintained, each state in the region checkpoint. Anyone — a
+  person or their agent — may scaffold (`pipeline/new_region.py`)
+  and bake open/free data without prior approval; **maintainer
+  approval gates publication only**. A region that cannot state
+  its gaps (year-built coverage, address coverage, aerial
+  vintage, licences) is not ready for review. Port Huron flagship
+  rule stands: bespoke/hero/interior depth defaults there first;
+  new regions get coverage, landmarks, museum surfaces, hero
+  depth by attention.
+- **Clean up from local knowledge.** An improvement proposal is a
+  signed record (`pipeline/proposal_schema.json`): target record
+  and field, current value, proposed value, basis in the
+  contributor's own words, citation if any, confidence tier,
+  signed identity, supersedes/reverts links. Proposals never edit
+  the map directly; they enter the review queue. Accepted
+  proposals become recorded pipeline overrides (section 1.5),
+  rejected ones stay visible with reasons, and the full edit
+  history is public and permanent. Revert = a new proposal that
+  supersedes, reviewed like any other (emergency privacy/licence
+  fixes excepted, section 8).
+- **Local knowledge is oral-history tier.** Named contributor,
+  basis stated. It can add a labelled alternate, bracket a date
+  from dated observations, support an estimate, or trigger a
+  research slice. It never silently becomes documented;
+  documented requires a checkable primary-source citation
+  (sections 1.1/1.2/1.4). Tiers are never blended.
+- **Identity and submission.** No anonymous edits. Two paths, one
+  queue, same proposal record: (1) Nostr-signed **append-only
+  regular events, kind 1837** (project-local kind, Michigan
+  statehood year, chosen 2026-12-28 avoiding known Argutus/NIP
+  collisions; tags `t=time-machine-proposal`, region, proposal
+  id, tier; content = proposal JSON), signed in the
+  contributor's own signer (extension/bunker/app) — the Time
+  Machine page never asks anyone to paste an nsec into a form;
+  (2) GitHub issue/PR with the proposal JSON or region package
+  (NerdTyler/Michigan-time-machine, Port-Huron-time-machine).
+  A form that cannot submit says so and gives the working path;
+  fake submission success is prohibited (section 2.12).
+- **Relay state, honestly.** Maintainer policy: relay writes open
+  to signed identities, rate-limited, review queue is the gate.
+  As of 2026-12-28 `relay.argutus.party` (nostr-rs-relay) is
+  flat pubkey-whitelist-only and cannot express a per-kind
+  exemption (verified against live config), so proposal-kind
+  writes there are **gated** until a filtering proxy or a
+  separate proposal-only relay instance ships; the whitelist is
+  never disabled and all kinds are never opened. Signed-event
+  export + GitHub are the working submission paths meanwhile,
+  and the UI says exactly that.
+- **Review.** Gord is first reviewer, the maintainer (Tyler) is
+  final approver, region stewards as they emerge; no turnaround
+  promise until volume exists. Section 1.6 applies unchanged:
+  reviewer != author where possible, citations and tiers checked
+  against basis, counts re-derived. Dispositions: accepted /
+  accepted with tier adjusted (contributor told why) / rejected
+  with reason / needs-source (parked visible as a research
+  slice).
+- **Anti-abuse.** Signed identity + rate limits; fabricated
+  citations, invented quotations, claimed-but-unviewed reference
+  = removal offence (section 14); private-home boundary and
+  personal-data ban apply to local knowledge too ("I grew up in
+  that house" does not waive address-identifiable interiors);
+  Indigenous sites/burial grounds acknowledgment-only unless
+  tribal consultation supports more; image rights per sections
+  1.7/2.3; open/free data only for bakes (section 5).

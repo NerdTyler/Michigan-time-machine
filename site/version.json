@@ -1,15 +1,15 @@
 {
- "version": "0.3.0",
+ "version": "1.2.0",
  "name": "Michigan Time Machine",
- "notes": "Delton/Prairieville/Banfield/Plainwell + Kalamazoo County + Battle Creek + Port Huron in proper place; statewide eventually",
+ "notes": "Bottom-up 30 counties (southern 10 + Wayne, Ottawa, Kent, Ionia, Eaton, Ingham, Livingston, Oakland, Macomb, St Clair + Clinton, Shiawassee, Genesee, Lapeer, Muskegon, Montcalm, Gratiot, Sanilac, Saginaw, Newaygo) + Delton/Kalamazoo County/Battle Creek/Hastings + Port Huron flagship in proper place; entire Michigan bottom-up, next 10 this run",
  "builds": {
   "web": {
    "url": "https://argutus.party/games/michigan-time-machine/"
   },
   "zip": {
-   "url": "https://argutus.party/games/michigan-time-machine/download/michigan-time-machine-0.3.0.zip",
-   "size": 323217304,
-   "sha256": "67b3633591111f4c495635ed88a2f258b3a469b1ed6b07113eb5401c504c525c"
+   "url": "https://argutus.party/games/michigan-time-machine/download/michigan-time-machine-1.2.0.zip",
+   "size": 840355112,
+   "sha256": "a0aeef2001826d24ada9343ae51c2fa869d690cb433798cc3b7da8a4707bc1ae"
   }
  }
 }

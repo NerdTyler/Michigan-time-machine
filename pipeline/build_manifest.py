@@ -112,7 +112,7 @@ def main():
                   "projection": "equirectangular about origin (slice-1 origin kept unchanged on expansion; <0.15% over region rectangle)"},
         "counts": counts,
         "dem": {k: dem.get(k) for k in ("nx", "nz", "x0", "z0", "dx", "dz", "min_m", "max_m", "valid_pct")},
-        "version": "0.3.0",
+        "version": "0.4.0",
         "era_model": {"building_year_known": counts.get("buildings_year_known"),
                       "unknown_stock": "modern mapped stock shown by stated estimated-stock share CDF, not documented history",
                       "cdf": [[1830,0],[1850,0.01],[1880,0.04],[1900,0.08],[1920,0.14],[1940,0.22],[1960,0.45],[1980,0.70],[2000,0.90],[2026,1]],

@@ -1,0 +1,1659 @@
+{
+ "meta": {
+  "lane": "Band 2 LANDMARKS/LABELS research, Michigan Time Machine",
+  "date": "2026-12-29",
+  "rules_version": "1.3.0",
+  "counties": [
+   "Wayne",
+   "Ottawa",
+   "Kent",
+   "Ionia",
+   "Eaton",
+   "Ingham",
+   "Livingston",
+   "Oakland",
+   "Macomb",
+   "St. Clair"
+  ],
+  "note": "Staged data, coordinator merges. p null: coordinator anchors to nearest building footprint. lat/lon anchors approx./estimated (marker coords rounded where cited); dimensions estimated unless basis says documented. Street View was NOT viewed. St. Clair entries are outside Port Huron flagship depth area - no flagship duplicates."
+ },
+ "landmarks": [
+  {
+   "id": "band2-01",
+   "name": "Fort Wayne",
+   "town": "Detroit",
+   "county": "Wayne",
+   "kind": "fort",
+   "lat": 42.299,
+   "lon": -83.097,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 180,
+   "approx_depth_m": 180,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1842,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Construction 1842-51; star fortification 1845, limestone barracks 1848, renovated 1863. NRHP 71000425 (1971), Michigan State Historic Site 1958. Address given as both 6053 and 6325 W. Jefferson Ave. in sources - conflict preserved.",
+   "gated": "GATED: present star fort reportedly built atop a burial mound - no detailed Indigenous/burial treatment without tribal consultation; general acknowledgment only.",
+   "sources": [
+    "Historic Fort Wayne, https://www.historicfortwayne.org/ accessed 2026-12-29",
+    "Fort Wayne (Detroit) summary citing NRHP 71000425, https://en.wikipedia.org/wiki/Fort_Wayne_(Detroit) accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-02",
+   "name": "Michigan Central Station",
+   "town": "Detroit",
+   "county": "Wayne",
+   "kind": "depot",
+   "lat": 42.328,
+   "lon": -83.078,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 70,
+   "approx_depth_m": 35,
+   "h": 70,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1913,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Built June 1912-Dec 1913; put into service 26 Dec 1913 after old depot fire, formally dedicated 4 Jan 1914 - nuance preserved. Closed 6 Jan 1988; NRHP 75000969 (1975); reopened 6 June 2024. Nomination: 2-storey entrance hall + 16-storey office tower, 2405 W. Vernor.",
+   "gated": null,
+   "sources": [
+    "NRHP nomination 75000969, https://catalog.archives.gov/medialive/8/3411/25341108/content/electronic-records/rg-079/NPS_MI/75000969.pdf accessed 2026-12-29",
+    "Detroit Historical Society, https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/michigan-central-station accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-03",
+   "name": "Guardian Building",
+   "town": "Detroit",
+   "county": "Wayne",
+   "kind": "office-tower",
+   "lat": 42.329,
+   "lon": -83.046,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 40,
+   "approx_depth_m": 40,
+   "h": 148,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1929,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "500 Griswold St. Design completed Mar 1927, foundation 15 Oct 1927, completed early 1929, opened 2 Apr 1929. NRHP/NHL 89001165 (1989). Height conflict preserved: nomination 40 stories/485 ft vs other sources 43 stories/496 ft; h uses nomination figure approx.",
+   "gated": null,
+   "sources": [
+    "NRHP nomination 89001165, https://npgallery.nps.gov/NRHP/GetAsset/NRHP/89001165_text accessed 2026-12-29",
+    "Guardian Building history, https://www.guardianbuilding.com/history accessed 2026-12-29",
+    "Historic Detroit, https://www.historicdetroit.org/buildings/guardian-building accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-04",
+   "name": "Detroit Institute of Arts",
+   "town": "Detroit",
+   "county": "Wayne",
+   "kind": "museum",
+   "lat": 42.359,
+   "lon": -83.064,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 120,
+   "approx_depth_m": 80,
+   "h": 25,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1927,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "5200 Woodward Ave. Institution founded 1885 elsewhere - not the building year. Present Paul Philippe Cret building dedicated/opened 7 Oct 1927; wings 1960s-70s, expansion completed 2007. Construction-start conflict preserved: 22/26 June 1922 vs cornerstone 1923/29 Apr 1924 in sources.",
+   "gated": null,
+   "sources": [
+    "DIA, https://dia.org/about accessed 2026-12-29",
+    "Detroit Historical Society, https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/detroit-institute-arts accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-05",
+   "name": "Ford Piquette Avenue Plant",
+   "town": "Detroit",
+   "county": "Wayne",
+   "kind": "industry-plant",
+   "lat": 42.369,
+   "lon": -83.065,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 17,
+   "approx_depth_m": 123,
+   "h": 15,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1904,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "461 Piquette Ave. Construction began 10 May 1904; Ford moved in Oct / opened Dec 1904 (wording varies). Model T developed here; first production Model T completed 27 Sept 1908. NRHP 02000041 (2002), NHL 2006. Documented dims in source: 3 stories, 56 ft wide x 402 ft long (approx 17 x 123 m).",
+   "gated": null,
+   "sources": [
+    "Ford Piquette Plant Museum, https://www.fordpiquetteplant.org/about/history/ accessed 2026-12-29",
+    "Ford Piquette Avenue Plant summary, https://en.wikipedia.org/wiki/Ford_Piquette_Avenue_Plant accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-06",
+   "name": "Hitsville U.S.A. (Motown Museum)",
+   "town": "Detroit",
+   "county": "Wayne",
+   "kind": "house-museum",
+   "lat": 42.364,
+   "lon": -83.088,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 12,
+   "approx_depth_m": 15,
+   "h": 9,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1959,
+   "year_to": null,
+   "confidence": "estimated",
+   "basis": "2648 W. Grand Blvd. Berry Gordy Jr. bought house 20 Aug 1959; Motown HQ/Studio A 1959-1972; museum opened 1985. Standing house construction year NOT established in this lane, so 1959 is institution/occupancy date only, tier estimated for building. Exterior/public museum record only.",
+   "gated": "GATED: building year and pre-1959 era placement unverified; no private-home interior modelling beyond public museum record.",
+   "sources": [
+    "Historic Detroit, https://www.historicdetroit.org/buildings/hitsville-u-s-a accessed 2026-12-29",
+    "Hitsville USA summary, https://en.wikipedia.org/wiki/Hitsville_USA accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-07",
+   "name": "James Scott Memorial Fountain",
+   "town": "Detroit",
+   "county": "Wayne",
+   "kind": "park-structure",
+   "lat": 42.327,
+   "lon": -82.978,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 155,
+   "approx_depth_m": 155,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1925,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Belle Isle. Cass Gilbert with sculptor Herbert Adams; work commenced July 1921, dedicated 31 May 1925 per Detroit Historical postcard text (one secondary source says 30 May - 1-day conflict preserved). Documented: 510 ft diameter, 37 ft 9 in high, 125 ft main water column. Bequest amount conflicts ($200k/$500k) - not shipped.",
+   "gated": null,
+   "sources": [
+    "Detroit Historical Society postcard record, https://www.detroithistorical.org/learn/online-research/collection/archive/postcard-james-scott-memorial-fountain-belle-isle-park-2 accessed 2026-12-29",
+    "Cass Gilbert Society, https://www.cassgilbertsociety.org/works/james-scott-fountain/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-08",
+   "name": "Holland Harbor Light (Big Red)",
+   "town": "Holland",
+   "county": "Ottawa",
+   "kind": "lighthouse",
+   "lat": 42.773,
+   "lon": -86.212,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 12,
+   "approx_depth_m": 20,
+   "h": 15,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1907,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Marker coord 42.773,-86.212. First-light conflict preserved: USCG/marker 1872 vs Big Red commission history 1870. Current fabric: 1907 fog-signal building, square tower added atop 1936 creating present form; automated/electrified 1932, painted red 1956, NRHP 1978. Marker inaccuracies noted in commentary.",
+   "gated": "GATED: era rendering before 1936 must not show present tower form; marker-only details gated.",
+   "sources": [
+    "U.S. Coast Guard Historian, https://www.history.uscg.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=23084&Article=1944607 accessed 2026-12-29",
+    "Big Red Lighthouse history, https://www.bigredlighthouse.com/history accessed 2026-12-29",
+    "Michigan marker transcription, https://www.hmdb.org/m.asp?m=67577 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-09",
+   "name": "Van Vleck Hall, Hope College",
+   "town": "Holland",
+   "county": "Ottawa",
+   "kind": "college",
+   "lat": 42.788,
+   "lon": -86.102,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 15,
+   "h": 15,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1858,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "116 E. 10th St.; marker coord 42.788,-86.102. Michigan marker L0464: completed 1858 for Holland Academy; Hope College chartered 1866; survived 1871 fire. Conflict preserved: some Hope pages say built 1857. Residence hall - exterior only, no interior/student-space modelling.",
+   "gated": null,
+   "sources": [
+    "Michigan marker L0464 transcription, https://www.hmdb.org/m.asp?m=182017 accessed 2026-12-29",
+    "Hope College history, https://hope.edu/about/hope-college-history.html accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-10",
+   "name": "De Zwaan Windmill",
+   "town": "Holland",
+   "county": "Ottawa",
+   "kind": "windmill",
+   "lat": 42.799,
+   "lon": -86.096,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 10,
+   "approx_depth_m": 10,
+   "h": 38,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1965,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Windmill Island Gardens, 1 Lincoln Ave. Arrived Oct 1964, reconstructed, formally opened Apr 1965 - year_from is Michigan site date. Fabric conflict preserved: long believed Krommenie 1761; later research concludes hybrid mill, body from 1833 Dordrecht sawmill with components from other mills. NRHP 100002333 (2018); height 125 ft/38 m in source.",
+   "gated": "GATED: never show at Holland before 1965; do not label fabric simply '1761' without conflict note.",
+   "sources": [
+    "De Zwaan summary citing NRHP 100002333, https://en.wikipedia.org/wiki/De_Zwaan_(windmill) accessed 2026-12-29",
+    "A new history for an old mill, https://www.thefreelibrary.com/A+new+history+for+an+old+mill-a0411614758 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-11",
+   "name": "Grand Haven South Pierhead Lights",
+   "town": "Grand Haven",
+   "county": "Ottawa",
+   "kind": "lighthouse",
+   "lat": 43.059,
+   "lon": -86.25,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 10,
+   "approx_depth_m": 40,
+   "h": 16,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "cupola",
+   "year_from": 1905,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Station established 1839. USCG: present towers first lit 1905; rear/inner light moved 1905/1907 (sources vary); cast-iron catwalk 1921 per USCG vs 1922 elsewhere - conflicts preserved. Outer fog-signal fabric reportedly 1875, moved outward; inner cast-iron tower 51 ft.",
+   "gated": null,
+   "sources": [
+    "U.S. Coast Guard Historian, https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1927234/grand-haven-front-light/ accessed 2026-12-29",
+    "Lighthouse Directory Michigan, https://www.ibiblio.org/lighthouse/miwl.htm accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-12",
+   "name": "Meyer May House",
+   "town": "Grand Rapids",
+   "county": "Kent",
+   "kind": "house-museum",
+   "lat": 42.954,
+   "lon": -85.659,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 25,
+   "approx_depth_m": 15,
+   "h": 9,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1909,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "450 Madison Ave SE. Frank Lloyd Wright Prairie house built 1908-09, completed 1909; Steelcase bought 1985, restored, opened to public 1987. Public house-museum; exterior-only record in this lane.",
+   "gated": null,
+   "sources": [
+    "Meyer May House, http://meyermayhouse.steelcase.com/ accessed 2026-12-29",
+    "Frank Lloyd Wright Foundation, https://franklloydwright.org/site/meyer-may-house/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-13",
+   "name": "Pantlind Hotel (Amway Grand Plaza)",
+   "town": "Grand Rapids",
+   "county": "Kent",
+   "kind": "hotel",
+   "lat": 42.965,
+   "lon": -85.673,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 60,
+   "approx_depth_m": 40,
+   "h": 45,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1913,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "187 Monroe Ave NW. Bracketed: cornerstone/construction began 1913, SAH dates building 1913-1915, hotel history/magazine say reopened/formally opened 1916, while hotel marketing says opened 1913 as The Pantlind - conflict preserved, 1913 opening not settled. Warren & Wetmore; 1923 addition; Amway reopened 1981; glass tower 1983 (not in year_from fabric).",
+   "gated": "GATED: exact completion/opening year needs primary 1915-16 source before upgrading tier.",
+   "sources": [
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-KT4 accessed 2026-12-29",
+    "Amway Grand history, https://amwaygrand.com/history accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-14",
+   "name": "Gerald R. Ford Presidential Museum",
+   "town": "Grand Rapids",
+   "county": "Kent",
+   "kind": "museum",
+   "lat": 42.968,
+   "lon": -85.677,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 70,
+   "approx_depth_m": 40,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1981,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "303 Pearl St NW. Dedicated/opened 1981 (National Archives); exact day conflict preserved: 18 Sept vs 17 Sept 1981 in sources. Sister library is in Ann Arbor, not blended. Education-center addition 2003.",
+   "gated": null,
+   "sources": [
+    "Gerald R. Ford Presidential Library & Museum, https://www.fordlibrarymuseum.gov/about-us accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-15",
+   "name": "Fallasburg Covered Bridge",
+   "town": "Lowell",
+   "county": "Kent",
+   "kind": "bridge",
+   "lat": 42.981,
+   "lon": -85.327,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 5,
+   "approx_depth_m": 30,
+   "h": 7,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1871,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Vergennes Twp near Lowell, approx 42.981,-85.327. Built 1871 by Jared N. Bresee; NRHP 72000627 (1972), Michigan marker S0197. Length conflict preserved: 100 ft span in NRHP nomination vs 98 ft in bridge-inventory-derived source.",
+   "gated": null,
+   "sources": [
+    "NRHP nomination 72000627, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_MI/72000627.pdf accessed 2026-12-29",
+    "Fallasburg Historical Society, https://fallasburg.org/coveredbridge/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-16",
+   "name": "Grand Rapids Fish Ladder",
+   "town": "Grand Rapids",
+   "county": "Kent",
+   "kind": "park-structure",
+   "lat": 42.978,
+   "lon": -85.678,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 15,
+   "approx_depth_m": 40,
+   "h": 8,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1974,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "560 Front Ave NW, Joseph Kinnebrew, beside Sixth Street Dam. Bracketed: many sources built/designed/dedicated 1974; Kent County digest says opened 2 Jan 1975; Univ. of Michigan design resource says date built 1975 - conflict preserved.",
+   "gated": null,
+   "sources": [
+    "Kent County digest, https://content.govdelivery.com/accounts/KENTCOMI/bulletins/3dda9cd accessed 2026-12-29",
+    "Univ. of Michigan design resource, https://public.websites.umich.edu/~webteam/desmich/resources/southwest.html accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-17",
+   "name": "Ionia County Courthouse",
+   "town": "Ionia",
+   "county": "Ionia",
+   "kind": "courthouse",
+   "lat": 42.984,
+   "lon": -85.064,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 24,
+   "approx_depth_m": 37,
+   "h": 30,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1886,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "100 E. Main St. Ground broken 1883; contractor Clare Allen bankrupt 1885; marker says completed 1885, but offices moved in Jan 1886, court late Feb 1886, dedication 3 July 1886 - year_from uses occupancy/dedication, conflict preserved. David W. Gibbs; documented 120 x 80 ft; Ionia sandstone; NRHP 79001155 (1979).",
+   "gated": null,
+   "sources": [
+    "NPS NRHP 79001155, https://npgallery.nps.gov/AssetDetail/NRIS/79001155 accessed 2026-12-29",
+    "Ionia County Historical Society Chronicle, http://www.ioniahistory.org/wp-content/uploads/2017/02/Feb09-Chronicle.pdf accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-18",
+   "name": "John C. Blanchard House",
+   "town": "Ionia",
+   "county": "Ionia",
+   "kind": "house-museum",
+   "lat": 42.984,
+   "lon": -85.059,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 14,
+   "approx_depth_m": 16,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1881,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "253 E. Main St. Construction began 1879, finished 1881; Italianate sandstone; NRHP listed 1974; Ionia County Historical Society museum. Documented dims in source 47 x 52 ft. Public house-museum; exterior only.",
+   "gated": null,
+   "sources": [
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-IA4 accessed 2026-12-29",
+    "John C. Blanchard House summary, https://en.wikipedia.org/wiki/John_C._Blanchard_House accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-19",
+   "name": "Ionia Theatre",
+   "town": "Ionia",
+   "county": "Ionia",
+   "kind": "theatre",
+   "lat": 42.984,
+   "lon": -85.068,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 35,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1931,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "205 W. Main St. Built/opened 1931 for vaudeville, Butterfield, Art Deco; rescued 1984, restored/reopened for movies 1985. Marquee is a replica - do not claim original marquee fabric.",
+   "gated": null,
+   "sources": [
+    "City of Ionia, https://www.cityofionia.org/187/About-Us accessed 2026-12-29",
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-IA7 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-20",
+   "name": "Eaton County Courthouse (Courthouse Square Museum)",
+   "town": "Charlotte",
+   "county": "Eaton",
+   "kind": "courthouse",
+   "lat": 42.564,
+   "lon": -84.836,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 35,
+   "approx_depth_m": 35,
+   "h": 35,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1885,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "100 W. Lawrence Ave. Cornerstone 4 July 1883, ready for use Oct 1885; NRHP 71000389 (1971). Architect roles preserved: design D. W. Gibbs & Co., construction Miles, Cramer & Horn per county history; NPS lists both. 1894 fire reportedly collapsed rotunda dome (secondary source) - verify before era dome modelling.",
+   "gated": "GATED: dome form by era (pre/post 1894 fire) needs primary verification.",
+   "sources": [
+    "NPS asset record, https://npgallery.nps.gov/AssetDetail/614a256b-2ed8-4478-b4fa-22e2c140b74c accessed 2026-12-29",
+    "Eaton County history, https://www.eatoncounty.org/375/History-of-Eaton-County accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-21",
+   "name": "Grand Ledge Opera House",
+   "town": "Grand Ledge",
+   "county": "Eaton",
+   "kind": "theatre",
+   "lat": 42.754,
+   "lon": -84.747,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 35,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1884,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "121 S. Bridge St. Built/opened 15 Aug 1884 as Riverside Rink; converted to Blake's Opera House opened 12 May 1886 - do not call it opera house before 1886. Furniture store from 1928; donated 1984; restored/reopened 1993.",
+   "gated": null,
+   "sources": [
+    "Grand Ledge Opera House history, https://www.gloperahouse.com/history.php accessed 2026-12-29",
+    "Michigan.org, https://www.michigan.org/property/grand-ledge-opera-house accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-22",
+   "name": "Vermontville Opera House",
+   "town": "Vermontville",
+   "county": "Eaton",
+   "kind": "theatre",
+   "lat": 42.627,
+   "lon": -85.025,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 18,
+   "approx_depth_m": 30,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1895,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "120 E. First St / 219 S. Main St; marker coord 42.627,-85.025. Bracketed: cornerstone 27 Aug 1895; NRHP summary says completed 1896, Michigan marker L435 says completed 1898, SAH dates 1896-1898 - completion conflict preserved. NRHP 93000620 (1993).",
+   "gated": "GATED: exact completion year needs NRHP nomination full text / local primary source.",
+   "sources": [
+    "NRHP nomination 93000620, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_MI/93000620.pdf accessed 2026-12-29",
+    "Michigan marker L435 transcription, https://www.hmdb.org/m.asp?m=191515 accessed 2026-12-29",
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-EA8 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-23",
+   "name": "Michigan State Capitol",
+   "town": "Lansing",
+   "county": "Ingham",
+   "kind": "capitol",
+   "lat": 42.733,
+   "lon": -84.555,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 90,
+   "approx_depth_m": 80,
+   "h": 81,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1879,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "100 N. Capitol Ave. Construction 1872-1878, completed 26 Sept 1878 in secondary source, dedicated 1 Jan 1879 - year_from uses dedication. Elijah E. Myers; NRHP 71000396; NHL 5 Oct 1992. Height 267 ft to finial in source.",
+   "gated": null,
+   "sources": [
+    "State of Michigan, https://www.michigan.gov/government/state-capitol accessed 2026-12-29",
+    "Michigan Legislature, https://www.legislature.mi.gov/Publications/YourStateCapitol.html accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-24",
+   "name": "Beaumont Tower",
+   "town": "East Lansing",
+   "county": "Ingham",
+   "kind": "university",
+   "lat": 42.731,
+   "lon": -84.484,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 10,
+   "approx_depth_m": 10,
+   "h": 32,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1928,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Michigan State University. Built 1928, dedicated 22 June 1929; John W. Beaumont gift, marks College Hall site; Collegiate Gothic, 104 ft tall; carillon grew 10 to 49 bells.",
+   "gated": null,
+   "sources": [
+    "MSU College of Music, https://music.msu.edu/history-of-beaumont-tower-and-the-msu-carillon/ accessed 2026-12-29",
+    "MSU virtual tour, https://virtualtour.msu.edu/tour/campus-highlights-tour/beaumont-tower/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-25",
+   "name": "Turner-Dodge House",
+   "town": "Lansing",
+   "county": "Ingham",
+   "kind": "house-museum",
+   "lat": 42.75,
+   "lon": -84.551,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 18,
+   "approx_depth_m": 18,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1858,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "E. North St (address conflict 100 vs 106 E. North St preserved). Built/completed 1858 for James and Marion Turner, construction began 1855 in one source; enlarged c.1899-1903 / 1902 depending source. NRHP 72000621 (1972) as Dodge Mansion; city museum. Exterior only.",
+   "gated": null,
+   "sources": [
+    "MSU service project record, https://serve.msu.edu/service-project.cfm?projectID=4753 accessed 2026-12-29",
+    "Turner-Dodge House summary, https://en.wikipedia.org/wiki/Turner-Dodge_House accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-26",
+   "name": "The Spartan Statue",
+   "town": "East Lansing",
+   "county": "Ingham",
+   "kind": "monument",
+   "lat": 42.729,
+   "lon": -84.485,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 4,
+   "approx_depth_m": 4,
+   "h": 4,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1945,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Michigan State University. Original Leonard Jungwirth terra-cotta statue dedicated 9 June 1945 (wartime metal shortage); moved indoors to Spartan Stadium West Tower May 2005; bronze replica unveiled 25 Aug 2005 at reconfigured plaza. Height/weight reports differ - exact weight not shipped.",
+   "gated": "GATED: outdoor figure after 2005 is bronze replica, original is indoors - era/fabric label must say so.",
+   "sources": [
+    "MSU On the Banks, https://onthebanks.msu.edu/Exhibit/162-567-16/spartan-statue/ accessed 2026-12-29",
+    "MSU Spartan story hub, https://spartan.msu.edu/spartan-story-hub/news/2025/06/spartan-statue-turns-80 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-27",
+   "name": "Michigan Library and Historical Center",
+   "town": "Lansing",
+   "county": "Ingham",
+   "kind": "museum",
+   "lat": 42.728,
+   "lon": -84.568,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 90,
+   "approx_depth_m": 60,
+   "h": 25,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1989,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "702 W. Kalamazoo St. Library collections moved in late 1988; Michigan History Museum opened Mar 1989 - year_from uses museum opening, building occupancy nuance preserved. Houses Library of Michigan, Michigan History Museum, Archives, Law Library.",
+   "gated": null,
+   "sources": [
+    "Library of Michigan history, https://www.michigan.gov/libraryofmichigan/about/history/history-articles/the-many-homes-of-the-library-of-michigan accessed 2026-12-29",
+    "Michigan History Museum summary, https://en.wikipedia.org/wiki/Michigan_History_Museum accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-28",
+   "name": "Livingston County Courthouse",
+   "town": "Howell",
+   "county": "Livingston",
+   "kind": "courthouse",
+   "lat": 42.607,
+   "lon": -83.928,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 30,
+   "approx_depth_m": 30,
+   "h": 35,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1890,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "200 E. Grand River Ave; marker coord 42.607,-83.928. Voters approved 1889, construction started 1889, completed/opened 1890; Albert E. French; NRHP 76001031 (1976), marker L391.",
+   "gated": null,
+   "sources": [
+    "NPS NRHP 76001031, https://npgallery.nps.gov/AssetDetail/NRIS/76001031 accessed 2026-12-29",
+    "Michigan marker L391 transcription, https://www.hmdb.org/m.asp?m=107800 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-29",
+   "name": "Howell Opera House",
+   "town": "Howell",
+   "county": "Livingston",
+   "kind": "theatre",
+   "lat": 42.607,
+   "lon": -83.931,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 18,
+   "approx_depth_m": 35,
+   "h": 15,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1881,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "123 W. Grand River Ave. Construction began 1880, opened 30 Dec 1881; Almon C. Varney. Auditorium closure conflict preserved: 1923 fire-marshal closure vs 1924 in other sources. Contributing to Howell Downtown Historic District 86003363; Michigan State Historic Site.",
+   "gated": null,
+   "sources": [
+    "Howell Opera House history, https://howelloperahouse.com/history-of-the-opera-house accessed 2026-12-29",
+    "National Trust, https://savingplaces.org/stories/watch-the-drama-unfold-at-these-6-historic-opera-houses accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-30",
+   "name": "Brighton Old Town Hall (CoBACH Center)",
+   "town": "Brighton",
+   "county": "Livingston",
+   "kind": "town-hall",
+   "lat": 42.529,
+   "lon": -83.78,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 15,
+   "approx_depth_m": 20,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1879,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "202 W. Main St. Village council voted 1878, contractor James Collett completed 1879; originally council offices, voting room, jail, firehouse; library use 1927-1981 with interruptions. Marker L1010; designation-year conflict preserved (registered 1983 in marker text vs State Historic Site 1982 in secondary source).",
+   "gated": null,
+   "sources": [
+    "Michigan marker L1010 transcription, https://oakcrestheritage.com/markers/michigan/livingston-county/old-town-hall accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-31",
+   "name": "Strand Theatre",
+   "town": "Pontiac",
+   "county": "Oakland",
+   "kind": "theatre",
+   "lat": 42.638,
+   "lon": -83.291,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 25,
+   "approx_depth_m": 45,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1921,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "12 N. Saginaw St. Opened 3 Mar 1921, Leo John Heenan; major renovation 1949 by C. Howard Crane; closed late 1970s; city bought 1986; rehabilitation completed Nov 2016, reopened 1 Dec 2016. Later purchase-year conflict 2012 vs late 2013 preserved if mentioned. Plain-text name only, no sponsor trade dress.",
+   "gated": null,
+   "sources": [
+    "Strand Theatre history, https://www.flagstarstrand.com/history accessed 2026-12-29",
+    "Michigan SHPO Governor's Award PDF, https://miplace.org/4a779a/globalassets/documents/shpo/governors-awards-for-historic-preservation/governors-awards-by-region/region-10---detroit-metro/pontiac---strand-theater-2018.pdf accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-32",
+   "name": "Saarinen House, Cranbrook",
+   "town": "Bloomfield Hills",
+   "county": "Oakland",
+   "kind": "house-museum",
+   "lat": 42.575,
+   "lon": -83.248,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 25,
+   "approx_depth_m": 18,
+   "h": 10,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1930,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Cranbrook campus. Designed 1928, completed/moved in fall 1930; Eliel and Loja Saarinen home/studio 1930-1950; opened as museum 1994 after restoration. Campus dates (Cranbrook House 1908, Art Museum/Library 1938-42) not blended into house date. Public house-museum; exterior-only record.",
+   "gated": null,
+   "sources": [
+    "Historic Artists' Homes, https://artistshomes.org/sites/saarinen-house/ accessed 2026-12-29",
+    "Cranbrook Center, https://center.cranbrook.edu/eliel-saarinen accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-33",
+   "name": "Meadow Brook Hall",
+   "town": "Rochester Hills",
+   "county": "Oakland",
+   "kind": "house-museum",
+   "lat": 42.675,
+   "lon": -83.205,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 60,
+   "approx_depth_m": 40,
+   "h": 22,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1929,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Built 1926-1929, housewarming 20 Nov 1929; Matilda Dodge Wilson and Alfred Wilson, William Kapp. Donated with estate to found Oakland University 1957; opened to public 1971; NHL 2012. Acreage conflict 1,400 vs 1,500 acres - not shipped. Public mansion museum; exterior only.",
+   "gated": null,
+   "sources": [
+    "Meadow Brook Hall history, https://meadowbrookhall.org/about/history/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-34",
+   "name": "Detroit Zoo",
+   "town": "Royal Oak",
+   "county": "Oakland",
+   "kind": "zoo",
+   "lat": 42.477,
+   "lon": -83.151,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 300,
+   "approx_depth_m": 200,
+   "h": 20,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1928,
+   "year_to": null,
+   "confidence": "estimated",
+   "basis": "8450 W. Ten Mile Rd. Present Royal Oak/Huntington Woods zoo opened 1 Aug 1928 per tertiary source; earlier Detroit Zoo opened 1883 elsewhere - not blended. Bar-less/moated habitats; Rackham Memorial Fountain 1939; Arctic Ring of Life 2001. Tier estimated: official Detroit Zoo history source not retrieved in this lane. Water-tower construction year NOT established - do not assign 1928 to tower fabric.",
+   "gated": "GATED: needs official zoo/NRHP-grade source to upgrade tier; tower date unverified.",
+   "sources": [
+    "Detroit Zoo summary, https://en.wikipedia.org/wiki/Detroit_Zoo accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-35",
+   "name": "Crocker House Museum",
+   "town": "Mount Clemens",
+   "county": "Macomb",
+   "kind": "house-museum",
+   "lat": 42.598,
+   "lon": -82.88,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 12,
+   "approx_depth_m": 15,
+   "h": 11,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1869,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "15 Union St. Built 1869 by Joshua Dickinson; Katherine and George M. Crocker moved in after 1870 marriage. Moved twice: first-move conflict 1908 vs May 1909 preserved; moved again 1976 to Union St by Macomb County Historical Society. Michigan Historical Marker 1988. Exterior only; present site only from 1976.",
+   "gated": "GATED: site placement before 1976 is at earlier sites, not Union St; first-move year conflict.",
+   "sources": [
+    "National Trust, https://savingplaces.org/distinctive-destinations/crocker-house-museum accessed 2026-12-29",
+    "Clio entry, https://theclio.com/entry/17417 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-36",
+   "name": "Macomb County Building",
+   "town": "Mount Clemens",
+   "county": "Macomb",
+   "kind": "courthouse",
+   "lat": 42.597,
+   "lon": -82.879,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 35,
+   "approx_depth_m": 35,
+   "h": 67,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1933,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "10 N. Gratiot Ave, Cass & Gratiot. Cornerstone 1 July 1931, George J. Haas Art Deco; Depression halted work Feb 1933 with 13-storey superstructure up and only lower floors finished; dedicated/partially occupied 5 June 1933 - year_from uses partial occupancy. Substantially finished/debt-free 1944. Storey conflict preserved: 12 vs 13 stories in sources; library fact sheet: 219 ft.",
+   "gated": null,
+   "sources": [
+    "Mount Clemens Public Library local history, https://www.mtclib.org/DocumentCenter/View/396/county-building accessed 2026-12-29",
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-MB1 accessed 2026-12-29",
+    "Macomb County Circuit Court history, https://www.macombgov.org/departments/16th-judicial-circuit-court/historical-information accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-37",
+   "name": "General Motors Technical Center",
+   "town": "Warren",
+   "county": "Macomb",
+   "kind": "industry-campus",
+   "lat": 42.516,
+   "lon": -83.035,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 400,
+   "approx_depth_m": 400,
+   "h": 20,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1956,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Bounded by 12 Mile, Mound, Chicago Rd, Van Dyke Ave. Eero Saarinen with Argonaut Realty, landscape Thomas Church; construction from 1949, initial complex dedicated/opened 16 May 1956. NRHP 00000224 (2000), NHL 25 Aug 2014 (one source says Oct 2014 - conflict preserved). Active corporate campus, closed to public/no tours.",
+   "gated": "GATED: private corporate campus - exterior/label only, no interior or access modelling; plain-text name, no logos/trade dress.",
+   "sources": [
+    "MotorCities, https://www.motorcities.org/story-of-the-week/2025/remembering-the-history-of-the-general-motors-tech-center accessed 2026-12-29",
+    "Preservation Design Partnership NHL nomination summary, https://www.pdparchitects.com/general-motors accessed 2026-12-29",
+    "General Motors Technical Center summary citing NRHP 00000224, https://en.wikipedia.org/wiki/General_Motors_Technical_Center accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-38",
+   "name": "St. Clair Inn",
+   "town": "St. Clair",
+   "county": "St. Clair",
+   "kind": "hotel",
+   "lat": 42.828,
+   "lon": -82.485,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 60,
+   "approx_depth_m": 30,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1926,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "500 N. Riverside Ave; marker coord 42.828,-82.485. Outside Port Huron flagship depth area. Community Hotel Corporation 1925, Walter H. Wyeth Tudor Revival, opened 22 Sept 1926; receivership 1932; 1978 addition; NRHP 95000074 (1995), marker 1921; closed 2014, reopened 21 Dec 2019 after restoration. 'First central air conditioning' claim is marker/press claim, labelled as such.",
+   "gated": null,
+   "sources": [
+    "Michigan marker 1921 transcription, https://www.hmdb.org/m.asp?m=233532 accessed 2026-12-29",
+    "St. Clair Inn summary citing NRHP 95000074, https://en.wikipedia.org/wiki/St._Clair_Inn accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-39",
+   "name": "Marine City City Hall",
+   "town": "Marine City",
+   "county": "St. Clair",
+   "kind": "town-hall",
+   "lat": 42.72,
+   "lon": -82.492,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 25,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1884,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Heritage Square; marker coord 42.720,-82.492. Outside Port Huron flagship depth area. Built 1884, Mason & Rice (George Dewitt Mason and Zachariah Rice), Richardson Romanesque; NRHP listed 1982 per marker text.",
+   "gated": null,
+   "sources": [
+    "Heritage Square Historic District marker transcription, https://www.hmdb.org/m.asp?m=123788 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band2-40",
+   "name": "Mariner Theater",
+   "town": "Marine City",
+   "county": "St. Clair",
+   "kind": "theatre",
+   "lat": 42.717,
+   "lon": -82.492,
+   "coord_src": "approx. anchor from cited address/marker/town location; coordinator replace with footprint geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 40,
+   "h": 16,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1927,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "430 S. Water St. Outside Port Huron flagship depth area. Opened late 1927 as vaudeville/movie palace, Johnson Construction Co.; movies from early 1930s; closed late 1970s, gutted to plaza/offices, later retail/gallery reuse. Penthouse in former fly space is private residence - no interior modelling.",
+   "gated": null,
+   "sources": [
+    "Mariner history, https://mariner-mc.com/mariner-history accessed 2026-12-29",
+    "Michigan.org, https://www.michigan.org/property/mariner accessed 2026-12-29"
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "id": "band2-01",
+   "title": "Fort Wayne",
+   "town": "Detroit",
+   "year": 1842,
+   "confidence": "documented",
+   "text": "Construction 1842-51; star fortification 1845, limestone barracks 1848, renovated 1863. NRHP 71000425 (1971), Michigan State Historic Site 1958. Address given as both 6053 and 6325 W. Jefferson Ave. in sources - conflict preserved.",
+   "sources": [
+    "Historic Fort Wayne, https://www.historicfortwayne.org/ accessed 2026-12-29",
+    "Fort Wayne (Detroit) summary citing NRHP 71000425, https://en.wikipedia.org/wiki/Fort_Wayne_(Detroit) accessed 2026-12-29"
+   ],
+   "gated": "GATED: present star fort reportedly built atop a burial mound - no detailed Indigenous/burial treatment without tribal consultation; general acknowledgment only."
+  },
+  {
+   "id": "band2-02",
+   "title": "Michigan Central Station",
+   "town": "Detroit",
+   "year": 1913,
+   "confidence": "documented",
+   "text": "Built June 1912-Dec 1913; put into service 26 Dec 1913 after old depot fire, formally dedicated 4 Jan 1914 - nuance preserved. Closed 6 Jan 1988; NRHP 75000969 (1975); reopened 6 June 2024. Nomination: 2-storey entrance hall + 16-storey office tower, 2405 W. Vernor.",
+   "sources": [
+    "NRHP nomination 75000969, https://catalog.archives.gov/medialive/8/3411/25341108/content/electronic-records/rg-079/NPS_MI/75000969.pdf accessed 2026-12-29",
+    "Detroit Historical Society, https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/michigan-central-station accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-03",
+   "title": "Guardian Building",
+   "town": "Detroit",
+   "year": 1929,
+   "confidence": "documented",
+   "text": "500 Griswold St. Design completed Mar 1927, foundation 15 Oct 1927, completed early 1929, opened 2 Apr 1929. NRHP/NHL 89001165 (1989). Height conflict preserved: nomination 40 stories/485 ft vs other sources 43 stories/496 ft; h uses nomination figure approx.",
+   "sources": [
+    "NRHP nomination 89001165, https://npgallery.nps.gov/NRHP/GetAsset/NRHP/89001165_text accessed 2026-12-29",
+    "Guardian Building history, https://www.guardianbuilding.com/history accessed 2026-12-29",
+    "Historic Detroit, https://www.historicdetroit.org/buildings/guardian-building accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-04",
+   "title": "Detroit Institute of Arts",
+   "town": "Detroit",
+   "year": 1927,
+   "confidence": "documented",
+   "text": "5200 Woodward Ave. Institution founded 1885 elsewhere - not the building year. Present Paul Philippe Cret building dedicated/opened 7 Oct 1927; wings 1960s-70s, expansion completed 2007. Construction-start conflict preserved: 22/26 June 1922 vs cornerstone 1923/29 Apr 1924 in sources.",
+   "sources": [
+    "DIA, https://dia.org/about accessed 2026-12-29",
+    "Detroit Historical Society, https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/detroit-institute-arts accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-05",
+   "title": "Ford Piquette Avenue Plant",
+   "town": "Detroit",
+   "year": 1904,
+   "confidence": "documented",
+   "text": "461 Piquette Ave. Construction began 10 May 1904; Ford moved in Oct / opened Dec 1904 (wording varies). Model T developed here; first production Model T completed 27 Sept 1908. NRHP 02000041 (2002), NHL 2006. Documented dims in source: 3 stories, 56 ft wide x 402 ft long (approx 17 x 123 m).",
+   "sources": [
+    "Ford Piquette Plant Museum, https://www.fordpiquetteplant.org/about/history/ accessed 2026-12-29",
+    "Ford Piquette Avenue Plant summary, https://en.wikipedia.org/wiki/Ford_Piquette_Avenue_Plant accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-06",
+   "title": "Hitsville U.S.A. (Motown Museum)",
+   "town": "Detroit",
+   "year": 1959,
+   "confidence": "estimated",
+   "text": "2648 W. Grand Blvd. Berry Gordy Jr. bought house 20 Aug 1959; Motown HQ/Studio A 1959-1972; museum opened 1985. Standing house construction year NOT established in this lane, so 1959 is institution/occupancy date only, tier estimated for building. Exterior/public museum record only.",
+   "sources": [
+    "Historic Detroit, https://www.historicdetroit.org/buildings/hitsville-u-s-a accessed 2026-12-29",
+    "Hitsville USA summary, https://en.wikipedia.org/wiki/Hitsville_USA accessed 2026-12-29"
+   ],
+   "gated": "GATED: building year and pre-1959 era placement unverified; no private-home interior modelling beyond public museum record."
+  },
+  {
+   "id": "band2-07",
+   "title": "James Scott Memorial Fountain",
+   "town": "Detroit",
+   "year": 1925,
+   "confidence": "documented",
+   "text": "Belle Isle. Cass Gilbert with sculptor Herbert Adams; work commenced July 1921, dedicated 31 May 1925 per Detroit Historical postcard text (one secondary source says 30 May - 1-day conflict preserved). Documented: 510 ft diameter, 37 ft 9 in high, 125 ft main water column. Bequest amount conflicts ($200k/$500k) - not shipped.",
+   "sources": [
+    "Detroit Historical Society postcard record, https://www.detroithistorical.org/learn/online-research/collection/archive/postcard-james-scott-memorial-fountain-belle-isle-park-2 accessed 2026-12-29",
+    "Cass Gilbert Society, https://www.cassgilbertsociety.org/works/james-scott-fountain/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-08",
+   "title": "Holland Harbor Light (Big Red)",
+   "town": "Holland",
+   "year": 1907,
+   "confidence": "documented",
+   "text": "Marker coord 42.773,-86.212. First-light conflict preserved: USCG/marker 1872 vs Big Red commission history 1870. Current fabric: 1907 fog-signal building, square tower added atop 1936 creating present form; automated/electrified 1932, painted red 1956, NRHP 1978. Marker inaccuracies noted in commentary.",
+   "sources": [
+    "U.S. Coast Guard Historian, https://www.history.uscg.mil/DesktopModules/ArticleCS/Print.aspx?PortalId=1&ModuleId=23084&Article=1944607 accessed 2026-12-29",
+    "Big Red Lighthouse history, https://www.bigredlighthouse.com/history accessed 2026-12-29",
+    "Michigan marker transcription, https://www.hmdb.org/m.asp?m=67577 accessed 2026-12-29"
+   ],
+   "gated": "GATED: era rendering before 1936 must not show present tower form; marker-only details gated."
+  },
+  {
+   "id": "band2-09",
+   "title": "Van Vleck Hall, Hope College",
+   "town": "Holland",
+   "year": 1858,
+   "confidence": "documented",
+   "text": "116 E. 10th St.; marker coord 42.788,-86.102. Michigan marker L0464: completed 1858 for Holland Academy; Hope College chartered 1866; survived 1871 fire. Conflict preserved: some Hope pages say built 1857. Residence hall - exterior only, no interior/student-space modelling.",
+   "sources": [
+    "Michigan marker L0464 transcription, https://www.hmdb.org/m.asp?m=182017 accessed 2026-12-29",
+    "Hope College history, https://hope.edu/about/hope-college-history.html accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-10",
+   "title": "De Zwaan Windmill",
+   "town": "Holland",
+   "year": 1965,
+   "confidence": "documented",
+   "text": "Windmill Island Gardens, 1 Lincoln Ave. Arrived Oct 1964, reconstructed, formally opened Apr 1965 - year_from is Michigan site date. Fabric conflict preserved: long believed Krommenie 1761; later research concludes hybrid mill, body from 1833 Dordrecht sawmill with components from other mills. NRHP 100002333 (2018); height 125 ft/38 m in source.",
+   "sources": [
+    "De Zwaan summary citing NRHP 100002333, https://en.wikipedia.org/wiki/De_Zwaan_(windmill) accessed 2026-12-29",
+    "A new history for an old mill, https://www.thefreelibrary.com/A+new+history+for+an+old+mill-a0411614758 accessed 2026-12-29"
+   ],
+   "gated": "GATED: never show at Holland before 1965; do not label fabric simply '1761' without conflict note."
+  },
+  {
+   "id": "band2-11",
+   "title": "Grand Haven South Pierhead Lights",
+   "town": "Grand Haven",
+   "year": 1905,
+   "confidence": "documented",
+   "text": "Station established 1839. USCG: present towers first lit 1905; rear/inner light moved 1905/1907 (sources vary); cast-iron catwalk 1921 per USCG vs 1922 elsewhere - conflicts preserved. Outer fog-signal fabric reportedly 1875, moved outward; inner cast-iron tower 51 ft.",
+   "sources": [
+    "U.S. Coast Guard Historian, https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1927234/grand-haven-front-light/ accessed 2026-12-29",
+    "Lighthouse Directory Michigan, https://www.ibiblio.org/lighthouse/miwl.htm accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-12",
+   "title": "Meyer May House",
+   "town": "Grand Rapids",
+   "year": 1909,
+   "confidence": "documented",
+   "text": "450 Madison Ave SE. Frank Lloyd Wright Prairie house built 1908-09, completed 1909; Steelcase bought 1985, restored, opened to public 1987. Public house-museum; exterior-only record in this lane.",
+   "sources": [
+    "Meyer May House, http://meyermayhouse.steelcase.com/ accessed 2026-12-29",
+    "Frank Lloyd Wright Foundation, https://franklloydwright.org/site/meyer-may-house/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-13",
+   "title": "Pantlind Hotel (Amway Grand Plaza)",
+   "town": "Grand Rapids",
+   "year": 1913,
+   "confidence": "bracketed",
+   "text": "187 Monroe Ave NW. Bracketed: cornerstone/construction began 1913, SAH dates building 1913-1915, hotel history/magazine say reopened/formally opened 1916, while hotel marketing says opened 1913 as The Pantlind - conflict preserved, 1913 opening not settled. Warren & Wetmore; 1923 addition; Amway reopened 1981; glass tower 1983 (not in year_from fabric).",
+   "sources": [
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-KT4 accessed 2026-12-29",
+    "Amway Grand history, https://amwaygrand.com/history accessed 2026-12-29"
+   ],
+   "gated": "GATED: exact completion/opening year needs primary 1915-16 source before upgrading tier."
+  },
+  {
+   "id": "band2-14",
+   "title": "Gerald R. Ford Presidential Museum",
+   "town": "Grand Rapids",
+   "year": 1981,
+   "confidence": "documented",
+   "text": "303 Pearl St NW. Dedicated/opened 1981 (National Archives); exact day conflict preserved: 18 Sept vs 17 Sept 1981 in sources. Sister library is in Ann Arbor, not blended. Education-center addition 2003.",
+   "sources": [
+    "Gerald R. Ford Presidential Library & Museum, https://www.fordlibrarymuseum.gov/about-us accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-15",
+   "title": "Fallasburg Covered Bridge",
+   "town": "Lowell",
+   "year": 1871,
+   "confidence": "documented",
+   "text": "Vergennes Twp near Lowell, approx 42.981,-85.327. Built 1871 by Jared N. Bresee; NRHP 72000627 (1972), Michigan marker S0197. Length conflict preserved: 100 ft span in NRHP nomination vs 98 ft in bridge-inventory-derived source.",
+   "sources": [
+    "NRHP nomination 72000627, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_MI/72000627.pdf accessed 2026-12-29",
+    "Fallasburg Historical Society, https://fallasburg.org/coveredbridge/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-16",
+   "title": "Grand Rapids Fish Ladder",
+   "town": "Grand Rapids",
+   "year": 1974,
+   "confidence": "bracketed",
+   "text": "560 Front Ave NW, Joseph Kinnebrew, beside Sixth Street Dam. Bracketed: many sources built/designed/dedicated 1974; Kent County digest says opened 2 Jan 1975; Univ. of Michigan design resource says date built 1975 - conflict preserved.",
+   "sources": [
+    "Kent County digest, https://content.govdelivery.com/accounts/KENTCOMI/bulletins/3dda9cd accessed 2026-12-29",
+    "Univ. of Michigan design resource, https://public.websites.umich.edu/~webteam/desmich/resources/southwest.html accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-17",
+   "title": "Ionia County Courthouse",
+   "town": "Ionia",
+   "year": 1886,
+   "confidence": "documented",
+   "text": "100 E. Main St. Ground broken 1883; contractor Clare Allen bankrupt 1885; marker says completed 1885, but offices moved in Jan 1886, court late Feb 1886, dedication 3 July 1886 - year_from uses occupancy/dedication, conflict preserved. David W. Gibbs; documented 120 x 80 ft; Ionia sandstone; NRHP 79001155 (1979).",
+   "sources": [
+    "NPS NRHP 79001155, https://npgallery.nps.gov/AssetDetail/NRIS/79001155 accessed 2026-12-29",
+    "Ionia County Historical Society Chronicle, http://www.ioniahistory.org/wp-content/uploads/2017/02/Feb09-Chronicle.pdf accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-18",
+   "title": "John C. Blanchard House",
+   "town": "Ionia",
+   "year": 1881,
+   "confidence": "documented",
+   "text": "253 E. Main St. Construction began 1879, finished 1881; Italianate sandstone; NRHP listed 1974; Ionia County Historical Society museum. Documented dims in source 47 x 52 ft. Public house-museum; exterior only.",
+   "sources": [
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-IA4 accessed 2026-12-29",
+    "John C. Blanchard House summary, https://en.wikipedia.org/wiki/John_C._Blanchard_House accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-19",
+   "title": "Ionia Theatre",
+   "town": "Ionia",
+   "year": 1931,
+   "confidence": "documented",
+   "text": "205 W. Main St. Built/opened 1931 for vaudeville, Butterfield, Art Deco; rescued 1984, restored/reopened for movies 1985. Marquee is a replica - do not claim original marquee fabric.",
+   "sources": [
+    "City of Ionia, https://www.cityofionia.org/187/About-Us accessed 2026-12-29",
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-IA7 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-20",
+   "title": "Eaton County Courthouse (Courthouse Square Museum)",
+   "town": "Charlotte",
+   "year": 1885,
+   "confidence": "documented",
+   "text": "100 W. Lawrence Ave. Cornerstone 4 July 1883, ready for use Oct 1885; NRHP 71000389 (1971). Architect roles preserved: design D. W. Gibbs & Co., construction Miles, Cramer & Horn per county history; NPS lists both. 1894 fire reportedly collapsed rotunda dome (secondary source) - verify before era dome modelling.",
+   "sources": [
+    "NPS asset record, https://npgallery.nps.gov/AssetDetail/614a256b-2ed8-4478-b4fa-22e2c140b74c accessed 2026-12-29",
+    "Eaton County history, https://www.eatoncounty.org/375/History-of-Eaton-County accessed 2026-12-29"
+   ],
+   "gated": "GATED: dome form by era (pre/post 1894 fire) needs primary verification."
+  },
+  {
+   "id": "band2-21",
+   "title": "Grand Ledge Opera House",
+   "town": "Grand Ledge",
+   "year": 1884,
+   "confidence": "documented",
+   "text": "121 S. Bridge St. Built/opened 15 Aug 1884 as Riverside Rink; converted to Blake's Opera House opened 12 May 1886 - do not call it opera house before 1886. Furniture store from 1928; donated 1984; restored/reopened 1993.",
+   "sources": [
+    "Grand Ledge Opera House history, https://www.gloperahouse.com/history.php accessed 2026-12-29",
+    "Michigan.org, https://www.michigan.org/property/grand-ledge-opera-house accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-22",
+   "title": "Vermontville Opera House",
+   "town": "Vermontville",
+   "year": 1895,
+   "confidence": "bracketed",
+   "text": "120 E. First St / 219 S. Main St; marker coord 42.627,-85.025. Bracketed: cornerstone 27 Aug 1895; NRHP summary says completed 1896, Michigan marker L435 says completed 1898, SAH dates 1896-1898 - completion conflict preserved. NRHP 93000620 (1993).",
+   "sources": [
+    "NRHP nomination 93000620, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_MI/93000620.pdf accessed 2026-12-29",
+    "Michigan marker L435 transcription, https://www.hmdb.org/m.asp?m=191515 accessed 2026-12-29",
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-EA8 accessed 2026-12-29"
+   ],
+   "gated": "GATED: exact completion year needs NRHP nomination full text / local primary source."
+  },
+  {
+   "id": "band2-23",
+   "title": "Michigan State Capitol",
+   "town": "Lansing",
+   "year": 1879,
+   "confidence": "documented",
+   "text": "100 N. Capitol Ave. Construction 1872-1878, completed 26 Sept 1878 in secondary source, dedicated 1 Jan 1879 - year_from uses dedication. Elijah E. Myers; NRHP 71000396; NHL 5 Oct 1992. Height 267 ft to finial in source.",
+   "sources": [
+    "State of Michigan, https://www.michigan.gov/government/state-capitol accessed 2026-12-29",
+    "Michigan Legislature, https://www.legislature.mi.gov/Publications/YourStateCapitol.html accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-24",
+   "title": "Beaumont Tower",
+   "town": "East Lansing",
+   "year": 1928,
+   "confidence": "documented",
+   "text": "Michigan State University. Built 1928, dedicated 22 June 1929; John W. Beaumont gift, marks College Hall site; Collegiate Gothic, 104 ft tall; carillon grew 10 to 49 bells.",
+   "sources": [
+    "MSU College of Music, https://music.msu.edu/history-of-beaumont-tower-and-the-msu-carillon/ accessed 2026-12-29",
+    "MSU virtual tour, https://virtualtour.msu.edu/tour/campus-highlights-tour/beaumont-tower/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-25",
+   "title": "Turner-Dodge House",
+   "town": "Lansing",
+   "year": 1858,
+   "confidence": "documented",
+   "text": "E. North St (address conflict 100 vs 106 E. North St preserved). Built/completed 1858 for James and Marion Turner, construction began 1855 in one source; enlarged c.1899-1903 / 1902 depending source. NRHP 72000621 (1972) as Dodge Mansion; city museum. Exterior only.",
+   "sources": [
+    "MSU service project record, https://serve.msu.edu/service-project.cfm?projectID=4753 accessed 2026-12-29",
+    "Turner-Dodge House summary, https://en.wikipedia.org/wiki/Turner-Dodge_House accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-26",
+   "title": "The Spartan Statue",
+   "town": "East Lansing",
+   "year": 1945,
+   "confidence": "documented",
+   "text": "Michigan State University. Original Leonard Jungwirth terra-cotta statue dedicated 9 June 1945 (wartime metal shortage); moved indoors to Spartan Stadium West Tower May 2005; bronze replica unveiled 25 Aug 2005 at reconfigured plaza. Height/weight reports differ - exact weight not shipped.",
+   "sources": [
+    "MSU On the Banks, https://onthebanks.msu.edu/Exhibit/162-567-16/spartan-statue/ accessed 2026-12-29",
+    "MSU Spartan story hub, https://spartan.msu.edu/spartan-story-hub/news/2025/06/spartan-statue-turns-80 accessed 2026-12-29"
+   ],
+   "gated": "GATED: outdoor figure after 2005 is bronze replica, original is indoors - era/fabric label must say so."
+  },
+  {
+   "id": "band2-27",
+   "title": "Michigan Library and Historical Center",
+   "town": "Lansing",
+   "year": 1989,
+   "confidence": "documented",
+   "text": "702 W. Kalamazoo St. Library collections moved in late 1988; Michigan History Museum opened Mar 1989 - year_from uses museum opening, building occupancy nuance preserved. Houses Library of Michigan, Michigan History Museum, Archives, Law Library.",
+   "sources": [
+    "Library of Michigan history, https://www.michigan.gov/libraryofmichigan/about/history/history-articles/the-many-homes-of-the-library-of-michigan accessed 2026-12-29",
+    "Michigan History Museum summary, https://en.wikipedia.org/wiki/Michigan_History_Museum accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-28",
+   "title": "Livingston County Courthouse",
+   "town": "Howell",
+   "year": 1890,
+   "confidence": "documented",
+   "text": "200 E. Grand River Ave; marker coord 42.607,-83.928. Voters approved 1889, construction started 1889, completed/opened 1890; Albert E. French; NRHP 76001031 (1976), marker L391.",
+   "sources": [
+    "NPS NRHP 76001031, https://npgallery.nps.gov/AssetDetail/NRIS/76001031 accessed 2026-12-29",
+    "Michigan marker L391 transcription, https://www.hmdb.org/m.asp?m=107800 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-29",
+   "title": "Howell Opera House",
+   "town": "Howell",
+   "year": 1881,
+   "confidence": "documented",
+   "text": "123 W. Grand River Ave. Construction began 1880, opened 30 Dec 1881; Almon C. Varney. Auditorium closure conflict preserved: 1923 fire-marshal closure vs 1924 in other sources. Contributing to Howell Downtown Historic District 86003363; Michigan State Historic Site.",
+   "sources": [
+    "Howell Opera House history, https://howelloperahouse.com/history-of-the-opera-house accessed 2026-12-29",
+    "National Trust, https://savingplaces.org/stories/watch-the-drama-unfold-at-these-6-historic-opera-houses accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-30",
+   "title": "Brighton Old Town Hall (CoBACH Center)",
+   "town": "Brighton",
+   "year": 1879,
+   "confidence": "documented",
+   "text": "202 W. Main St. Village council voted 1878, contractor James Collett completed 1879; originally council offices, voting room, jail, firehouse; library use 1927-1981 with interruptions. Marker L1010; designation-year conflict preserved (registered 1983 in marker text vs State Historic Site 1982 in secondary source).",
+   "sources": [
+    "Michigan marker L1010 transcription, https://oakcrestheritage.com/markers/michigan/livingston-county/old-town-hall accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-31",
+   "title": "Strand Theatre",
+   "town": "Pontiac",
+   "year": 1921,
+   "confidence": "documented",
+   "text": "12 N. Saginaw St. Opened 3 Mar 1921, Leo John Heenan; major renovation 1949 by C. Howard Crane; closed late 1970s; city bought 1986; rehabilitation completed Nov 2016, reopened 1 Dec 2016. Later purchase-year conflict 2012 vs late 2013 preserved if mentioned. Plain-text name only, no sponsor trade dress.",
+   "sources": [
+    "Strand Theatre history, https://www.flagstarstrand.com/history accessed 2026-12-29",
+    "Michigan SHPO Governor's Award PDF, https://miplace.org/4a779a/globalassets/documents/shpo/governors-awards-for-historic-preservation/governors-awards-by-region/region-10---detroit-metro/pontiac---strand-theater-2018.pdf accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-32",
+   "title": "Saarinen House, Cranbrook",
+   "town": "Bloomfield Hills",
+   "year": 1930,
+   "confidence": "documented",
+   "text": "Cranbrook campus. Designed 1928, completed/moved in fall 1930; Eliel and Loja Saarinen home/studio 1930-1950; opened as museum 1994 after restoration. Campus dates (Cranbrook House 1908, Art Museum/Library 1938-42) not blended into house date. Public house-museum; exterior-only record.",
+   "sources": [
+    "Historic Artists' Homes, https://artistshomes.org/sites/saarinen-house/ accessed 2026-12-29",
+    "Cranbrook Center, https://center.cranbrook.edu/eliel-saarinen accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-33",
+   "title": "Meadow Brook Hall",
+   "town": "Rochester Hills",
+   "year": 1929,
+   "confidence": "documented",
+   "text": "Built 1926-1929, housewarming 20 Nov 1929; Matilda Dodge Wilson and Alfred Wilson, William Kapp. Donated with estate to found Oakland University 1957; opened to public 1971; NHL 2012. Acreage conflict 1,400 vs 1,500 acres - not shipped. Public mansion museum; exterior only.",
+   "sources": [
+    "Meadow Brook Hall history, https://meadowbrookhall.org/about/history/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-34",
+   "title": "Detroit Zoo",
+   "town": "Royal Oak",
+   "year": 1928,
+   "confidence": "estimated",
+   "text": "8450 W. Ten Mile Rd. Present Royal Oak/Huntington Woods zoo opened 1 Aug 1928 per tertiary source; earlier Detroit Zoo opened 1883 elsewhere - not blended. Bar-less/moated habitats; Rackham Memorial Fountain 1939; Arctic Ring of Life 2001. Tier estimated: official Detroit Zoo history source not retrieved in this lane. Water-tower construction year NOT established - do not assign 1928 to tower fabric.",
+   "sources": [
+    "Detroit Zoo summary, https://en.wikipedia.org/wiki/Detroit_Zoo accessed 2026-12-29"
+   ],
+   "gated": "GATED: needs official zoo/NRHP-grade source to upgrade tier; tower date unverified."
+  },
+  {
+   "id": "band2-35",
+   "title": "Crocker House Museum",
+   "town": "Mount Clemens",
+   "year": 1869,
+   "confidence": "documented",
+   "text": "15 Union St. Built 1869 by Joshua Dickinson; Katherine and George M. Crocker moved in after 1870 marriage. Moved twice: first-move conflict 1908 vs May 1909 preserved; moved again 1976 to Union St by Macomb County Historical Society. Michigan Historical Marker 1988. Exterior only; present site only from 1976.",
+   "sources": [
+    "National Trust, https://savingplaces.org/distinctive-destinations/crocker-house-museum accessed 2026-12-29",
+    "Clio entry, https://theclio.com/entry/17417 accessed 2026-12-29"
+   ],
+   "gated": "GATED: site placement before 1976 is at earlier sites, not Union St; first-move year conflict."
+  },
+  {
+   "id": "band2-36",
+   "title": "Macomb County Building",
+   "town": "Mount Clemens",
+   "year": 1933,
+   "confidence": "documented",
+   "text": "10 N. Gratiot Ave, Cass & Gratiot. Cornerstone 1 July 1931, George J. Haas Art Deco; Depression halted work Feb 1933 with 13-storey superstructure up and only lower floors finished; dedicated/partially occupied 5 June 1933 - year_from uses partial occupancy. Substantially finished/debt-free 1944. Storey conflict preserved: 12 vs 13 stories in sources; library fact sheet: 219 ft.",
+   "sources": [
+    "Mount Clemens Public Library local history, https://www.mtclib.org/DocumentCenter/View/396/county-building accessed 2026-12-29",
+    "SAH Archipedia, https://sah-archipedia.org/buildings/MI-01-MB1 accessed 2026-12-29",
+    "Macomb County Circuit Court history, https://www.macombgov.org/departments/16th-judicial-circuit-court/historical-information accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-37",
+   "title": "General Motors Technical Center",
+   "town": "Warren",
+   "year": 1956,
+   "confidence": "documented",
+   "text": "Bounded by 12 Mile, Mound, Chicago Rd, Van Dyke Ave. Eero Saarinen with Argonaut Realty, landscape Thomas Church; construction from 1949, initial complex dedicated/opened 16 May 1956. NRHP 00000224 (2000), NHL 25 Aug 2014 (one source says Oct 2014 - conflict preserved). Active corporate campus, closed to public/no tours.",
+   "sources": [
+    "MotorCities, https://www.motorcities.org/story-of-the-week/2025/remembering-the-history-of-the-general-motors-tech-center accessed 2026-12-29",
+    "Preservation Design Partnership NHL nomination summary, https://www.pdparchitects.com/general-motors accessed 2026-12-29",
+    "General Motors Technical Center summary citing NRHP 00000224, https://en.wikipedia.org/wiki/General_Motors_Technical_Center accessed 2026-12-29"
+   ],
+   "gated": "GATED: private corporate campus - exterior/label only, no interior or access modelling; plain-text name, no logos/trade dress."
+  },
+  {
+   "id": "band2-38",
+   "title": "St. Clair Inn",
+   "town": "St. Clair",
+   "year": 1926,
+   "confidence": "documented",
+   "text": "500 N. Riverside Ave; marker coord 42.828,-82.485. Outside Port Huron flagship depth area. Community Hotel Corporation 1925, Walter H. Wyeth Tudor Revival, opened 22 Sept 1926; receivership 1932; 1978 addition; NRHP 95000074 (1995), marker 1921; closed 2014, reopened 21 Dec 2019 after restoration. 'First central air conditioning' claim is marker/press claim, labelled as such.",
+   "sources": [
+    "Michigan marker 1921 transcription, https://www.hmdb.org/m.asp?m=233532 accessed 2026-12-29",
+    "St. Clair Inn summary citing NRHP 95000074, https://en.wikipedia.org/wiki/St._Clair_Inn accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-39",
+   "title": "Marine City City Hall",
+   "town": "Marine City",
+   "year": 1884,
+   "confidence": "documented",
+   "text": "Heritage Square; marker coord 42.720,-82.492. Outside Port Huron flagship depth area. Built 1884, Mason & Rice (George Dewitt Mason and Zachariah Rice), Richardson Romanesque; NRHP listed 1982 per marker text.",
+   "sources": [
+    "Heritage Square Historic District marker transcription, https://www.hmdb.org/m.asp?m=123788 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band2-40",
+   "title": "Mariner Theater",
+   "town": "Marine City",
+   "year": 1927,
+   "confidence": "documented",
+   "text": "430 S. Water St. Outside Port Huron flagship depth area. Opened late 1927 as vaudeville/movie palace, Johnson Construction Co.; movies from early 1930s; closed late 1970s, gutted to plaza/offices, later retail/gallery reuse. Penthouse in former fly space is private residence - no interior modelling.",
+   "sources": [
+    "Mariner history, https://mariner-mc.com/mariner-history accessed 2026-12-29",
+    "Michigan.org, https://www.michigan.org/property/mariner accessed 2026-12-29"
+   ],
+   "gated": null
+  }
+ ],
+ "tour": {
+  "name": "Band 2: Lakes, Capitals and County Seats (proposal)",
+  "stops": [
+   {
+    "landmark_id": "band2-08",
+    "name": "Holland Harbor Light (Big Red)",
+    "town": "Holland",
+    "confidence": "documented",
+    "gated": "GATED: era rendering before 1936 must not show present tower form; marker-only details gated."
+   },
+   {
+    "landmark_id": "band2-12",
+    "name": "Meyer May House",
+    "town": "Grand Rapids",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band2-15",
+    "name": "Fallasburg Covered Bridge",
+    "town": "Lowell",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band2-17",
+    "name": "Ionia County Courthouse",
+    "town": "Ionia",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band2-20",
+    "name": "Eaton County Courthouse (Courthouse Square Museum)",
+    "town": "Charlotte",
+    "confidence": "documented",
+    "gated": "GATED: dome form by era (pre/post 1894 fire) needs primary verification."
+   },
+   {
+    "landmark_id": "band2-23",
+    "name": "Michigan State Capitol",
+    "town": "Lansing",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band2-28",
+    "name": "Livingston County Courthouse",
+    "town": "Howell",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band2-31",
+    "name": "Strand Theatre",
+    "town": "Pontiac",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band2-36",
+    "name": "Macomb County Building",
+    "town": "Mount Clemens",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band2-38",
+    "name": "St. Clair Inn",
+    "town": "St. Clair",
+    "confidence": "documented",
+    "gated": null
+   }
+  ]
+ }
+}

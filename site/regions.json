@@ -4,15 +4,15 @@
  "regions": [
   {
    "id": "delton-kalamazoo-battle-creek",
-   "name": "Delton / Prairieville / Banfield / Plainwell + Kalamazoo County + Battle Creek",
+   "name": "Delton / Prairieville / Banfield / Plainwell + Kalamazoo County + Battle Creek + Hastings / Middleville",
    "bbox": [
     -85.78,
     42.05,
     -85.12,
-    42.58
+    42.74
    ],
    "url": "./",
-   "status": "live v0.3.0"
+   "status": "live v0.9.0"
   },
   {
    "id": "port-huron",

@@ -9,3 +9,9 @@ staging-*/
 shots-*/
 __pycache__/
 *.zip
+
+*.pyc
+.env
+parity-data/
+*.tif
+statewide-proof/cache/

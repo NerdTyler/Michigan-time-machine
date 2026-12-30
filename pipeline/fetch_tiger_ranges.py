@@ -9,7 +9,7 @@ its address ranges are documented potential ranges; the renderer
 interpolates a searched number along the segment and labels the result
 estimated. No individual address is fabricated as a record.
 
-Scope (expanded 2026-12-28, the maintainer: Kalamazoo + Battle Creek added):
+Scope (expanded 2026-12-28, Tyler: Kalamazoo + Battle Creek added):
 segments from Kalamazoo County (26077) and Calhoun County (26025)
 addrfeat intersecting the region bbox, deduped by TLID+range keeping
 the longest street-name variant. Calhoun has no county address-point
@@ -21,7 +21,7 @@ import json, os, struct, sys, urllib.request, zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import BBOX, RAW, SITE_DATA, UA, xy, write_json
 
-COUNTIES = ("26077", "26025")  # Kalamazoo, Calhoun
+COUNTIES = tuple(os.environ["MITM_TIGER_COUNTIES"].split(",")) if os.environ.get("MITM_TIGER_COUNTIES") else ("26077", "26025")  # Kalamazoo, Calhoun; Hastings expansion adds Kent/Ionia/Eaton fringes via env
 URL_TMPL = "https://www2.census.gov/geo/tiger/TIGER2026/ADDRFEAT/tl_2026_{}_addrfeat.zip"
 CACHE = os.path.join(RAW, "tiger2026")
 

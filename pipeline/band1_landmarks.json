@@ -1,0 +1,1468 @@
+{
+ "meta": {
+  "lane": "Band 1 LANDMARKS/LABELS research, Michigan Time Machine",
+  "date": "2026-12-29",
+  "rules_version": "1.3.0",
+  "counties": [
+   "Berrien",
+   "Cass",
+   "St. Joseph",
+   "Branch",
+   "Hillsdale",
+   "Lenawee",
+   "Monroe",
+   "Van Buren",
+   "Jackson",
+   "Washtenaw"
+  ],
+  "note": "Staged data, coordinator merges. p null: coordinator anchors to nearest building footprint. lat/lon anchors approx. unless coord_src says marker/exact; dimensions estimated unless basis says documented. Street View was NOT viewed. No Wayne/Detroit. Van Buren/Jackson/Washtenaw entries lie north of lat 42.05 Band 1 strip per 11:00 ET county limit - coordinator band assignment."
+ },
+ "landmarks": [
+  {
+   "id": "band1-01",
+   "name": "St. Joseph North Pier Inner and Outer Lights",
+   "town": "St. Joseph",
+   "county": "Berrien",
+   "kind": "lighthouse",
+   "lat": 42.116,
+   "lon": -86.49,
+   "coord_src": "approx. pier anchor from cited location; coordinator replace with footprint/pier geometry",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 8,
+   "approx_depth_m": 8,
+   "h": 11,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "cupola",
+   "year_from": 1906,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Station 1832; present outer light 1906, inner 1907; NRHP 05001211 (2005). City summary saying both 1907 conflicts with USCG split dates - preserved.",
+   "gated": null,
+   "sources": [
+    "U.S. Coast Guard Historian, 'St. Joseph North Pier Lighthouse', 18 Oct 2019, https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1991987/st-joseph-north-pier-lighthouse/ accessed 2026-12-29",
+    "National Park Service, NRHP ref. 05001211, listed 9 Nov 2005 (via search record) accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-02",
+   "name": "Michigan Central Railroad Niles Depot",
+   "town": "Niles",
+   "county": "Berrien",
+   "kind": "depot",
+   "lat": 41.837,
+   "lon": -86.253,
+   "coord_src": "Michigan marker position 41-50.238N 86-15.152W via HMdb",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 45,
+   "approx_depth_m": 18,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1892,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Built 1892, Spier and Rohns, Richardsonian Romanesque, high hipped/gabled roofs; still Amtrak; NRHP 09000085 listed 1979 (ref. prefix is not listing year).",
+   "gated": null,
+   "sources": [
+    "Amtrak Great American Stations, 'Niles, MI (NLS)', https://www.greatamericanstations.org/stations/niles-mi-nls/ accessed 2026-12-29",
+    "Michigan Bureau of History marker 1874 (1993), transcription https://www.hmdb.org/m.asp?m=227468 accessed 2026-12-29",
+    "Higinbotham, NRHP nomination, NPS, 19 Sep 1979, ref. 09000085 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-03",
+   "name": "Fort St. Joseph Archaeological Site (general area)",
+   "town": "Niles",
+   "county": "Berrien",
+   "kind": "archaeological-site",
+   "lat": 41.828,
+   "lon": -86.256,
+   "coord_src": "general-area anchor only; do not pinpoint features",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 120,
+   "approx_depth_m": 80,
+   "h": 6,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1691,
+   "year_to": 1781,
+   "confidence": "documented",
+   "basis": "French fort established 1691 beside Jesuit mission; Potawatomi and Miami settlements in region, Potawatomi return/settle along river 1695; occupation to 1781; site relocated by WMU survey 1998. No detailed fort diagram exists per SHPO poster.",
+   "gated": "GATED: Indigenous/archaeological - general-area acknowledgment only, no rendered graves/remains, no invented palisade plan; detailed treatment requires tribal consultation (Pokagon Band and other Potawatomi/Miami descendant communities) and WMU/City permission.",
+   "sources": [
+    "Michigan SHPO, 'Bringing Fort St. Joseph...' Michigan Archaeology Month poster 2023, https://www.miplace.org/historic-preservation/archaeology/2023-michigan-archaeology-poster/ accessed 2026-12-29",
+    "Cremin et al., Archaeological Reconnaissance Survey to Locate Remains of Fort St. Joseph (20BE23), WMU Archaeological Report 22, 1999 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-04",
+   "name": "Pears Mill",
+   "town": "Buchanan",
+   "county": "Berrien",
+   "kind": "mill",
+   "lat": 41.827,
+   "lon": -86.36,
+   "coord_src": "downtown marker 41-49.637N 86-21.621W via HMdb; mill just south",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 11.6,
+   "approx_depth_m": 18.3,
+   "h": 9,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1857,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Constructed 1857-58 by William Bainton on c.1840 Day and Hamilton millrace; two-storey gable-ended wood frame approx. 38x60 ft documented; only survivor of ~13 McCoy Creek mills; contributing to Buchanan Downtown NRHP district 09000678 (2009). Plaque 'built 1857' vs 1857-58 span preserved.",
+   "gated": null,
+   "sources": [
+    "Buchanan Preservation Society, 'Pears Mill and Millrace on McCoy Creek', https://www.preservebuchanan.org/pears-mill accessed 2026-12-29",
+    "Michigan Historical Commission marker 2276 (2015), https://www.hmdb.org/m.asp?m=155293 accessed 2026-12-29",
+    "City of Buchanan, 'Pears Mill', https://www.cityofbuchanan.com/community/page/pears-mill accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-05",
+   "name": "Harbor Country Museum of History + Rail (replica Pere Marquette depot)",
+   "town": "New Buffalo",
+   "county": "Berrien",
+   "kind": "museum-replica",
+   "lat": 41.793,
+   "lon": -86.743,
+   "coord_src": "approx. anchor, 530 S. Whittaker St. address cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 25,
+   "approx_depth_m": 12,
+   "h": 8,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1989,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Museum established 1989 in a REPLICA of the 1920s Pere Marquette depot built from original blueprints, on former roundhouse property. Era law: never show before 1989; original depot/roundhouse are separate era records, dates not established here.",
+   "gated": "GATED for pre-1989 eras: replica must not stand in earlier eras.",
+   "sources": [
+    "Harbor Country Museum, 'About Our Museum', https://harborcountrymuseum.org/about.html accessed 2026-12-29",
+    "Amtrak Great American Stations, 'New Buffalo, MI (NBU)', https://www.greatamericanstations.com/stations/new-buffalo-mi-nbu/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-06",
+   "name": "Beckwith Memorial Building / Theatre (demolished)",
+   "town": "Dowagiac",
+   "county": "Cass",
+   "kind": "theatre-demolished",
+   "lat": 41.983,
+   "lon": -86.108,
+   "coord_src": "marker 41-58.967N 86-6.501W via HMdb",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 40,
+   "approx_depth_m": 30,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1892,
+   "year_to": 1966,
+   "confidence": "documented",
+   "basis": "Built 1892, opened/dedicated Jan 1893, Romanesque, Lake Superior red sandstone, memorial to Round Oak founder Philo D. Beckwith; razed 1966 (one secondary says 1967 - conflict preserved, marker year used). Ghost/era layer only after 1966; site now Beckwith Park.",
+   "gated": null,
+   "sources": [
+    "Michigan historical marker, Beckwith Park, transcription https://www.hmdb.org/m.asp?m=217930 accessed 2026-12-29",
+    "Dowagiac Area History Museum catalogue card 2001-0013, https://dowagiacmuseum.info/wp-content/virtualexhibit/vex1/90ED1768-252B-4760-B20B-757814531649.htm accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-07",
+   "name": "James E. Bonine House and Carriage House",
+   "town": "Vandalia",
+   "county": "Cass",
+   "kind": "underground-railroad",
+   "lat": 41.915,
+   "lon": -85.985,
+   "coord_src": "approx. anchor, M-60 at Penn Rd. cited; public museum address in sources",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 18,
+   "approx_depth_m": 14,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1845,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "Greek Revival farmhouse built around 1845 (tour source), remodelled after Civil War Second Empire with tower; Gothic carriage house c.1850. Freedom-seeker sheltering in carriage house is URSCC tradition; one source notes limited direct written evidence for farmhouse-as-station and unverified tunnel stories - do not present as documented. Exterior only.",
+   "gated": "GATED: UGRR station claim tier - label tradition vs evidence; no interior/tunnel modelling without URSCC written source.",
+   "sources": [
+    "Cass County COA / URSCC, 'Cass County Underground Railroad Site Driving Tour', https://www.casscoa.org/news/cass-county-underground-railroad-site-driving-tour accessed 2026-12-29",
+    "Clio entry 199143, 'James E. Bonine House', https://theclio.com/entry/199143 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-08",
+   "name": "Cass County Courthouse",
+   "town": "Cassopolis",
+   "county": "Cass",
+   "kind": "courthouse",
+   "lat": 41.912,
+   "lon": -86.009,
+   "coord_src": "approx. town anchor; coordinator footprint-match",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 35,
+   "approx_depth_m": 25,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1899,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Current courthouse built 1899, replacing site of 1847 Kentucky Raid trial (UGRR context: Vandalia junction of two lines, 1847 raid); Michigan Milestone marker placed 2005. Single secondary tour source - verify against county/NRHP before hero modelling.",
+   "gated": "Weak-source gate for architectural detail only; year/site claim usable as labelled.",
+   "sources": [
+    "Cass County COA / URSCC driving tour (above) accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-09",
+   "name": "St. Joseph County Courthouse",
+   "town": "Centreville",
+   "county": "St. Joseph",
+   "kind": "courthouse",
+   "lat": 41.923,
+   "lon": -85.528,
+   "coord_src": "marker 41-55.407N 85-31.661W via HMdb",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 38,
+   "approx_depth_m": 28,
+   "h": 23,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1899,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Cornerstone 7 Sep 1899 (marker says construction began 8 Sep - 1-day conflict preserved), dedicated 1 Aug 1900; Sidney J. Osgood, Richardsonian Romanesque, red brick/sandstone, 75-ft clock tower per marker; NRHP 93000984 (1993); courthouse site since 1842.",
+   "gated": null,
+   "sources": [
+    "Cotman, NRHP Registration Form: St. Joseph County Courthouse, 16 Sep 1993, ref. 93000984, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_MI/93000984.pdf accessed 2026-12-29",
+    "Michigan marker L1150A (1988), https://www.hmdb.org/m.asp?m=64540 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-10",
+   "name": "Riviera Theatre",
+   "town": "Three Rivers",
+   "county": "St. Joseph",
+   "kind": "theatre",
+   "lat": 41.944,
+   "lon": -85.633,
+   "coord_src": "approx. anchor, 50 N. Main St. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 25,
+   "approx_depth_m": 45,
+   "h": 16,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1925,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Opened 23 Dec 1925, built in eight months after Apr 1925 razing on site; J.C. Brompton with Luther Warner; Butterfield lease 1927; restored from 2006.",
+   "gated": null,
+   "sources": [
+    "Riviera Theatre, 'History', https://trriviera.com/history/ accessed 2026-12-29",
+    "Encore Magazine, 'Revitalized Riviera', https://encorekalamazoo.com/revitalized-riviera/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-11",
+   "name": "Sturgis Depot / Sturgis Historical Museum at the Depot",
+   "town": "Sturgis",
+   "county": "St. Joseph",
+   "kind": "depot-moved",
+   "lat": 41.799,
+   "lon": -85.424,
+   "coord_src": "approx. anchor, 101 S. Jefferson St. cited (present site)",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 12.5,
+   "approx_depth_m": 29.3,
+   "h": 10,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1895,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "CONFLICT: local sources say brick depot built 1895 replacing 1852 wooden depot, moved 2014 downtown; building mover's case study says built 1867, 41x96 ft, 304 tons, moved 3/4 mile June 2014. Year bracketed, not resolved; era placement must show original site before 2014 move, present site after.",
+   "gated": "GATED: build year conflict 1867 vs 1895 - needs railroad valuation/Sanborn/county source before exact year ships.",
+   "sources": [
+    "Wolfe House & Building Movers, 'Sturgis Railroad Depot Move', June 2014, https://www.wolfehousebuildingmovers.com/case-study/sturgis-railroad-depot-move/ accessed 2026-12-29",
+    "Gateway Real Estate community guide compiling City/museum sources (tertiary), https://gatewayrealestatesolutions.com/sturgis-michigan/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-12",
+   "name": "Abbott's Magic Company",
+   "town": "Colon",
+   "county": "St. Joseph",
+   "kind": "industry-shop",
+   "lat": 41.955,
+   "lon": -85.326,
+   "coord_src": "approx. anchor, 124 S. St. Joseph St. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 30,
+   "h": 8,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1934,
+   "year_to": null,
+   "confidence": "estimated",
+   "basis": "Company founded Jan-Mar 1934 by Percy Abbott and Recil Bordner; first Get-Together 15 Sep 1934; factory burned Sep 1938 and rebuilt by Dec 1938 per company history summary. Standing building's construction year NOT established here - 1934 is company founding, never blend. year_from is institution date, tier estimated for building.",
+   "gated": "GATED: building year unknown; plain-text name only, no trade dress.",
+   "sources": [
+    "Abbott's Magic, 'Abbott's History', https://abbottmagic.com/abbotts-history accessed 2026-12-29",
+    "American Museum of Magic, 'Magic in Michigan', https://americanmuseumofmagic.com/magic-in-michigan/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-13",
+   "name": "Tibbits Opera House",
+   "town": "Coldwater",
+   "county": "Branch",
+   "kind": "theatre",
+   "lat": 41.94,
+   "lon": -85.001,
+   "coord_src": "approx. anchor, 14 S. Hanchett St. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 25,
+   "approx_depth_m": 40,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1882,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Excavation 23 Nov 1881, opened 21 Sep 1882; Mortimer L. Smith, Second Empire; facade restored 2013; NRHP 100003577 listed 2019, contributing to Coldwater Downtown district 90001124.",
+   "gated": null,
+   "sources": [
+    "National Park Service, NRHP ref. 100003577, https://npgallery.nps.gov/AssetDetail/NRIS/100003577 accessed 2026-12-29",
+    "Coldwater Downtown Historic District nomination, NPS, 1990, https://s3.amazonaws.com/NARAprodstorage/opastorage/live/79/3389/25338979/content/electronic-records/rg-079/NPS_MI/90001124.pdf accessed 2026-12-29",
+    "Tibbits Opera Foundation, 2 May 2019, https://tibbits.org/tibbits-opera-house-recognized-on-national-register-of-historic-places/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-14",
+   "name": "Branch County Courthouse and Clock Tower",
+   "town": "Coldwater",
+   "county": "Branch",
+   "kind": "courthouse",
+   "lat": 41.94,
+   "lon": -85.001,
+   "coord_src": "marker 41-56.374N 85-0.052W via HMdb",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 45,
+   "approx_depth_m": 35,
+   "h": 20,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1976,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Present courthouse built 1974-76. Predecessors on site: 1848, and 1887-88 M.H. Parker High Victorian courthouse destroyed by arson 5 Dec 1972; salvaged 3,500-lb bell/clock in new freestanding tower dedicated 30 July 1988 (replica corner tower). Era layers must not conflate 1888 and 1988 towers.",
+   "gated": null,
+   "sources": [
+    "Michigan marker L1642C (1992), https://www.hmdb.org/m.asp?m=66759 accessed 2026-12-29",
+    "Collin, A Twentieth Century History of Branch County (1906), courthouse chapter (secondary, AI-transcribed host - verify page image), https://ldsgenealogy.com/MI/books/A-twentieth-century-history-and-biographical-record-of-Branch-County-Michigan-part-10.htm accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-15",
+   "name": "Hillsdale County Courthouse",
+   "town": "Hillsdale",
+   "county": "Hillsdale",
+   "kind": "courthouse",
+   "lat": 41.921,
+   "lon": -84.631,
+   "coord_src": "approx. anchor, 29 N. Howell St. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 40,
+   "approx_depth_m": 30,
+   "h": 30,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1898,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Construction 1898-99, dedicated 6 Sep 1899; Claire Allen, Renaissance Revival yellow sandstone; clock added 1909 (one local source says clock/chime 1911 - conflict preserved); NRHP 82002835 (1982).",
+   "gated": null,
+   "sources": [
+    "National Park Service, NRHP ref. 82002835, https://npgallery.nps.gov/AssetDetail/NRIS/82002835 accessed 2026-12-29",
+    "Hillsdale County Historical Society, county-seat history, https://joanne-miller-o8mr.squarespace.com/hillsdale-county-seat accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-16",
+   "name": "Central Hall, Hillsdale College",
+   "town": "Hillsdale",
+   "county": "Hillsdale",
+   "kind": "college",
+   "lat": 41.928,
+   "lon": -84.63,
+   "coord_src": "approx. campus anchor, College Ave. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 35,
+   "approx_depth_m": 25,
+   "h": 28,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1874,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Original college building dedicated 1853/completed 1855, two-thirds destroyed by fire 6 Mar 1874; present Central Hall cornerstone 18 Aug 1874, dedicated 4 July 1875 (SAH dates it 1874); Brush and Smith, Second Empire, central convex-roofed clock tower.",
+   "gated": null,
+   "sources": [
+    "SAH Archipedia, 'Central Hall, Hillsdale College', https://sah-archipedia.org/buildings/MI-01-HI7 accessed 2026-12-29",
+    "Hillsdale Collegian, 'The history, legacy of Central Hall', 2017, https://hillsdalecollegian.com/2017/09/history-legacy-central-hall/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-17",
+   "name": "E. O. Grosvenor House Museum",
+   "town": "Jonesville",
+   "county": "Hillsdale",
+   "kind": "house-museum",
+   "lat": 41.984,
+   "lon": -84.663,
+   "coord_src": "approx. anchor, 211 Maumee St. cited; public museum",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 16,
+   "h": 13,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1874,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Built 1874 (one source: finished 1875 after two years - preserved), Elijah E. Myers, Italianate red brick; now museum, NRHP 77000713 (1977). Exterior only in replica; no interior floorplan shipped.",
+   "gated": null,
+   "sources": [
+    "National Park Service, NRHP ref. 77000713, https://npgallery.nps.gov/AssetDetail/NRIS/77000713 accessed 2026-12-29",
+    "Hillsdale Collegian, Grosvenor House Museum reports, https://hillsdalecollegian.com/2020/01/grosvenor-house-museum-board-seeking-funds-for-renovations/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-18",
+   "name": "Lenawee County Courthouse",
+   "town": "Adrian",
+   "county": "Lenawee",
+   "kind": "courthouse",
+   "lat": 41.902,
+   "lon": -84.035,
+   "coord_src": "marker 41-54.106N 84-2.096W via HMdb",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 40.8,
+   "approx_depth_m": 32.9,
+   "h": 40.2,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1885,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Built 1884-85, completed 1885; Edward O. Fallis, Romanesque Revival, documented 134x108 ft, central tower 132 ft; site formerly Erie and Kalamazoo Railroad western terminus; NRHP listed 28 Feb 1991. First Adrian courthouse fire year conflicts 1852/1853/1857 across sources - not used.",
+   "gated": null,
+   "sources": [
+    "Michigan marker L368 (1981), https://www.hmdb.org/m.asp?m=102761 accessed 2026-12-29",
+    "Lenawee County Courthouse summary following NRHP nomination (1991), https://en.wikipedia.org/wiki/Lenawee_County_Courthouse accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-19",
+   "name": "Croswell Opera House (Adrian Union Hall)",
+   "town": "Adrian",
+   "county": "Lenawee",
+   "kind": "theatre",
+   "lat": 41.899,
+   "lon": -84.043,
+   "coord_src": "approx. anchor, 129 E. Maumee St. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 25,
+   "approx_depth_m": 45,
+   "h": 18,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1866,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Completed 1866 as Adrian Union Hall; first public event 19 Mar 1866; Michigan marker S0478 notes 1866 bird's-eye shows completed exterior; movie conversion 1919/1921 (sources differ - preserved); NRHP as Adrian Union Hall-Croswell Opera House, 18 Apr 1985.",
+   "gated": null,
+   "sources": [
+    "Michigan marker S0478 (1986), https://www.hmdb.org/m.asp?m=180273 accessed 2026-12-29",
+    "Croswell Opera House summary, https://en.wikipedia.org/wiki/Croswell_Opera_House accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-20",
+   "name": "Sacred Heart Hall, Siena Heights University",
+   "town": "Adrian",
+   "county": "Lenawee",
+   "kind": "college",
+   "lat": 41.902,
+   "lon": -84.058,
+   "coord_src": "approx. campus anchor, 1247 Siena Heights Dr. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 70,
+   "approx_depth_m": 25,
+   "h": 22,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1922,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Built 1922 for Saint Joseph's College (founded 1919 by Adrian Dominican Sisters; academy predecessor 1896 is a different institution - do not back-date); Peter Dederichs; renamed Siena Heights 1939; university closed end of 2025-26 academic year - present-day label must say former/closed.",
+   "gated": null,
+   "sources": [
+    "Oak Crest Heritage marker summary, 'Sacred Heart Hall', https://oakcrestheritage.com/markers/michigan/lenawee-county/sacred-heart-hall accessed 2026-12-29",
+    "Catholic World Report, closure announcement, 2025, https://www.catholicworldreport.com/2025/07/03/michigans-siena-heights-university-announces-closure-after-105-years/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-21",
+   "name": "William G. Thompson House Museum (Gamaliel Thompson House)",
+   "town": "Hudson",
+   "county": "Lenawee",
+   "kind": "house-museum",
+   "lat": 41.853,
+   "lon": -84.355,
+   "coord_src": "approx. anchor, 101 Summit St. cited; public museum",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 18,
+   "approx_depth_m": 16,
+   "h": 13,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1890,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Built 1890-91, John L. Matthes and Co., Queen Anne; museum since 2004; NRHP 75000952 (1975). Exterior only; no interior plan shipped.",
+   "gated": null,
+   "sources": [
+    "National Park Service, NRHP ref. 75000952, https://npgallery.nps.gov/AssetDetail/NRIS/75000952 accessed 2026-12-29",
+    "SAH Archipedia, 'Thompson House Museum and Gardens', https://sah-archipedia.org/buildings/MI-01-LE9 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-22",
+   "name": "Blissfield Depot Museum (moved depot)",
+   "town": "Blissfield",
+   "county": "Lenawee",
+   "kind": "depot-moved",
+   "lat": 41.833,
+   "lon": -83.862,
+   "coord_src": "exact location 41.833039,-83.86229 in historical-society listing",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 12,
+   "approx_depth_m": 25,
+   "h": 8,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1875,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "Reportedly built 1875 by Lake Shore & Michigan Southern at Deerfield and moved to Blissfield later (move year not established); front building is 1901 Toledo & Western interurban station per railfan source. Era placement gated until move date sourced; a low-quality directory claiming 1912 school origin is rejected as conflation, recorded here.",
+   "gated": "GATED: move year unknown - do not place at Blissfield in 1875 era.",
+   "sources": [
+    "Michigan Railroads, 'Station: Blissfield, MI', https://michiganrailroads.com/stations-locations/110-lenawee-county-46/1235-blissfield-mi accessed 2026-12-29",
+    "Blissfield Area Historical Society, https://blissfieldareahistoricalsociety.org/ accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-23",
+   "name": "River Raisin National Battlefield Park",
+   "town": "Monroe",
+   "county": "Monroe",
+   "kind": "battlefield",
+   "lat": 41.917,
+   "lon": -83.377,
+   "coord_src": "approx. park anchor, E. Elm Ave. area; general battlefield area",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 300,
+   "approx_depth_m": 200,
+   "h": 8,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1813,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Battles of Frenchtown 18 and 22 Jan 1813, killings of wounded 23 Jan; NPS unit established 30 Mar 2009, operating 22 Oct 2010; NRHP 10 Dec 1982, Michigan Historic Site 1956. Casualty counts vary by source (NPS ranger: ~400 dead, ~500 prisoners, 33 escaped of 934; other summaries 397/547) - label as reported, quiet factual treatment, no depicted deaths, no rendered graves.",
+   "gated": "Sensitive-history gate: exhibit text review; archaeology/human-remains areas general only.",
+   "sources": [
+    "National Park Service, 'Michigan: River Raisin National Battlefield Park', https://www.nps.gov/articles/riverraisin.htm accessed 2026-12-29",
+    "National Park Service, battlefield archaeology grant summary, https://home.nps.gov/articles/000/a-cold-and-bloody-morning-expanding-on-the-archeological-survey-of-the-river-raisin-battlefield.htm accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-24",
+   "name": "Monroe County Courthouse",
+   "town": "Monroe",
+   "county": "Monroe",
+   "kind": "courthouse",
+   "lat": 41.917,
+   "lon": -83.397,
+   "coord_src": "approx. anchor, 106 E. First St. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 40,
+   "approx_depth_m": 30,
+   "h": 25,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1880,
+   "year_to": null,
+   "confidence": "bracketed",
+   "basis": "Current courthouse dated 1880 in Old Village district summary, 1881 in a forum/photo source - bracketed 1880-81, year_from 1880 earliest; county government on plot since 1817. Edward Fallis association via Lenawee source list, unverified here.",
+   "gated": "GATED: exact year/architect need NRHP nomination for Old Village Historic District.",
+   "sources": [
+    "Old Village Historic District summary, https://en.wikipedia.org/wiki/Old_Village_Historic_District_(Monroe,_Michigan) accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-25",
+   "name": "George Armstrong Custer Equestrian Monument",
+   "town": "Monroe",
+   "county": "Monroe",
+   "kind": "monument",
+   "lat": 41.918,
+   "lon": -83.4,
+   "coord_src": "approx. anchor, Elm Ave. at Monroe St. cited (present site)",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 6,
+   "approx_depth_m": 10,
+   "h": 9,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1910,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Unveiled 1910 by Elizabeth Bacon Custer with President Taft present; date conflict: city page says 4 June 1910, district summary says 4 July 1910 - preserved. Originally Loranger Square intersection, moved 1923, moved Aug 1955 to present site; NRHP-listed monument. Era placement must move with dates.",
+   "gated": null,
+   "sources": [
+    "City of Monroe, 'Taft' presidential visits page, https://www.monroemi.gov/v_i_s_i_t_o_r_s/about_monroe_/presidential_visits/taft accessed 2026-12-29",
+    "Old Village Historic District summary (above) accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-26",
+   "name": "Old Mill Museum (Alfred Wilkerson Grist Mill)",
+   "town": "Dundee",
+   "county": "Monroe",
+   "kind": "mill",
+   "lat": 41.956,
+   "lon": -83.66,
+   "coord_src": "approx. anchor, 242 Toledo St. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 20,
+   "approx_depth_m": 14,
+   "h": 14,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1848,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Three-storey Greek Revival mill built 1848-49 (NRHP summary: 1849; museum: 1848-49 - span preserved) beside log dam 1846 (one summary says dam first 1827, rebuilt 1846); hydroelectric c.1910, concrete dam 1910; Henry Ford village-industry restoration from 1935; museum opened 1986; contributing to Dundee Historic District 90001239 (1990).",
+   "gated": null,
+   "sources": [
+    "Dundee Old Mill Museum, 'About', https://dundeeoldmill.com/about/ accessed 2026-12-29",
+    "Old Mill Museum summary, https://en.wikipedia.org/wiki/Old_Mill_Museum_(Dundee,_Michigan) accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-27",
+   "name": "South Haven South Pierhead Light",
+   "town": "South Haven",
+   "county": "Van Buren",
+   "kind": "lighthouse",
+   "lat": 42.401,
+   "lon": -86.289,
+   "coord_src": "approx. pier anchor, Black River entrance cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 3.5,
+   "approx_depth_m": 3.5,
+   "h": 11,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "cupola",
+   "year_from": 1903,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Station/keeper's house 1872; present prefabricated steel/cast-iron tower installed 1903, first lit 13 Nov 1903 per secondary, moved to pier end 1913; documented 36 ft tall, 11.5 ft base diameter; NRHP 95001160 (1995) as Navigation Structures at South Haven Harbor. NOTE latitude north of Band 1 strip - coordinator band assignment.",
+   "gated": null,
+   "sources": [
+    "U.S. Coast Guard Historian, 'South Haven Light', 15 Oct 2019, https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1989300/ accessed 2026-12-29",
+    "SAH Archipedia, 'South Haven South Pier Light', https://sah-archipedia.org/buildings/MI-01-VA1 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-28",
+   "name": "Van Buren County Courthouse",
+   "town": "Paw Paw",
+   "county": "Van Buren",
+   "kind": "courthouse",
+   "lat": 42.216,
+   "lon": -85.89,
+   "coord_src": "marker 42-12.989N 85-53.405W via HMdb",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 45,
+   "approx_depth_m": 30,
+   "h": 28,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1901,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Cornerstone 2 Sep 1901 after county-seat vote 1 Apr 1901, dedicated 23 Feb 1903; Claire Allen, Classical Revival yellow sandstone, red tile hip roof documented; NRHP 79001169 (1979). First courthouse (1845, now village hall) is separate record. NOTE north of Band 1 strip.",
+   "gated": null,
+   "sources": [
+    "National Park Service, NRHP ref. 79001169, https://npgallery.nps.gov/AssetDetail/NRIS/79001169 accessed 2026-12-29",
+    "Michigan marker 556 (1990), https://www.hmdb.org/m.asp?m=59383 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-29",
+   "name": "Michigan State Prison (original) / Armory Arts Village",
+   "town": "Jackson",
+   "county": "Jackson",
+   "kind": "prison-reuse",
+   "lat": 42.251,
+   "lon": -84.409,
+   "coord_src": "approx. anchor, Armory Court/Cooper St. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 120,
+   "approx_depth_m": 80,
+   "h": 20,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1842,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Michigan's first state prison: authorized 1838, first 35 prisoners 1839 in temporary wooden prison, first permanent structure 1842; largest walled prison claims by 1882; prisoners moved to new northern prison completed 1934 (relocation began 1926 per one source - phased, preserved); original site now Armory Arts Village apartments/galleries. Residential reuse: exterior/public areas only, no unit interiors. NOTE north of Band 1.",
+   "gated": "Sensitive/residential gate: no interior modelling; active northern prison campus is not a tour stop.",
+   "sources": [
+    "University of Michigan Carceral State Project, 'Jackson Prison', https://dcc.carceralstateproject.lsa.umich.edu/s/jackson-1981/page/jackson-prison accessed 2026-12-29",
+    "National Endowment for the Humanities, 'Armory Arts Village...', 2014, https://www.neh.gov/humanities/2014/julyaugust/statement/armory-arts-village-in-michigan-used-be-state-prison-now-its-ar accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-30",
+   "name": "Cascades Falls, Sparks Foundation County Park",
+   "town": "Jackson",
+   "county": "Jackson",
+   "kind": "park-structure",
+   "lat": 42.216,
+   "lon": -84.428,
+   "coord_src": "approx. park anchor; coordinator geometry-match",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 152,
+   "approx_depth_m": 18,
+   "h": 19.5,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1932,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Opened 9 May 1932 (one listing says first display 10 May - preserved) to crowd reported 25,000; William Sparks foundation 1929, contract Oct 1931; documented 500 ft long, 64 ft high, 60 ft wide; gifted to Jackson County 1943.",
+   "gated": null,
+   "sources": [
+    "Congressional Record Vol.153 No.125, 'In Honor of Cascades Falls', 1 Aug 2007, https://www.congress.gov/congressional-record/volume-153/issue-125/extensions-of-remarks-section/article/E1672-1 accessed 2026-12-29",
+    "Jackson County Parks history via Waymarking transcription (secondary), https://www.waymarking.com/waymarks/wm190FZ_The_Cascades_Jackson_MI accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-31",
+   "name": "Under the Oaks Park (Underground Railroad / 1854 convention site)",
+   "town": "Jackson",
+   "county": "Jackson",
+   "kind": "site-marker",
+   "lat": 42.244,
+   "lon": -84.416,
+   "coord_src": "marker 42-14.634N 84-24.973W via HMdb",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 60,
+   "approx_depth_m": 40,
+   "h": 12,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1854,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Mass convention 6 July 1854 at Franklin/Second adopted name Republican and platform (marker/memorial; one memorial panel misprints July 8 in transcription - conflict preserved); Jackson described on marker as Underground Railroad hub/haven. Park/memorial is later (memorial dedicated 11 July 1987) - era layer shows grove/site, not modern memorial, in 1854.",
+   "gated": null,
+   "sources": [
+    "Experience Jackson marker, 'Under The Oaks', https://www.hmdb.org/m.asp?m=210782 accessed 2026-12-29",
+    "'Under the Oaks' Memorial marker (1987), https://www.hmdb.org/m.asp?m=256872 accessed 2026-12-29",
+    "Congressional Record Vol.150 No.85, 18 June 2004, https://www.congress.gov/congressional-record/volume-150/issue-85/extensions-of-remarks-section/article/E1168-3 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-32",
+   "name": "Angell Hall, University of Michigan",
+   "town": "Ann Arbor",
+   "county": "Washtenaw",
+   "kind": "university",
+   "lat": 42.277,
+   "lon": -83.74,
+   "coord_src": "coordinates 42.27681,-83.73991 in campus guide citing Bentley/OSM; 435 S. State St.",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 146,
+   "approx_depth_m": 35,
+   "h": 22,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "flat",
+   "year_from": 1924,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Construction 1920-24, Albert Kahn, documented 480 ft along State St., four floors, 152,000 sq ft, eight Doric columns; 1952 auditorium addition separate; contributing to Central Campus Historic District. NOTE north of Band 1.",
+   "gated": null,
+   "sources": [
+    "Bentley Historical Library, 'Angell Hall', source Encyclopedic Survey (1958), https://bentley.umich.edu/discover/bentley-materials/campus-tour/building-index/angell-hall/ accessed 2026-12-29",
+    "Angell Hall summary, https://en.wikipedia.org/wiki/Angell_Hall accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-33",
+   "name": "Ypsilanti Water Tower (Water Works Stand Pipe)",
+   "town": "Ypsilanti",
+   "county": "Washtenaw",
+   "kind": "water-tower",
+   "lat": 42.245,
+   "lon": -83.625,
+   "coord_src": "marker 42-14.727N 83-37.478W via HMdb",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 12.8,
+   "approx_depth_m": 12.8,
+   "h": 44.8,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "cupola",
+   "year_from": 1890,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Waterworks project began 1889, tower completed 3 Feb 1890; William R. Coats; NRHP nomination documented 42 ft diameter, 147 ft height, Joliet limestone, domed shingled roof with cupola, 250,000-gallon tank; cost figures vary $21,132/$21,368/$21,435.63 - preserved, not labelled. NRHP 81000318 (1981).",
+   "gated": null,
+   "sources": [
+    "NRHP Inventory-Nomination Form: Ypsilanti Water Works Stand Pipe, 1981, ref. 81000318, https://catalog.archives.gov/medialive/10/3407/25340710/content/electronic-records/rg-079/NPS_MI/81000318.pdf accessed 2026-12-29",
+    "Michigan marker L1591 (1989), https://www.hmdb.org/m.asp?m=95370 accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-34",
+   "name": "Michigan Central Railroad Chelsea Depot",
+   "town": "Chelsea",
+   "county": "Washtenaw",
+   "kind": "depot",
+   "lat": 42.318,
+   "lon": -84.021,
+   "coord_src": "approx. anchor; address conflicts 125 vs 150 Jackson St. in sources - preserved",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 30,
+   "approx_depth_m": 15,
+   "h": 10,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "hip",
+   "year_from": 1880,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Built/commissioned 1880, Mason and Rice, Stick/Late Victorian multiple gables, hip-roof triple bays; passenger service to 1975, Amtrak to 1981; NRHP 87000915 listed 12 June 1987 (one summary says 2010 - rejected against NPS record, preserved here).",
+   "gated": null,
+   "sources": [
+    "NRHP Inventory-Nomination Form: Michigan Central Railroad Chelsea Depot, 1987, ref. 87000915, https://catalog.archives.gov/medialive/98/3406/25340698/content/electronic-records/rg-079/NPS_MI/87000915.pdf accessed 2026-12-29",
+    "Chelsea Depot Association, 'History', https://www.chelseadepot.com/history accessed 2026-12-29"
+   ]
+  },
+  {
+   "id": "band1-35",
+   "name": "Detroit, Hillsdale and Indiana Railroad Saline Depot",
+   "town": "Saline",
+   "county": "Washtenaw",
+   "kind": "depot",
+   "lat": 42.171,
+   "lon": -83.782,
+   "coord_src": "approx. anchor, 402 N. Ann Arbor St. cited",
+   "coord_confidence": "estimated",
+   "p": null,
+   "approx_width_m": 16.2,
+   "approx_depth_m": 9,
+   "h": 8,
+   "dims_confidence": "estimated unless basis states documented",
+   "roof": "gable",
+   "year_from": 1870,
+   "year_to": null,
+   "confidence": "documented",
+   "basis": "Built 1870, one-storey timber frame, steeply pitched gable roof documented, 53x29.5 ft documented; first train 4 July 1870 per museum history; NRHP 94000619 (1994) - city page misprints number as 11940617, preserved; now depot museum. Moved livery barn/caboose on campus are separate era records.",
+   "gated": null,
+   "sources": [
+    "City of Saline Historic District Commission, '402 North Ann Arbor Street', https://www.salinemi.gov/government/boards___commissions/historic_district_commission/n._ann_arbor_st_/402_north_ann_arbor_street.php accessed 2026-12-29",
+    "Saline Area Historical Society, 'Hidden Stories', https://www.salinehistory.org/hidden-stories accessed 2026-12-29"
+   ]
+  }
+ ],
+ "labels": [
+  {
+   "id": "band1-01",
+   "title": "St. Joseph North Pier Inner and Outer Lights",
+   "town": "St. Joseph",
+   "year": 1906,
+   "confidence": "documented",
+   "text": "Station 1832; present outer light 1906, inner 1907; NRHP 05001211 (2005). City summary saying both 1907 conflicts with USCG split dates - preserved.",
+   "sources": [
+    "U.S. Coast Guard Historian, 'St. Joseph North Pier Lighthouse', 18 Oct 2019, https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1991987/st-joseph-north-pier-lighthouse/ accessed 2026-12-29",
+    "National Park Service, NRHP ref. 05001211, listed 9 Nov 2005 (via search record) accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-02",
+   "title": "Michigan Central Railroad Niles Depot",
+   "town": "Niles",
+   "year": 1892,
+   "confidence": "documented",
+   "text": "Built 1892, Spier and Rohns, Richardsonian Romanesque, high hipped/gabled roofs; still Amtrak; NRHP 09000085 listed 1979 (ref. prefix is not listing year).",
+   "sources": [
+    "Amtrak Great American Stations, 'Niles, MI (NLS)', https://www.greatamericanstations.org/stations/niles-mi-nls/ accessed 2026-12-29",
+    "Michigan Bureau of History marker 1874 (1993), transcription https://www.hmdb.org/m.asp?m=227468 accessed 2026-12-29",
+    "Higinbotham, NRHP nomination, NPS, 19 Sep 1979, ref. 09000085 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-03",
+   "title": "Fort St. Joseph Archaeological Site (general area)",
+   "town": "Niles",
+   "year": 1691,
+   "confidence": "documented",
+   "text": "French fort established 1691 beside Jesuit mission; Potawatomi and Miami settlements in region, Potawatomi return/settle along river 1695; occupation to 1781; site relocated by WMU survey 1998. No detailed fort diagram exists per SHPO poster.",
+   "sources": [
+    "Michigan SHPO, 'Bringing Fort St. Joseph...' Michigan Archaeology Month poster 2023, https://www.miplace.org/historic-preservation/archaeology/2023-michigan-archaeology-poster/ accessed 2026-12-29",
+    "Cremin et al., Archaeological Reconnaissance Survey to Locate Remains of Fort St. Joseph (20BE23), WMU Archaeological Report 22, 1999 accessed 2026-12-29"
+   ],
+   "gated": "GATED: Indigenous/archaeological - general-area acknowledgment only, no rendered graves/remains, no invented palisade plan; detailed treatment requires tribal consultation (Pokagon Band and other Potawatomi/Miami descendant communities) and WMU/City permission."
+  },
+  {
+   "id": "band1-04",
+   "title": "Pears Mill",
+   "town": "Buchanan",
+   "year": 1857,
+   "confidence": "documented",
+   "text": "Constructed 1857-58 by William Bainton on c.1840 Day and Hamilton millrace; two-storey gable-ended wood frame approx. 38x60 ft documented; only survivor of ~13 McCoy Creek mills; contributing to Buchanan Downtown NRHP district 09000678 (2009). Plaque 'built 1857' vs 1857-58 span preserved.",
+   "sources": [
+    "Buchanan Preservation Society, 'Pears Mill and Millrace on McCoy Creek', https://www.preservebuchanan.org/pears-mill accessed 2026-12-29",
+    "Michigan Historical Commission marker 2276 (2015), https://www.hmdb.org/m.asp?m=155293 accessed 2026-12-29",
+    "City of Buchanan, 'Pears Mill', https://www.cityofbuchanan.com/community/page/pears-mill accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-05",
+   "title": "Harbor Country Museum of History + Rail (replica Pere Marquette depot)",
+   "town": "New Buffalo",
+   "year": 1989,
+   "confidence": "documented",
+   "text": "Museum established 1989 in a REPLICA of the 1920s Pere Marquette depot built from original blueprints, on former roundhouse property. Era law: never show before 1989; original depot/roundhouse are separate era records, dates not established here.",
+   "sources": [
+    "Harbor Country Museum, 'About Our Museum', https://harborcountrymuseum.org/about.html accessed 2026-12-29",
+    "Amtrak Great American Stations, 'New Buffalo, MI (NBU)', https://www.greatamericanstations.com/stations/new-buffalo-mi-nbu/ accessed 2026-12-29"
+   ],
+   "gated": "GATED for pre-1989 eras: replica must not stand in earlier eras."
+  },
+  {
+   "id": "band1-06",
+   "title": "Beckwith Memorial Building / Theatre (demolished)",
+   "town": "Dowagiac",
+   "year": 1892,
+   "confidence": "documented",
+   "text": "Built 1892, opened/dedicated Jan 1893, Romanesque, Lake Superior red sandstone, memorial to Round Oak founder Philo D. Beckwith; razed 1966 (one secondary says 1967 - conflict preserved, marker year used). Ghost/era layer only after 1966; site now Beckwith Park.",
+   "sources": [
+    "Michigan historical marker, Beckwith Park, transcription https://www.hmdb.org/m.asp?m=217930 accessed 2026-12-29",
+    "Dowagiac Area History Museum catalogue card 2001-0013, https://dowagiacmuseum.info/wp-content/virtualexhibit/vex1/90ED1768-252B-4760-B20B-757814531649.htm accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-07",
+   "title": "James E. Bonine House and Carriage House",
+   "town": "Vandalia",
+   "year": 1845,
+   "confidence": "bracketed",
+   "text": "Greek Revival farmhouse built around 1845 (tour source), remodelled after Civil War Second Empire with tower; Gothic carriage house c.1850. Freedom-seeker sheltering in carriage house is URSCC tradition; one source notes limited direct written evidence for farmhouse-as-station and unverified tunnel stories - do not present as documented. Exterior only.",
+   "sources": [
+    "Cass County COA / URSCC, 'Cass County Underground Railroad Site Driving Tour', https://www.casscoa.org/news/cass-county-underground-railroad-site-driving-tour accessed 2026-12-29",
+    "Clio entry 199143, 'James E. Bonine House', https://theclio.com/entry/199143 accessed 2026-12-29"
+   ],
+   "gated": "GATED: UGRR station claim tier - label tradition vs evidence; no interior/tunnel modelling without URSCC written source."
+  },
+  {
+   "id": "band1-08",
+   "title": "Cass County Courthouse",
+   "town": "Cassopolis",
+   "year": 1899,
+   "confidence": "documented",
+   "text": "Current courthouse built 1899, replacing site of 1847 Kentucky Raid trial (UGRR context: Vandalia junction of two lines, 1847 raid); Michigan Milestone marker placed 2005. Single secondary tour source - verify against county/NRHP before hero modelling.",
+   "sources": [
+    "Cass County COA / URSCC driving tour (above) accessed 2026-12-29"
+   ],
+   "gated": "Weak-source gate for architectural detail only; year/site claim usable as labelled."
+  },
+  {
+   "id": "band1-09",
+   "title": "St. Joseph County Courthouse",
+   "town": "Centreville",
+   "year": 1899,
+   "confidence": "documented",
+   "text": "Cornerstone 7 Sep 1899 (marker says construction began 8 Sep - 1-day conflict preserved), dedicated 1 Aug 1900; Sidney J. Osgood, Richardsonian Romanesque, red brick/sandstone, 75-ft clock tower per marker; NRHP 93000984 (1993); courthouse site since 1842.",
+   "sources": [
+    "Cotman, NRHP Registration Form: St. Joseph County Courthouse, 16 Sep 1993, ref. 93000984, https://catalog.archives.gov/medialz/electronic-records/rg-079/NPS_MI/93000984.pdf accessed 2026-12-29",
+    "Michigan marker L1150A (1988), https://www.hmdb.org/m.asp?m=64540 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-10",
+   "title": "Riviera Theatre",
+   "town": "Three Rivers",
+   "year": 1925,
+   "confidence": "documented",
+   "text": "Opened 23 Dec 1925, built in eight months after Apr 1925 razing on site; J.C. Brompton with Luther Warner; Butterfield lease 1927; restored from 2006.",
+   "sources": [
+    "Riviera Theatre, 'History', https://trriviera.com/history/ accessed 2026-12-29",
+    "Encore Magazine, 'Revitalized Riviera', https://encorekalamazoo.com/revitalized-riviera/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-11",
+   "title": "Sturgis Depot / Sturgis Historical Museum at the Depot",
+   "town": "Sturgis",
+   "year": 1895,
+   "confidence": "bracketed",
+   "text": "CONFLICT: local sources say brick depot built 1895 replacing 1852 wooden depot, moved 2014 downtown; building mover's case study says built 1867, 41x96 ft, 304 tons, moved 3/4 mile June 2014. Year bracketed, not resolved; era placement must show original site before 2014 move, present site after.",
+   "sources": [
+    "Wolfe House & Building Movers, 'Sturgis Railroad Depot Move', June 2014, https://www.wolfehousebuildingmovers.com/case-study/sturgis-railroad-depot-move/ accessed 2026-12-29",
+    "Gateway Real Estate community guide compiling City/museum sources (tertiary), https://gatewayrealestatesolutions.com/sturgis-michigan/ accessed 2026-12-29"
+   ],
+   "gated": "GATED: build year conflict 1867 vs 1895 - needs railroad valuation/Sanborn/county source before exact year ships."
+  },
+  {
+   "id": "band1-12",
+   "title": "Abbott's Magic Company",
+   "town": "Colon",
+   "year": 1934,
+   "confidence": "estimated",
+   "text": "Company founded Jan-Mar 1934 by Percy Abbott and Recil Bordner; first Get-Together 15 Sep 1934; factory burned Sep 1938 and rebuilt by Dec 1938 per company history summary. Standing building's construction year NOT established here - 1934 is company founding, never blend. year_from is institution date, tier estimated for building.",
+   "sources": [
+    "Abbott's Magic, 'Abbott's History', https://abbottmagic.com/abbotts-history accessed 2026-12-29",
+    "American Museum of Magic, 'Magic in Michigan', https://americanmuseumofmagic.com/magic-in-michigan/ accessed 2026-12-29"
+   ],
+   "gated": "GATED: building year unknown; plain-text name only, no trade dress."
+  },
+  {
+   "id": "band1-13",
+   "title": "Tibbits Opera House",
+   "town": "Coldwater",
+   "year": 1882,
+   "confidence": "documented",
+   "text": "Excavation 23 Nov 1881, opened 21 Sep 1882; Mortimer L. Smith, Second Empire; facade restored 2013; NRHP 100003577 listed 2019, contributing to Coldwater Downtown district 90001124.",
+   "sources": [
+    "National Park Service, NRHP ref. 100003577, https://npgallery.nps.gov/AssetDetail/NRIS/100003577 accessed 2026-12-29",
+    "Coldwater Downtown Historic District nomination, NPS, 1990, https://s3.amazonaws.com/NARAprodstorage/opastorage/live/79/3389/25338979/content/electronic-records/rg-079/NPS_MI/90001124.pdf accessed 2026-12-29",
+    "Tibbits Opera Foundation, 2 May 2019, https://tibbits.org/tibbits-opera-house-recognized-on-national-register-of-historic-places/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-14",
+   "title": "Branch County Courthouse and Clock Tower",
+   "town": "Coldwater",
+   "year": 1976,
+   "confidence": "documented",
+   "text": "Present courthouse built 1974-76. Predecessors on site: 1848, and 1887-88 M.H. Parker High Victorian courthouse destroyed by arson 5 Dec 1972; salvaged 3,500-lb bell/clock in new freestanding tower dedicated 30 July 1988 (replica corner tower). Era layers must not conflate 1888 and 1988 towers.",
+   "sources": [
+    "Michigan marker L1642C (1992), https://www.hmdb.org/m.asp?m=66759 accessed 2026-12-29",
+    "Collin, A Twentieth Century History of Branch County (1906), courthouse chapter (secondary, AI-transcribed host - verify page image), https://ldsgenealogy.com/MI/books/A-twentieth-century-history-and-biographical-record-of-Branch-County-Michigan-part-10.htm accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-15",
+   "title": "Hillsdale County Courthouse",
+   "town": "Hillsdale",
+   "year": 1898,
+   "confidence": "documented",
+   "text": "Construction 1898-99, dedicated 6 Sep 1899; Claire Allen, Renaissance Revival yellow sandstone; clock added 1909 (one local source says clock/chime 1911 - conflict preserved); NRHP 82002835 (1982).",
+   "sources": [
+    "National Park Service, NRHP ref. 82002835, https://npgallery.nps.gov/AssetDetail/NRIS/82002835 accessed 2026-12-29",
+    "Hillsdale County Historical Society, county-seat history, https://joanne-miller-o8mr.squarespace.com/hillsdale-county-seat accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-16",
+   "title": "Central Hall, Hillsdale College",
+   "town": "Hillsdale",
+   "year": 1874,
+   "confidence": "documented",
+   "text": "Original college building dedicated 1853/completed 1855, two-thirds destroyed by fire 6 Mar 1874; present Central Hall cornerstone 18 Aug 1874, dedicated 4 July 1875 (SAH dates it 1874); Brush and Smith, Second Empire, central convex-roofed clock tower.",
+   "sources": [
+    "SAH Archipedia, 'Central Hall, Hillsdale College', https://sah-archipedia.org/buildings/MI-01-HI7 accessed 2026-12-29",
+    "Hillsdale Collegian, 'The history, legacy of Central Hall', 2017, https://hillsdalecollegian.com/2017/09/history-legacy-central-hall/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-17",
+   "title": "E. O. Grosvenor House Museum",
+   "town": "Jonesville",
+   "year": 1874,
+   "confidence": "documented",
+   "text": "Built 1874 (one source: finished 1875 after two years - preserved), Elijah E. Myers, Italianate red brick; now museum, NRHP 77000713 (1977). Exterior only in replica; no interior floorplan shipped.",
+   "sources": [
+    "National Park Service, NRHP ref. 77000713, https://npgallery.nps.gov/AssetDetail/NRIS/77000713 accessed 2026-12-29",
+    "Hillsdale Collegian, Grosvenor House Museum reports, https://hillsdalecollegian.com/2020/01/grosvenor-house-museum-board-seeking-funds-for-renovations/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-18",
+   "title": "Lenawee County Courthouse",
+   "town": "Adrian",
+   "year": 1885,
+   "confidence": "documented",
+   "text": "Built 1884-85, completed 1885; Edward O. Fallis, Romanesque Revival, documented 134x108 ft, central tower 132 ft; site formerly Erie and Kalamazoo Railroad western terminus; NRHP listed 28 Feb 1991. First Adrian courthouse fire year conflicts 1852/1853/1857 across sources - not used.",
+   "sources": [
+    "Michigan marker L368 (1981), https://www.hmdb.org/m.asp?m=102761 accessed 2026-12-29",
+    "Lenawee County Courthouse summary following NRHP nomination (1991), https://en.wikipedia.org/wiki/Lenawee_County_Courthouse accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-19",
+   "title": "Croswell Opera House (Adrian Union Hall)",
+   "town": "Adrian",
+   "year": 1866,
+   "confidence": "documented",
+   "text": "Completed 1866 as Adrian Union Hall; first public event 19 Mar 1866; Michigan marker S0478 notes 1866 bird's-eye shows completed exterior; movie conversion 1919/1921 (sources differ - preserved); NRHP as Adrian Union Hall-Croswell Opera House, 18 Apr 1985.",
+   "sources": [
+    "Michigan marker S0478 (1986), https://www.hmdb.org/m.asp?m=180273 accessed 2026-12-29",
+    "Croswell Opera House summary, https://en.wikipedia.org/wiki/Croswell_Opera_House accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-20",
+   "title": "Sacred Heart Hall, Siena Heights University",
+   "town": "Adrian",
+   "year": 1922,
+   "confidence": "documented",
+   "text": "Built 1922 for Saint Joseph's College (founded 1919 by Adrian Dominican Sisters; academy predecessor 1896 is a different institution - do not back-date); Peter Dederichs; renamed Siena Heights 1939; university closed end of 2025-26 academic year - present-day label must say former/closed.",
+   "sources": [
+    "Oak Crest Heritage marker summary, 'Sacred Heart Hall', https://oakcrestheritage.com/markers/michigan/lenawee-county/sacred-heart-hall accessed 2026-12-29",
+    "Catholic World Report, closure announcement, 2025, https://www.catholicworldreport.com/2025/07/03/michigans-siena-heights-university-announces-closure-after-105-years/ accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-21",
+   "title": "William G. Thompson House Museum (Gamaliel Thompson House)",
+   "town": "Hudson",
+   "year": 1890,
+   "confidence": "documented",
+   "text": "Built 1890-91, John L. Matthes and Co., Queen Anne; museum since 2004; NRHP 75000952 (1975). Exterior only; no interior plan shipped.",
+   "sources": [
+    "National Park Service, NRHP ref. 75000952, https://npgallery.nps.gov/AssetDetail/NRIS/75000952 accessed 2026-12-29",
+    "SAH Archipedia, 'Thompson House Museum and Gardens', https://sah-archipedia.org/buildings/MI-01-LE9 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-22",
+   "title": "Blissfield Depot Museum (moved depot)",
+   "town": "Blissfield",
+   "year": 1875,
+   "confidence": "bracketed",
+   "text": "Reportedly built 1875 by Lake Shore & Michigan Southern at Deerfield and moved to Blissfield later (move year not established); front building is 1901 Toledo & Western interurban station per railfan source. Era placement gated until move date sourced; a low-quality directory claiming 1912 school origin is rejected as conflation, recorded here.",
+   "sources": [
+    "Michigan Railroads, 'Station: Blissfield, MI', https://michiganrailroads.com/stations-locations/110-lenawee-county-46/1235-blissfield-mi accessed 2026-12-29",
+    "Blissfield Area Historical Society, https://blissfieldareahistoricalsociety.org/ accessed 2026-12-29"
+   ],
+   "gated": "GATED: move year unknown - do not place at Blissfield in 1875 era."
+  },
+  {
+   "id": "band1-23",
+   "title": "River Raisin National Battlefield Park",
+   "town": "Monroe",
+   "year": 1813,
+   "confidence": "documented",
+   "text": "Battles of Frenchtown 18 and 22 Jan 1813, killings of wounded 23 Jan; NPS unit established 30 Mar 2009, operating 22 Oct 2010; NRHP 10 Dec 1982, Michigan Historic Site 1956. Casualty counts vary by source (NPS ranger: ~400 dead, ~500 prisoners, 33 escaped of 934; other summaries 397/547) - label as reported, quiet factual treatment, no depicted deaths, no rendered graves.",
+   "sources": [
+    "National Park Service, 'Michigan: River Raisin National Battlefield Park', https://www.nps.gov/articles/riverraisin.htm accessed 2026-12-29",
+    "National Park Service, battlefield archaeology grant summary, https://home.nps.gov/articles/000/a-cold-and-bloody-morning-expanding-on-the-archeological-survey-of-the-river-raisin-battlefield.htm accessed 2026-12-29"
+   ],
+   "gated": "Sensitive-history gate: exhibit text review; archaeology/human-remains areas general only."
+  },
+  {
+   "id": "band1-24",
+   "title": "Monroe County Courthouse",
+   "town": "Monroe",
+   "year": 1880,
+   "confidence": "bracketed",
+   "text": "Current courthouse dated 1880 in Old Village district summary, 1881 in a forum/photo source - bracketed 1880-81, year_from 1880 earliest; county government on plot since 1817. Edward Fallis association via Lenawee source list, unverified here.",
+   "sources": [
+    "Old Village Historic District summary, https://en.wikipedia.org/wiki/Old_Village_Historic_District_(Monroe,_Michigan) accessed 2026-12-29"
+   ],
+   "gated": "GATED: exact year/architect need NRHP nomination for Old Village Historic District."
+  },
+  {
+   "id": "band1-25",
+   "title": "George Armstrong Custer Equestrian Monument",
+   "town": "Monroe",
+   "year": 1910,
+   "confidence": "documented",
+   "text": "Unveiled 1910 by Elizabeth Bacon Custer with President Taft present; date conflict: city page says 4 June 1910, district summary says 4 July 1910 - preserved. Originally Loranger Square intersection, moved 1923, moved Aug 1955 to present site; NRHP-listed monument. Era placement must move with dates.",
+   "sources": [
+    "City of Monroe, 'Taft' presidential visits page, https://www.monroemi.gov/v_i_s_i_t_o_r_s/about_monroe_/presidential_visits/taft accessed 2026-12-29",
+    "Old Village Historic District summary (above) accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-26",
+   "title": "Old Mill Museum (Alfred Wilkerson Grist Mill)",
+   "town": "Dundee",
+   "year": 1848,
+   "confidence": "documented",
+   "text": "Three-storey Greek Revival mill built 1848-49 (NRHP summary: 1849; museum: 1848-49 - span preserved) beside log dam 1846 (one summary says dam first 1827, rebuilt 1846); hydroelectric c.1910, concrete dam 1910; Henry Ford village-industry restoration from 1935; museum opened 1986; contributing to Dundee Historic District 90001239 (1990).",
+   "sources": [
+    "Dundee Old Mill Museum, 'About', https://dundeeoldmill.com/about/ accessed 2026-12-29",
+    "Old Mill Museum summary, https://en.wikipedia.org/wiki/Old_Mill_Museum_(Dundee,_Michigan) accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-27",
+   "title": "South Haven South Pierhead Light",
+   "town": "South Haven",
+   "year": 1903,
+   "confidence": "documented",
+   "text": "Station/keeper's house 1872; present prefabricated steel/cast-iron tower installed 1903, first lit 13 Nov 1903 per secondary, moved to pier end 1913; documented 36 ft tall, 11.5 ft base diameter; NRHP 95001160 (1995) as Navigation Structures at South Haven Harbor. NOTE latitude north of Band 1 strip - coordinator band assignment.",
+   "sources": [
+    "U.S. Coast Guard Historian, 'South Haven Light', 15 Oct 2019, https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1989300/ accessed 2026-12-29",
+    "SAH Archipedia, 'South Haven South Pier Light', https://sah-archipedia.org/buildings/MI-01-VA1 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-28",
+   "title": "Van Buren County Courthouse",
+   "town": "Paw Paw",
+   "year": 1901,
+   "confidence": "documented",
+   "text": "Cornerstone 2 Sep 1901 after county-seat vote 1 Apr 1901, dedicated 23 Feb 1903; Claire Allen, Classical Revival yellow sandstone, red tile hip roof documented; NRHP 79001169 (1979). First courthouse (1845, now village hall) is separate record. NOTE north of Band 1 strip.",
+   "sources": [
+    "National Park Service, NRHP ref. 79001169, https://npgallery.nps.gov/AssetDetail/NRIS/79001169 accessed 2026-12-29",
+    "Michigan marker 556 (1990), https://www.hmdb.org/m.asp?m=59383 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-29",
+   "title": "Michigan State Prison (original) / Armory Arts Village",
+   "town": "Jackson",
+   "year": 1842,
+   "confidence": "documented",
+   "text": "Michigan's first state prison: authorized 1838, first 35 prisoners 1839 in temporary wooden prison, first permanent structure 1842; largest walled prison claims by 1882; prisoners moved to new northern prison completed 1934 (relocation began 1926 per one source - phased, preserved); original site now Armory Arts Village apartments/galleries. Residential reuse: exterior/public areas only, no unit interiors. NOTE north of Band 1.",
+   "sources": [
+    "University of Michigan Carceral State Project, 'Jackson Prison', https://dcc.carceralstateproject.lsa.umich.edu/s/jackson-1981/page/jackson-prison accessed 2026-12-29",
+    "National Endowment for the Humanities, 'Armory Arts Village...', 2014, https://www.neh.gov/humanities/2014/julyaugust/statement/armory-arts-village-in-michigan-used-be-state-prison-now-its-ar accessed 2026-12-29"
+   ],
+   "gated": "Sensitive/residential gate: no interior modelling; active northern prison campus is not a tour stop."
+  },
+  {
+   "id": "band1-30",
+   "title": "Cascades Falls, Sparks Foundation County Park",
+   "town": "Jackson",
+   "year": 1932,
+   "confidence": "documented",
+   "text": "Opened 9 May 1932 (one listing says first display 10 May - preserved) to crowd reported 25,000; William Sparks foundation 1929, contract Oct 1931; documented 500 ft long, 64 ft high, 60 ft wide; gifted to Jackson County 1943.",
+   "sources": [
+    "Congressional Record Vol.153 No.125, 'In Honor of Cascades Falls', 1 Aug 2007, https://www.congress.gov/congressional-record/volume-153/issue-125/extensions-of-remarks-section/article/E1672-1 accessed 2026-12-29",
+    "Jackson County Parks history via Waymarking transcription (secondary), https://www.waymarking.com/waymarks/wm190FZ_The_Cascades_Jackson_MI accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-31",
+   "title": "Under the Oaks Park (Underground Railroad / 1854 convention site)",
+   "town": "Jackson",
+   "year": 1854,
+   "confidence": "documented",
+   "text": "Mass convention 6 July 1854 at Franklin/Second adopted name Republican and platform (marker/memorial; one memorial panel misprints July 8 in transcription - conflict preserved); Jackson described on marker as Underground Railroad hub/haven. Park/memorial is later (memorial dedicated 11 July 1987) - era layer shows grove/site, not modern memorial, in 1854.",
+   "sources": [
+    "Experience Jackson marker, 'Under The Oaks', https://www.hmdb.org/m.asp?m=210782 accessed 2026-12-29",
+    "'Under the Oaks' Memorial marker (1987), https://www.hmdb.org/m.asp?m=256872 accessed 2026-12-29",
+    "Congressional Record Vol.150 No.85, 18 June 2004, https://www.congress.gov/congressional-record/volume-150/issue-85/extensions-of-remarks-section/article/E1168-3 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-32",
+   "title": "Angell Hall, University of Michigan",
+   "town": "Ann Arbor",
+   "year": 1924,
+   "confidence": "documented",
+   "text": "Construction 1920-24, Albert Kahn, documented 480 ft along State St., four floors, 152,000 sq ft, eight Doric columns; 1952 auditorium addition separate; contributing to Central Campus Historic District. NOTE north of Band 1.",
+   "sources": [
+    "Bentley Historical Library, 'Angell Hall', source Encyclopedic Survey (1958), https://bentley.umich.edu/discover/bentley-materials/campus-tour/building-index/angell-hall/ accessed 2026-12-29",
+    "Angell Hall summary, https://en.wikipedia.org/wiki/Angell_Hall accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-33",
+   "title": "Ypsilanti Water Tower (Water Works Stand Pipe)",
+   "town": "Ypsilanti",
+   "year": 1890,
+   "confidence": "documented",
+   "text": "Waterworks project began 1889, tower completed 3 Feb 1890; William R. Coats; NRHP nomination documented 42 ft diameter, 147 ft height, Joliet limestone, domed shingled roof with cupola, 250,000-gallon tank; cost figures vary $21,132/$21,368/$21,435.63 - preserved, not labelled. NRHP 81000318 (1981).",
+   "sources": [
+    "NRHP Inventory-Nomination Form: Ypsilanti Water Works Stand Pipe, 1981, ref. 81000318, https://catalog.archives.gov/medialive/10/3407/25340710/content/electronic-records/rg-079/NPS_MI/81000318.pdf accessed 2026-12-29",
+    "Michigan marker L1591 (1989), https://www.hmdb.org/m.asp?m=95370 accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-34",
+   "title": "Michigan Central Railroad Chelsea Depot",
+   "town": "Chelsea",
+   "year": 1880,
+   "confidence": "documented",
+   "text": "Built/commissioned 1880, Mason and Rice, Stick/Late Victorian multiple gables, hip-roof triple bays; passenger service to 1975, Amtrak to 1981; NRHP 87000915 listed 12 June 1987 (one summary says 2010 - rejected against NPS record, preserved here).",
+   "sources": [
+    "NRHP Inventory-Nomination Form: Michigan Central Railroad Chelsea Depot, 1987, ref. 87000915, https://catalog.archives.gov/medialive/98/3406/25340698/content/electronic-records/rg-079/NPS_MI/87000915.pdf accessed 2026-12-29",
+    "Chelsea Depot Association, 'History', https://www.chelseadepot.com/history accessed 2026-12-29"
+   ],
+   "gated": null
+  },
+  {
+   "id": "band1-35",
+   "title": "Detroit, Hillsdale and Indiana Railroad Saline Depot",
+   "town": "Saline",
+   "year": 1870,
+   "confidence": "documented",
+   "text": "Built 1870, one-storey timber frame, steeply pitched gable roof documented, 53x29.5 ft documented; first train 4 July 1870 per museum history; NRHP 94000619 (1994) - city page misprints number as 11940617, preserved; now depot museum. Moved livery barn/caboose on campus are separate era records.",
+   "sources": [
+    "City of Saline Historic District Commission, '402 North Ann Arbor Street', https://www.salinemi.gov/government/boards___commissions/historic_district_commission/n._ann_arbor_st_/402_north_ann_arbor_street.php accessed 2026-12-29",
+    "Saline Area Historical Society, 'Hidden Stories', https://www.salinehistory.org/hidden-stories accessed 2026-12-29"
+   ],
+   "gated": null
+  }
+ ],
+ "tour": {
+  "name": "Southern Tier: River, Rail and County Seats (proposal)",
+  "stops": [
+   {
+    "landmark_id": "band1-02",
+    "name": "Michigan Central Railroad Niles Depot",
+    "town": "Niles",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band1-04",
+    "name": "Pears Mill",
+    "town": "Buchanan",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band1-07",
+    "name": "James E. Bonine House and Carriage House",
+    "town": "Vandalia",
+    "confidence": "bracketed",
+    "gated": "GATED: UGRR station claim tier - label tradition vs evidence; no interior/tunnel modelling without URSCC written source."
+   },
+   {
+    "landmark_id": "band1-09",
+    "name": "St. Joseph County Courthouse",
+    "town": "Centreville",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band1-13",
+    "name": "Tibbits Opera House",
+    "town": "Coldwater",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band1-16",
+    "name": "Central Hall, Hillsdale College",
+    "town": "Hillsdale",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band1-18",
+    "name": "Lenawee County Courthouse",
+    "town": "Adrian",
+    "confidence": "documented",
+    "gated": null
+   },
+   {
+    "landmark_id": "band1-24",
+    "name": "Monroe County Courthouse",
+    "town": "Monroe",
+    "confidence": "bracketed",
+    "gated": "GATED: exact year/architect need NRHP nomination for Old Village Historic District."
+   },
+   {
+    "landmark_id": "band1-23",
+    "name": "River Raisin National Battlefield Park",
+    "town": "Monroe",
+    "confidence": "documented",
+    "gated": "Sensitive-history gate: exhibit text review; archaeology/human-remains areas general only."
+   },
+   {
+    "landmark_id": "band1-32",
+    "name": "Angell Hall, University of Michigan",
+    "town": "Ann Arbor",
+    "confidence": "documented",
+    "gated": null
+   }
+  ]
+ }
+}

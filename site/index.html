@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Michigan Time Machine — Delton · Kalamazoo County · Battle Creek · Port Huron</title>
-<meta name="description" content="Walkable 1:1 Michigan Time Machine. Delton, Prairieville, Banfield, Plainwell, Kalamazoo County and Battle Creek, with Port Huron in its proper place. Statewide eventually, region by region.">
+<title>Michigan Time Machine — Southern Counties · Delton · Kalamazoo · Battle Creek · Hastings · Port Huron</title>
+<meta name="description" content="Walkable 1:1 Michigan Time Machine, expanding bottom-up: southern counties (Berrien to Monroe, Van Buren, Jackson, Washtenaw), Delton, Kalamazoo County, Battle Creek and Hastings, with Port Huron flagship in its proper place.">
 <style>
  html,body{margin:0;height:100%;overflow:hidden;background:#0b1620;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#eef4f8}
  #c{position:fixed;inset:0;display:block;touch-action:none}
@@ -113,7 +113,22 @@
  body.largetext button{font-size:15px}
  #updatebanner{display:none;position:fixed;top:calc(10px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:15;background:rgba(8,20,30,.92);border:1px solid #3d647f;border-radius:10px;padding:8px 12px;font-size:13px;gap:8px;align-items:center}
  #updatebanner.open{display:flex}
-</style></head><body>
+ #wikrow{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+ #wikrow button{flex:1;white-space:nowrap}
+ #wikpanel{position:fixed;inset:0;z-index:31;display:none;align-items:center;justify-content:center;background:rgba(4,12,20,.72);padding:16px;box-sizing:border-box}
+ #wikpanel.open{display:flex}
+ #wikcard{background:#0d2233;border:1px solid #3d647f;border-radius:14px;max-width:680px;width:100%;max-height:92vh;overflow:auto;padding:18px;box-sizing:border-box}
+ #wikcard h2{margin:0 0 4px;font-size:20px} #wikcard h3{margin:14px 0 4px;font-size:15px;color:#9fd3f2}
+ #wikcard p{margin:4px 0 8px;font-size:13.5px;line-height:1.5;opacity:.92}
+ #wikcard label{display:block;font-size:13px;margin:8px 0 2px}
+ #wikcard input,#wikcard select,#wikcard textarea{width:100%;box-sizing:border-box;padding:9px;border-radius:8px;border:1px solid #3d647f;background:#081826;color:#fff;font-size:15px;min-height:44px}
+ #wikcard textarea{min-height:64px}
+ #wikcard .row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+ #wikclose{float:right}
+ #wikmsg{font-size:13.5px;line-height:1.5;white-space:pre-wrap}
+ #wikjson{font-family:ui-monospace,monospace;font-size:11.5px;min-height:110px}
+ .impbtn{margin-left:8px;font-size:11.5px;padding:4px 8px;min-height:32px}
+</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#102a20"></head><body>
 <canvas id="c"></canvas>
 <div id="loading"><div class="big">Michigan Time Machine, 1:1</div>
  <div id="loadbar"><div id="loadfill"></div></div>
@@ -123,8 +138,9 @@
 <div class="panel" id="hud">
  <h1>Michigan Time Machine — 1:1
   <button id="hudtoggle" aria-label="Toggle panel"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></h1>
- <div class="sub">Delton · Prairieville · Banfield · Plainwell · Kalamazoo County · Battle Creek — walkable 1:1, era slider 1830–2026 · v0.3.0. Port Huron sits in its proper place in the statewide frame. Entirety of Michigan eventually, region by region, chunk-streamed.</div>
+ <div class="sub">Bottom-up expansion: southern counties Berrien · Cass · St Joseph · Branch · Hillsdale · Lenawee · Monroe · Van Buren · Jackson · Washtenaw, plus Delton · Kalamazoo County · Battle Creek · Hastings — walkable 1:1, era slider 1830–2026 · v1.0.0. Michigan Time Machine is the extension of the Port Huron Time Machine for people outside Port Huron — Port Huron is the flagship region and gets the specific love; walk there in-map below. Entire Michigan accurate, built bottom-up county by county, chunk-streamed; this run stops at 10 new counties.</div>
  <div id="searchrow"><input id="q" placeholder="Teleport: building name, address, street, or town…" aria-label="Teleport to building by name, address, street, place or landmark" autocomplete="off"><button id="go">Go</button><button id="download" title="Get the Time Machine: browser or self-host zip"><svg viewBox="0 0 24 24"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>Download</button></div>
+ <div id="wikrow"><button id="improveBtn" title="Propose a cleanup from your local knowledge (gamepad D-pad right)">Improve this place</button><button id="createBtn" title="Start a new region from nothing">Create a region</button></div>
  <div id="results"></div>
  <div id="chips"></div>
 </div>
@@ -140,14 +156,57 @@
   <h3>2. Self-host zip (your own network)</h3>
   <p>Download the zip, unzip it, and serve the folder with any static file server. To share it on your home network, run this inside the unzipped folder:</p>
   <p><code>python -m http.server 8000 --bind 0.0.0.0</code></p>
+  <p>Port Huron region note: Walk reads Port Huron data live from argutus.party/PortHuron at transport time, so the self-host zip needs a connection for that region; the Michigan regions in the zip work offline. Port Huron data is not bundled in the zip — it stays synced from its source.</p>
   <p>Then anyone on your network opens <code>http://&lt;this-computer's-address&gt;:8000/</code> in a browser. Keep it on your own network unless you mean to publish it. The copy checks for a newer version when online and banners the new zip; offline it stays silent.</p>
   <div class="row"><a class="dlbtn" id="dl-zip" href="download/" download>Download self-host zip</a></div>
-  <h3>Standalone app</h3>
-  <p>Queued, not built yet for this map — browser and self-host are the two routes today.</p>
+  <h3>3. Install as an app (standalone)</h3>
+  <p>This page is an installable web app: use your browser's Install / Add to Home Screen to run it standalone, full-screen, with the app shell cached for offline launch. Map tiles and era aerial still stream; the self-host zip is the fully-offline Michigan copy. A native standalone binary is still queued, honestly.</p>
   <h3>Contribute</h3>
   <p>Academic research standards, museum-usable: primary sources, checkable citations, confidence tiers never blended.</p>
-  <div class="row"><a class="dlbtn" href="contributing.md">Contributor rules</a></div>
+  <div class="row"><a class="dlbtn" href="contributing.md">Contributor rules</a><button id="dlImprove">Improve a place</button><button id="dlCreate">Create a region</button></div>
   <p id="dl-ver"></p>
+ </div>
+</div>
+
+<div id="wikpanel" role="dialog" aria-modal="true" aria-labelledby="wiktitle">
+ <div id="wikcard">
+  <button id="wikclose" aria-label="Close contribute panel">Close</button>
+  <h2 id="wiktitle">Contribute — Wikipedia-style, museum-grade</h2>
+  <p>Clean up a place from your own local knowledge, or start a whole new region from nothing. Proposals are signed records that enter a review queue — nothing publishes itself. Local knowledge is <b>oral-history tier</b>: named contributor, basis stated, never silently documented. Review: Gord first, Tyler final approver. Rules: <a href="contributing.md">contributor rules v1.3.0</a>.</p>
+  <div class="row"><button id="wikTabImprove">Improve a place</button><button id="wikTabCreate">Create a region</button></div>
+  <div id="wikImprove">
+   <h3>Improve this place</h3>
+   <label>Place / record <input id="impTarget" autocomplete="off"></label>
+   <label>What is wrong or missing? (field) <input id="impField" placeholder="e.g. year built, name, demolished date, tree placement" autocomplete="off"></label>
+   <label>Current value in the map <input id="impCurrent" autocomplete="off"></label>
+   <label>Proposed value <input id="impProposed" autocomplete="off"></label>
+   <label>Your basis — how do you know? (required, your own words) <textarea id="impBasis" placeholder="e.g. I lived on this street 1978-1994; the store was a grocery until the fire."></textarea></label>
+   <label>Citation title (required only for documented tier) <input id="impCiteTitle" autocomplete="off"></label>
+   <label>Citation URL / archive identifier <input id="impCiteUrl" autocomplete="off"></label>
+   <label>Confidence tier <select id="impTier"><option value="oral_history">oral_history — my local knowledge</option><option value="estimated">estimated — reasoned estimate, prior stated</option><option value="bracketed">bracketed — between two dated observations</option><option value="documented">documented — checkable primary source cited above</option></select></label>
+  </div>
+  <div id="wikCreate" style="display:none">
+   <h3>Create a region from nothing</h3>
+   <p>Anyone can start a region — approval is at the <b>publish gate</b>, not the scaffold. Flow: claim below, run the scaffold tool (<code>pipeline/new_region.py</code> in the repo), bake open data, validate, submit for review. Port Huron stays flagship; your region gets coverage, landmarks and museum surfaces, hero depth by attention.</p>
+   <div class="row"><a class="dlbtn" href="https://github.com/NerdTyler/Michigan-time-machine">Michigan repo + scaffold tool</a><a class="dlbtn" href="contributing.md">Contributor rules</a></div>
+   <label>Region name <input id="crName" placeholder="e.g. Ionia" autocomplete="off"></label>
+   <label>Towns / area covered <input id="crTowns" autocomplete="off"></label>
+   <label>Anchor latitude, longitude <input id="crAnchor" placeholder="42.646, -85.292" autocomplete="off"></label>
+   <label>Box or radius <input id="crBox" placeholder="e.g. 3 km radius, or bbox lon/lat corners" autocomplete="off"></label>
+   <label>Sources you plan to use (open/free, licences) <textarea id="crSources" placeholder="OSM, Microsoft footprints, USGS DEM/NAIP, Census TIGER, local library Sanborn..."></textarea></label>
+   <label>Your basis — connection to this place (required) <textarea id="crBasis" placeholder="e.g. I grew up here and can do native-eye QA on the downtown."></textarea></label>
+  </div>
+  <label>Your name or handle (credited with consent; no anonymous edits) <input id="wikName" autocomplete="off"></label>
+  <label>GitHub handle (optional) <input id="wikGithub" autocomplete="off"></label>
+  <div class="row">
+   <button id="wikBuild">Build proposal</button>
+   <button id="wikSign">Sign with Nostr extension + publish</button>
+   <button id="wikDownload">Download proposal JSON</button>
+   <button id="wikCopy">Copy JSON</button>
+   <a class="dlbtn" id="wikGithubLink" href="https://github.com/NerdTyler/Michigan-time-machine/issues/new" target="_blank" rel="noopener">Submit via GitHub issue</a>
+  </div>
+  <p id="wikmsg">Honest paths: GitHub issue and proposal-JSON download work today. Nostr signing uses your signer extension (never paste an nsec here); publishing to relay.argutus.party is currently whitelist-gated — if the relay refuses, your signed event still downloads for the review queue. Nothing is submitted until you use one of these paths.</p>
+  <label>Proposal JSON <textarea id="wikjson" readonly></textarea></label>
  </div>
 </div>
 
@@ -155,8 +214,8 @@
 
 <div class="panel" id="bar">
  <button id="barhide" aria-label="Hide controls and attribution box" aria-expanded="true" title="Hide this box (H)"><svg viewBox="0 0 24 24"><path d="M4 9l8 8 8-8"/></svg></button>
- <b>Click</b> to look · <b>W A S D</b> walk · <b>Shift</b> fast · <b>F</b> fly/walk · <b>Space/C</b> up/down (fly) · <b>wheel</b> speed · <b>Esc</b> release · <b>H</b> hide box · <b>T</b> trees/bushes on/off · <b>Touch</b> joystick + drag look, pinch zoom · <b>Gamepad/Deck</b> sticks move/look, A first search result, B close, X fly, Y teleport menu, LB/RB era, triggers down/up, D-pad up trees/bushes, D-pad left aerial · <button id="share">Copy view link</button><br>
- <span id="attr">OpenStreetMap (ODbL) · Microsoft Building Footprints · USGS 3DEP · USDA NAIP aerial · Barry/Allegan county address points · U.S. Census TIGER/Line 2026 address ranges (estimated interpolation) · Port Huron region synced from its source, never rebaked.</span>
+ <b>Click</b> to look · <b>W A S D</b> walk · <b>Shift</b> fast · <b>F</b> fly/walk · <b>Space/C</b> up/down (fly) · <b>wheel</b> speed · <b>Esc</b> release · <b>H</b> hide box · <b>T</b> trees/bushes · <b>G</b> ghosts · <b>E</b> drive · <b>I</b> enter building · <b>Touch</b> joystick + drag look, pinch zoom · <b>Gamepad/Deck</b> sticks move/look, A first search result, B close, X fly, Y teleport menu, LB/RB era, triggers down/up, D-pad up trees/bushes, D-pad down ghosts, D-pad left aerial, D-pad right improve this place · <button id="share">Copy view link</button><br>
+ <span id="attr">OpenStreetMap (ODbL) · Microsoft Building Footprints · USGS 3DEP · USDA NAIP aerial · Barry/Allegan county address points · U.S. Census TIGER/Line 2026 address ranges (estimated interpolation) · Port Huron flagship region synced live from its source, never rebaked; Michigan Time Machine is its extension for people outside Port Huron.</span>
 </div>
 <button id="barshow" aria-label="Show controls and attribution box" aria-expanded="false" title="Show controls and attribution (H)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></button>
 
@@ -168,15 +227,16 @@
  <input type="range" id="tod" min="0" max="24" step="0.1" value="10">
  <label><span><input type="checkbox" id="dayauto"> Day cycle</span><button id="flybtn">Fly: off</button></label>
  <label><span><svg viewBox="0 0 24 24" style="width:18px;height:18px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:2"><path d="M12 3l5 7h-3l4 6H6l4-6H7zM12 16v5"/></svg> <input type="checkbox" id="vegOn" checked> Trees &amp; bushes</span><b>T</b></label>
- <label><span><input type="checkbox" id="aerialOn" checked> Aerial ground (2015+)</span><b>D-pad ←</b></label>
- <div style="opacity:.8">Aerial is USDA NAIP, vintage sampled 2022 (centre chunk), per-chunk dates not verified, shown 2015+ only.</div>
+ <label><span><input type="checkbox" id="aerialOn" checked> Aerial ground (era epochs 1998+)</span><b>D-pad ←</b></label>
+ <div style="opacity:.8" id="aerialnote">Aerial: modern USDA NAIP chunks (vintage sampled 2022) for 2015+; era epochs 1998/2005/06/09/10/12/14 stream live from State of Michigan imagery services (USDA NAIP / USGS NAPP public domain; 1998 ground condition 1997–2000). Before 1998: modelled ground, honestly.</div>
  <div id="status">Loading region chunks…</div>
  <h3>Statewide frame</h3>
- <div style="opacity:.85">Regions in proper geographic location. New regions added in slices; vector tiles and aerial chunks stream around you.</div>
- <div class="region"><div><b>Delton + Kalamazoo County + Battle Creek</b><small>42.05–42.58°N · 85.78–85.12°W · this build (rectangle incl. neighbouring-county fringes)</small></div><div class="townbtns"><button data-town="Delton">Delton</button><button data-town="Kalamazoo">Kalamazoo</button><button data-town="Battle Creek">Battle Creek</button></div></div>
- <div class="region"><div><b>Port Huron region</b><small>42.78–43.30°N · 82.97–82.30°W · <span id="phver">syncing…</span></small></div><a class="dlbtn" href="/PortHuron/">Walk</a></div>
- <div class="region"><div><b>Rest of Michigan</b><small>Queued region slices — not modeled yet, honestly.</small></div></div>
- <details><summary>About this map / estimates</summary><div id="notes" style="opacity:.85;margin-top:6px">Era model: 29 buildings have a documented year; the rest is modern mapped stock shown by a stated estimated-stock share per era (1830: 0%, 1900: 8%, 1940: 22%, 1980: 70%, 2026: 100%), not documented history. Roads, water and canopy are modern mapped geometry in every era. Landmarks carry documented/bracketed/estimated tiers in search. Kalamazoo/Calhoun address search interpolates Census TIGER ranges where county address points do not ship (estimated position). Facade and yard-tree archetypes are estimated; no listing photos or address-specific interiors ship. Interiors, traffic, weather, tours and a standalone app are queued, not built yet for this map.</div>
+ <div style="opacity:.85">One Time Machine: Port Huron is the flagship and gets the specific love; these Michigan regions are its extension for people outside Port Huron, same engine and laws. Regions in proper geographic location; vector tiles and aerial chunks stream around you.</div>
+ <div class="region"><div><b>Delton + Kalamazoo County + Battle Creek + Hastings</b><small>42.05–42.74°N · 85.78–85.12°W · this build (rectangle incl. neighbouring-county fringes; Nashville western fringe only)</small></div><div class="townbtns"><button data-town="Delton">Delton</button><button data-town="Kalamazoo">Kalamazoo</button><button data-town="Battle Creek">Battle Creek</button><button data-town="Hastings">Hastings</button><button data-town="Middleville">Middleville</button></div></div>
+ <div class="region"><div><b>Port Huron — flagship region</b><small>42.78–43.30°N · 82.97–82.30°W · <span id="phver">syncing…</span> · Walk transports there in this map, data read live from the Port Huron source (needs connection; not in the offline zip).</small></div><div class="townbtns"><button id="phwalk">Walk</button><a class="dlbtn" href="/PortHuron/">Open full Port Huron build (flagship's deepest build)</a></div></div>
+ <div class="region"><div><b>County bands — bottom-up, 30 counties</b><small>Berrien, Cass, St Joseph, Branch, Hillsdale, Lenawee, Monroe, Van Buren, Jackson, Washtenaw + Wayne, Ottawa, Kent, Ionia, Eaton, Ingham, Livingston, Oakland, Macomb, St Clair + Clinton, Shiawassee, Genesee, Lapeer, Muskegon, Montcalm, Gratiot, Sanilac, Saginaw, Newaygo · terrain/aerial drape, buildings+roofs, water at true elevation, canopy matched to satellite, landmarks. Port Huron flagship depth stays live-synced, never rebaked. County 31 not started.</small></div><div class="townbtns"><button data-bandtown="Detroit">Detroit</button><button data-bandtown="Grand Rapids">Grand Rapids</button><button data-bandtown="Lansing">Lansing</button><button data-bandtown="Ann Arbor">Ann Arbor</button><button data-bandtown="Holland">Holland</button><button data-bandtown="Flint">Flint</button><button data-bandtown="Saginaw">Saginaw</button><button data-bandtown="Muskegon">Muskegon</button></div></div>
+<div class="region"><div><b>Rest of Michigan</b><small>Queued bottom-up bands north of here — not modeled yet, honestly. Anyone can start a region: approval at publish, not scaffold.</small></div><div class="townbtns"><button id="createBtn2">Create a region</button></div></div>
+ <details><summary>About this map / estimates</summary><div id="notes" style="opacity:.85;margin-top:6px">Era model: 31 buildings have a documented year; the rest is modern mapped stock shown by a stated estimated-stock share per era (1830: 0%, 1900: 8%, 1940: 22%, 1980: 70%, 2026: 100%), not documented history. Roads are modern mapped geometry in every era (motorway/trunk hidden pre-1961, estimated); water sits at per-body surface elevation (DEM-estimated, labelled) with era dams where documented; canopy coverage matches NLCD satellite tree-cover (estimated placement, audited ratio) and trees age/grow with the era slider, forest fraction by documented anchors. Landmarks carry documented/bracketed/estimated tiers in search. Kalamazoo/Calhoun address search interpolates Census TIGER ranges where county address points do not ship (estimated position). Facade and yard-tree archetypes are estimated; no listing photos or address-specific interiors ship. Southern-counties band systems live now: terrain/aerial drape, buildings+roofs, roads/rail, per-body water + wetlands, canopy/aging, signage, weather station readout, traffic, ghosts (G/D-pad down), landmarks/labels/search. Band drive/interiors/boat/transit/photo spots/hero bespoke depth and the proposed Southern Tier tour are queued, not faked. Parity systems live in the detail Michigan region: measured signage/lights, real NOAA GHCN daily weather (documented where records exist, estimated fallback labelled), procedural soundscape (off by default), era traffic/people (fictional aggregate residents), drive (E), ghosts (G, estimated stock labelled), archetype interiors (I, estimated, private-home boundary), hero-landmark system, dressing, boat/swim, rail trains. Installable standalone web app (PWA shell cached); native binary still queued. Port Huron is the flagship region: Walk transports there in-map with buildings (documented years where present; unknown-year stock by labelled estimated share), streets, water, trees, modern aerial and address search read live from the Port Huron source — flat diorama ground in this extension view (terrain relief and flagship bespoke depth live in the full Port Huron build, linked in the regions card; parity systems run in the Michigan regions).</div>
  <div style="opacity:.85;margin-top:6px">Museum guide below: guided tours, exhibit labels, large text, reduced motion, about and sources. Kiosk mode: add <code>?kiosk=1</code> (attract loop + idle reset), <code>?kiosk=1&amp;lock=1</code> hides the host panels. Nothing has been sent to any museum.</div>
  <div id="attr2" style="opacity:.75;margin-top:6px;font-size:11px">Sources: OpenStreetMap (ODbL), Microsoft Building Footprints, USGS 3DEP, USDA NAIP, Barry/Allegan county GIS, U.S. Census Bureau TIGER/Line 2026. <a href="contributing.md">Contribute</a> under academic research standards.</div></details>
 </div>
@@ -193,12 +253,14 @@
 </div>
 <div id="labels"></div>
 
-<script src="museum.js?v=0.3.0"></script>
+<script src="museum.js?v=0.5.0"></script>
 <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
+import {initParity} from './parity.js?v=1.0.0';
+import {initBands,BAND_TOWNS} from './bands.js?v=1.2.0';
 const ORIGIN={lat:42.465,lon:-85.46};
-const TOWNS={Delton:[42.4998,-85.4081],Prairieville:[42.5048,-85.4550],Banfield:[42.4636,-85.2886],Plainwell:[42.4426,-85.6418],Kalamazoo:[42.2917,-85.5872],Portage:[42.2012,-85.5800],'Battle Creek':[42.3193,-85.1824],Richland:[42.3762,-85.4550],MCTI:[42.437,-85.585],'Gull Lake':[42.3709,-85.3867]};
+const TOWNS={Delton:[42.4998,-85.4081],Prairieville:[42.5048,-85.4550],Banfield:[42.4636,-85.2886],Plainwell:[42.4426,-85.6418],Kalamazoo:[42.2917,-85.5872],Portage:[42.2012,-85.5800],'Battle Creek':[42.3193,-85.1824],Richland:[42.3762,-85.4550],MCTI:[42.437,-85.585],'Gull Lake':[42.3709,-85.3867],Hastings:[42.6485,-85.2895],Middleville:[42.7131,-85.4620],Woodland:[42.7267,-85.1336],Wayland:[42.6745,-85.6458]};
 const toXZ=(lat,lon)=>[(lon-ORIGIN.lon)*82244.91,(ORIGIN.lat-lat)*111082.29]; // bake frame constants (manifest)
 const canvas=document.getElementById('c'),renderer=new THREE.WebGLRenderer({canvas,antialias:true});
 renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));
@@ -214,20 +276,168 @@ function setTOD(h){todHour=h;const a=(h-6)/12*Math.PI,el=Math.sin(a),day=Math.ma
  scene.background.copy(sky);scene.fog.color.copy(sky);
  const hh=Math.floor(h),mm=Math.floor((h-hh)*60);
  document.getElementById('todval').textContent=hh+':'+String(mm).padStart(2,'0')}
-const VERSION='0.3.0';
+const VERSION='1.0.0';
 let yaw=0,pitch=-0.08,fly=false,speedMul=1,treesOn=true,todHour=10,nearLabel='Delton',pos=new THREE.Vector3(...(()=>{const[a,b]=toXZ(...TOWNS.Delton);return[a,42,b]})());
-let year=2026,buildings=[],addresses=[],pois=[],dem=null,groundY=0,treeData=[],roads=[],waterItems=[],landmarks=[],ranges=[],aerialChunks=[],aerialOn=true,tileIndex=null;const loadedTiles=new Map();
+let year=2026,buildings=[],addresses=[],pois=[],dem=null,groundY=0,treeData=[],roads=[],waterItems=[],landmarks=[],ranges=[],aerialChunks=[],aerialOn=true,tileIndex=null,contentLabels=[];const loadedTiles=new Map();
+// Region transport: one Time Machine. 'mi' = Michigan extension regions,
+// 'ph' = Port Huron flagship region, data fetched live same-origin from
+// /PortHuron/data/... on transport (synced, never rebaked or bundled).
+let region='mi',miTerrain=null,ph=null,phGroup=null,phPos=null,miPos=null,phBuildAt=null;
+const phTreeTiles=new Map(),phAerialMeshes=new Map();
+const PHF={origin_lat:43.0,origin_lon:-82.45,mLat:111093,mLon:81541,x0:-42401,x1:12231,z0:-32772,z1:24996};
+const phXZ=(lat,lon)=>[(lon-PHF.origin_lon)*PHF.mLon,(PHF.origin_lat-lat)*PHF.mLat];
+const PH_TOWNS={'Port Huron':[42.974,-82.452],'Sarnia':[42.975,-82.406],'Lexington':[43.268,-82.531],'St. Clair':[42.820,-82.485],'Marysville':[42.911,-82.476],'Capac':[43.010,-82.932]};
 const ERA_CDF=[[1830,0],[1850,.01],[1880,.04],[1900,.08],[1920,.14],[1940,.22],[1960,.45],[1980,.70],[2000,.90],[2026,1]];
 const eraShare=y=>{for(let i=1;i<ERA_CDF.length;i++){const[a,fa]=ERA_CDF[i-1],[b,fb]=ERA_CDF[i];if(y<=b)return fa+(fb-fa)*(y-a)/(b-a)}return 1};
 const hashU=(x,z)=>{let h=Math.imul(Math.round(x*10),374761393)^Math.imul(Math.round(z*10),668265263);h=Math.imul(h^(h>>>13),1274126177);return((h^(h>>>16))>>>0)/4294967296};
 const stockVisible=(x,z,y)=>hashU(x,z)<eraShare(y);
+// ROOFS-BEGIN pure geometry (no THREE): pitched roofs, estimated archetype
+// form where roof form is not documented. Tyler QA 2026-12-28: generic
+// buildings had flat caps only. Gable/hip over the oriented bounding box
+// for rectangular footprints; hip-tent over the actual polygon for
+// irregular footprints; flat retained where flat is right.
+const ROOF_FLAT_KINDS=new Set(['industrial','warehouse','commercial','retail','office','school','university','college','hospital','parking','greenhouse','silo','hangar','hotel','public','bridge','roof','carport','static_caravan','utility','storage']);
+function roofClean(p){const q=[];for(const pt of p){if(!pt||!isFinite(pt[0])||!isFinite(pt[1]))continue;
+  const last=q[q.length-1];if(!last||Math.hypot(pt[0]-last[0],pt[1]-last[1])>0.01)q.push([pt[0],pt[1]])}
+ if(q.length>1&&Math.hypot(q[0][0]-q[q.length-1][0],q[0][1]-q[q.length-1][1])<=0.01)q.pop();return q}
+function roofArea(p){let a=0;for(let i=0;i<p.length;i++){const[x1,z1]=p[i],[x2,z2]=p[(i+1)%p.length];a+=x1*z2-x2*z1}return Math.abs(a/2)}
+function roofHull(p){const pts=[...p].sort((a,b)=>a[0]-b[0]||a[1]-b[1]);if(pts.length<3)return pts;
+ const cross=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);const lo=[],hi=[];
+ for(const pt of pts){while(lo.length>1&&cross(lo[lo.length-2],lo[lo.length-1],pt)<=0)lo.pop();lo.push(pt)}
+ for(let i=pts.length-1;i>=0;i--){const pt=pts[i];while(hi.length>1&&cross(hi[hi.length-2],hi[hi.length-1],pt)<=0)hi.pop();hi.push(pt)}
+ lo.pop();hi.pop();return lo.concat(hi)}
+function roofOBB(p){const hull=roofHull(p);let best=null;
+ for(let i=0;i<hull.length;i++){const a=hull[i],b=hull[(i+1)%hull.length];
+  let ux=b[0]-a[0],uz=b[1]-a[1];const L0=Math.hypot(ux,uz);if(L0<0.01)continue;ux/=L0;uz/=L0;
+  const vx=-uz,vz=ux;let minu=1e18,maxu=-1e18,minv=1e18,maxv=-1e18;
+  for(const q of hull){const du=q[0]*ux+q[1]*uz,dv=q[0]*vx+q[1]*vz;
+   if(du<minu)minu=du;if(du>maxu)maxu=du;if(dv<minv)minv=dv;if(dv>maxv)maxv=dv}
+  const du=maxu-minu,dv=maxv-minv,area=du*dv;
+  if(!best||area<best.area)best={area,ux,uz,vx,vz,minu,maxu,minv,maxv,du,dv}}
+ if(!best)return null;
+ // long axis = u
+ if(best.dv>best.du){const t={ux:best.vx,uz:best.vz,vx:-best.ux,vz:-best.uz,
+   minu:best.minv,maxu:best.maxv,minv:-best.maxu,maxv:-best.minu,du:best.dv,dv:best.du,area:best.area};best=t}
+ const cu=(best.minu+best.maxu)/2,cv=(best.minv+best.maxv)/2;
+ best.cx=best.ux*cu+best.vx*cv;best.cz=best.uz*cu+best.vz*cv;return best}
+function roofPointIn(p,x,z){let inside=false;
+ for(let i=0,j=p.length-1;i<p.length;j=i++){const[xi,zi]=p[i],[xj,zj]=p[j];
+  if(((zi>z)!==(zj>z))&&(x<(xj-xi)*(z-zi)/(zj-zi)+xi))inside=!inside}return inside}
+function roofInterior(p,obb){let cx=0,cz=0;for(const q of p){cx+=q[0];cz+=q[1]}cx/=p.length;cz/=p.length;
+ if(roofPointIn(p,cx,cz))return[cx,cz];
+ if(roofPointIn(p,obb.cx,obb.cz))return[obb.cx,obb.cz];
+ let best=null,bd=-1;
+ for(let i=1;i<10;i++)for(let j=1;j<10;j++){
+  const du=-obb.du/2+obb.du*i/10,dv=-obb.dv/2+obb.dv*j/10;
+  const x=obb.cx+obb.ux*du+obb.vx*dv,z=obb.cz+obb.uz*du+obb.vz*dv;
+  if(!roofPointIn(p,x,z))continue;
+  let d=1e18;for(const q of p)d=Math.min(d,Math.hypot(q[0]-x,q[1]-z));
+  if(d>bd){bd=d;best=[x,z]}}
+ return best||[obb.cx,obb.cz]}
+function roofSeed(x,z){let h=Math.imul(Math.round(x*10),374761393)^Math.imul(Math.round(z*10),668265263);
+ h=Math.imul(h^(h>>>13),1274126177);return((h^(h>>>16))>>>0)/4294967296}
+function roofTris(pIn,opts){
+ const p=roofClean(pIn||[]);const kind=(opts.kind||'').toLowerCase(),h=opts.h||6,base=opts.base||0;
+ const profile=opts.profile||'';
+ if(p.length<3||opts.detail===false)return{type:'flat',tris:[],rise:0};
+ const obb=roofOBB(p);if(!obb)return{type:'flat',tris:[],rise:0};
+ const area=roofArea(p),L=obb.du,W=obb.dv,fill=area/Math.max(1,L*W);
+ const seed=roofSeed(obb.cx,obb.cz);
+ let type=null,tan=0.46;
+ if(ROOF_FLAT_KINDS.has(kind))type='flat';
+ else if(kind==='church'){type=W<=32?'gable':'flat';tan=0.75}
+ else if(kind==='barn'||kind==='cowshed'){type='gable';tan=0.62}
+ else if(/farmhouse/.test(profile)){type='gable';tan=0.58}
+ else if(/ranch|lake-house/.test(profile)){type=seed<0.68?'hip':'gable';tan=0.34}
+ else if(/traditional/.test(profile)){type=seed<0.72?'gable':'hip';tan=0.52}
+ else if(/outbuilding/.test(profile)||['garage','garages','shed','bakehouse','farm_auxiliary','service'].includes(kind)){
+   type=area>420?'flat':'gable';tan=0.42}
+ else if(['house','detached','residential','semidetached_house','terrace','cabin','dormitory'].includes(kind)){
+   type=area>900||W>26?'flat':(seed<0.66?'gable':'hip');tan=0.48}
+ else if(['apartments','fire_station','pavilion'].includes(kind)){
+   type=area>1100||W>30||h>15?'flat':'hip';tan=0.44}
+ else{ // yes / unknown / other: size decides; most are houses
+   type=(area>760||W>25||h>13)?'flat':(seed<0.62?'gable':'hip');tan=0.46}
+ if(type!=='flat'&&(W<3.2||L<3.2||area<14))type='flat';
+ if(type==='flat')return{type,tris:[],rise:0,L,W,area,fill};
+ if(L/Math.max(W,0.1)<1.18&&type==='gable')type='hip';
+ tan*=0.92+seed*0.16;
+ let rise=Math.min(kind==='church'?5:kind==='barn'?4.2:3.6,Math.max(1.05,(W/2)*tan));
+ if(kind!=='church')rise=Math.min(rise,Math.max(1.15,h*0.9));
+ const eave=base+h,top=eave+rise,tris=[];
+ const tri=(a,b,c,shade)=>tris.push([a[0],a[1],a[2],b[0],b[1],b[2],c[0],c[1],c[2],shade||'roof']);
+ const quad=(a,b,c,d,shade)=>{tri(a,b,c,shade);tri(a,c,d,shade)};
+ if(fill>=0.66){
+  const ov=0.35,hl=L/2+ov,hw=W/2+ov;
+  const corner=(du,dv,y)=>[obb.cx+obb.ux*du+obb.vx*dv,y,obb.cz+obb.uz*du+obb.vz*dv];
+  const c00=corner(-hl,-hw,eave),c10=corner(hl,-hw,eave),c11=corner(hl,hw,eave),c01=corner(-hl,hw,eave);
+  if(type==='gable'){
+   const r0=corner(-hl,0,top),r1=corner(hl,0,top);
+   quad(c00,c10,r1,r0);quad(c11,c01,r0,r1);
+   // gable-end triangles in wall colour at the wall planes
+   tri(corner(-L/2,-W/2,eave),corner(-L/2,W/2,eave),corner(-L/2,0,top),'wall');
+   tri(corner(L/2,W/2,eave),corner(L/2,-W/2,eave),corner(L/2,0,top),'wall');
+  }else{
+   const hr=Math.max(0,(L-W)/2);
+   const r0=corner(-hr,0,top),r1=corner(hr,0,top);
+   quad(c00,c10,r1,r0);quad(c11,c01,r0,r1);
+   tri(c01,c00,r0);tri(c10,c11,r1);
+  }
+ }else{
+  // irregular footprint: hip-tent over the actual polygon
+  type='hip';
+  const[cx,cz]=roofInterior(p,obb);
+  let hr=Math.max(0,(L-W)/2)*0.8;
+  let r0=[cx-obb.ux*hr,top,cz-obb.uz*hr],r1=[cx+obb.ux*hr,top,cz+obb.uz*hr];
+  for(let k=0;k<24&&hr>0.2&&(!roofPointIn(p,r0[0],r0[2])||!roofPointIn(p,r1[0],r1[2]));k++){
+   hr*=0.82;r0=[cx-obb.ux*hr,top,cz-obb.uz*hr];r1=[cx+obb.ux*hr,top,cz+obb.uz*hr]}
+  const ridgeAt=(x,z)=>{const t=hr<0.2?0:Math.max(-1,Math.min(1,((x-cx)*obb.ux+(z-cz)*obb.uz)/hr));
+   return[cx+obb.ux*hr*t,top,cz+obb.uz*hr*t]};
+  for(let i=0;i<p.length;i++){const a=p[i],d=p[(i+1)%p.length];
+   const r=ridgeAt((a[0]+d[0])/2,(a[1]+d[1])/2);
+   tri([a[0],eave,a[1]],[d[0],eave,d[1]],r)}
+ }
+ return{type,tris,rise,L,W,area,fill}}
+// ROOFS-END
 const eraNote=y=>y<1829?'Before Kalamazoo settlement (1829) and Battle Creek (1831).':y<1846?'Kalamazoo settled 1829, Battle Creek 1831; no railroad yet.':y<1877?'Michigan Central reached Kalamazoo 1846; Delton not yet named (post office 1877).':y<1895?'Delton named 1877; CK&S railroad era from 1888.':y<1903?'Postum founded in Battle Creek 1895.':y<1906?'Western Michigan University established 1903.':y<1917?'Kellogg cereal company founded in Battle Creek 1906.':y<1937?'Camp Custer opened 1917; CK&S railroad era through Delton.':y<2019?'Railroad gone NE of Delton after 1937; M-43 through town.':'M-43 rerouted 2019; old route M-343.';
+let parity=null,bands=null;
+function initBandSystems(){bands=initBands({scene,pos,roofTris,hashU,stockVisible,
+ year:()=>year,treesOn:()=>treesOn,aerialOn:()=>aerialOn,fly:()=>fly,
+ setNear:v=>{nearLabel=v}});window.__mitmBands=bands}
+function initParitySystems(){parity=initParity({scene,sun,pos,groundHeight,hashU,eraShare,stockVisible,
+ year:()=>year,region:()=>region,tod:()=>todHour,roads:()=>roads,buildings:()=>buildings,
+ landmarks:()=>landmarks,water:()=>waterItems,pois:()=>pois,waterSurface:waterSurfaceAt,
+ places:()=>window.__mitmPlaces||[],terrain:()=>miTerrain,keys:()=>keys,
+ fly:()=>fly,yaw:()=>yaw,setYaw:v=>{yaw=v},teleport,
+ setYear:y=>{era.value=y;era.dispatchEvent(new Event('input'))},
+ pad:()=>{const gp=navigator.getGamepads?[...navigator.getGamepads()].find(g=>g&&g.connected):null;
+  if(!gp)return null;const bt=gp.buttons||[],ax=gp.axes||[];
+  return{lx:Math.abs(ax[0]||0)<0.14?0:ax[0],lt:bt[6]?bt[6].value:0,rt:bt[7]?bt[7].value:0}}});
+ window.__mitmParity=parity}
 function resize(){renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()}addEventListener('resize',resize);resize();
 async function j(u){const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);return r.json()}
-function groundHeight(x,z){if(!dem)return 0;const gx=(x-dem.x0)/dem.dx,gz=(z-dem.z0)/dem.dz;const ix=Math.max(0,Math.min(dem.nx-2,Math.floor(gx))),iz=Math.max(0,Math.min(dem.nz-2,Math.floor(gz)));const fx=Math.min(1,Math.max(0,gx-ix)),fz=Math.min(1,Math.max(0,gz-iz));const h=(a,b)=>dem.h[b*dem.nx+a]||0;return h(ix,iz)*(1-fx)*(1-fz)+h(ix+1,iz)*fx*(1-fz)+h(ix,iz+1)*(1-fx)*fz+h(ix+1,iz+1)*fx*fz}
+function groundHeight(x,z){if(region==='band'&&bands)return bands.ground(x,z);
+ if(region==='ph')return 0; // flat diorama ground in extension view; relief is in the full flagship build
+ if(!dem)return 0;const gx=(x-dem.x0)/dem.dx,gz=(z-dem.z0)/dem.dz;const ix=Math.max(0,Math.min(dem.nx-2,Math.floor(gx))),iz=Math.max(0,Math.min(dem.nz-2,Math.floor(gz)));const fx=Math.min(1,Math.max(0,gx-ix)),fz=Math.min(1,Math.max(0,gz-iz));const h=(a,b)=>dem.h[b*dem.nx+a]||0;return h(ix,iz)*(1-fx)*(1-fz)+h(ix+1,iz)*fx*(1-fz)+h(ix,iz+1)*(1-fx)*fz+h(ix+1,iz+1)*fx*fz}
 function polyMesh(items,color,y,opacity=1){const posArr=[];for(const it of items){const p=it.p||it;if(!p||p.length<3)continue;const sh=new THREE.Shape(p.map(q=>new THREE.Vector2(q[0],q[1])));const g=new THREE.ShapeGeometry(sh);g.rotateX(Math.PI/2);const pa=g.attributes.position;const idx=g.index?g.index.array:[...Array(pa.count).keys()];for(const i of idx)posArr.push(pa.getX(i),y,-pa.getZ(i));g.dispose()}const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(posArr,3));g.computeVertexNormals();return new THREE.Mesh(g,new THREE.MeshLambertMaterial({color,transparent:opacity<1,opacity,side:THREE.DoubleSide}))}
+
+let roofStats={gable:0,hip:0,flat:0,buildMs:0};
+function flatCap(verts,cols,p,y,roofC){
+ const sh=new THREE.Shape(p.map(q=>new THREE.Vector2(q[0],q[1])));const g=new THREE.ShapeGeometry(sh);g.rotateX(Math.PI/2);
+ const pa=g.attributes.position,idx=g.index?g.index.array:[...Array(pa.count).keys()];
+ for(const i of idx){verts.push(pa.getX(i),y,-pa.getZ(i));cols.push(roofC.r,roofC.g,roofC.b)}g.dispose()}
+function pushRoof(verts,cols,p,base,h,kind,profile,wallC,roofC){
+ // pitched near camera, flat cap far (LOD; rebuilds on tile/era change)
+ const cx=p[0][0],cz=p[0][1];
+ const detail=Math.hypot(cx-pos.x,cz-pos.z)<3800;
+ const r=roofTris(p,{kind,h,base,profile,detail});
+ roofStats[r.type]=(roofStats[r.type]||0)+1;
+ if(r.type==='flat'){flatCap(verts,cols,p,base+h,roofC);return}
+ for(const t of r.tris){verts.push(t[0],t[1],t[2],t[3],t[4],t[5],t[6],t[7],t[8]);
+  const c=t[9]==='wall'?wallC:roofC;
+  for(let k=0;k<3;k++)cols.push(c.r,c.g,c.b)}}
 let buildingMesh=null;
-function buildBuildings(){if(buildingMesh){scene.remove(buildingMesh);buildingMesh.geometry.dispose()}
+function buildBuildings(){const _rt0=performance.now();roofStats={gable:0,hip:0,flat:0,buildMs:0};if(buildingMesh){scene.remove(buildingMesh);buildingMesh.geometry.dispose()}
  const verts=[],cols=[];const c1=new THREE.Color(0xb8a88e),c2=new THREE.Color(0x8a6f55),c3=new THREE.Color(0xa33f2e),tmp=new THREE.Color();
  for(const b of buildings){const by=b.year||b.y||null;if(by&&by>year)continue;if(!by&&!stockVisible(b.p[0][0],b.p[0][1],year))continue;
   const h=b.h||6,base=groundHeight(b.p[0][0],b.p[0][1]);tmp.copy(b.kind&&/school|church|civic/.test(b.kind)?c3:(by&&by<1940?c2:c1));
@@ -235,10 +445,8 @@ function buildBuildings(){if(buildingMesh){scene.remove(buildingMesh);buildingMe
   const p=b.p;for(let i=0;i<p.length;i++){const a=p[i],d=p[(i+1)%p.length];
    verts.push(a[0],base,a[1],d[0],base,d[1],d[0],base+h,d[1],a[0],base,a[1],d[0],base+h,d[1],a[0],base+h,a[1]);
    for(let k=0;k<6;k++)cols.push(tmp.r,tmp.g,tmp.b)}
-  const sh=new THREE.Shape(p.map(q=>new THREE.Vector2(q[0],q[1])));const g=new THREE.ShapeGeometry(sh);g.rotateX(Math.PI/2);
-  const pa=g.attributes.position,idx=g.index?g.index.array:[...Array(pa.count).keys()];
   const roofC=fac&&fac.roof?new THREE.Color(fac.roof):tmp.clone().multiplyScalar(0.55);
-  for(const i of idx){verts.push(pa.getX(i),base+h,-pa.getZ(i));cols.push(roofC.r,roofC.g,roofC.b)}g.dispose();
+  pushRoof(verts,cols,p,base,h,b.kind,fac?fac.profile:'',tmp,roofC);
   // Listing-reference facade dressing (estimated archetype): front door,
   // windows, and porch/deck slab on the road-facing edge. Original geometry;
   // no listing photo or address-specific exterior is reproduced.
@@ -254,19 +462,86 @@ function buildBuildings(){if(buildingMesh){scene.remove(buildingMesh);buildingMe
     if(fac.porch&&year>=1880)slab(1.8,base+2.55,trim);
     if(fac.deck&&year>=1960)slab(2.6,base+0.45,new THREE.Color(0x8a6a4c))}}}
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));g.setAttribute('color',new THREE.Float32BufferAttribute(cols,3));g.computeVertexNormals();
- buildingMesh=new THREE.Mesh(g,new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide}));scene.add(buildingMesh)}
+ buildingMesh=new THREE.Mesh(g,new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide}));scene.add(buildingMesh);roofStats.buildMs=Math.round(performance.now()-_rt0);window.__mitmRoofs=roofStats}
 
 let waterMesh=null;
 function buildWater(){if(waterMesh){scene.remove(waterMesh);waterMesh.geometry.dispose()}
- waterMesh=polyMesh(waterItems,0x2e6f9e,1.2);scene.add(waterMesh)}
-let treeMesh=null;
+ // Per-body surface elevation (W1 bake, DEM-estimated labelled):
+ // polygons at elev_m-260, lines as ribbons on elev_profile.
+ const verts=[];
+ for(const w of waterItems){
+  if(w.line){const p=w.p,wd=(w.width_m||4)/2;
+   for(let i=0;i<p.length-1;i++){const[a1,b1]=p[i],[a2,b2]=p[i+1];
+    let dx=a2-a1,dz=b2-b1;const L=Math.hypot(dx,dz)||1;dx/=L;dz/=L;
+    const nx=-dz*wd,nz=dx*wd;
+    const y1=w.elev_profile?w.elev_profile[i]-260:groundHeight(a1,b1)+0.2;
+    const y2=w.elev_profile?w.elev_profile[i+1]-260:groundHeight(a2,b2)+0.2;
+    verts.push(a1+nx,y1,b1+nz,a1-nx,y1,b1-nz,a2-nx,y2,b2-nz,
+               a1+nx,y1,b1+nz,a2-nx,y2,b2-nz,a2+nx,y2,b2+nz)}}
+  else{const sh=new THREE.Shape(w.p.map(q=>new THREE.Vector2(q[0],q[1])));
+   const g=new THREE.ShapeGeometry(sh);g.rotateX(Math.PI/2);
+   const pa=g.attributes.position,idx=g.index?g.index.array:[...Array(pa.count).keys()];
+   const y=w.elev_m!=null?w.elev_m-260:1.2;
+   for(const i of idx)verts.push(pa.getX(i),y,-pa.getZ(i));g.dispose()}}
+ const g=new THREE.BufferGeometry();
+ g.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));
+ g.computeVertexNormals();
+ waterMesh=new THREE.Mesh(g,new THREE.MeshLambertMaterial({color:0x2e6f9e,transparent:true,opacity:0.94,side:THREE.DoubleSide}));
+ scene.add(waterMesh)}
+function waterSurfaceAt(x,z){let best=null;
+ for(const w of waterItems){if(w.line||w.elev_m==null)continue;
+  const p=w.p;let inside=false;
+  for(let i=0,j=p.length-1;i<p.length;j=i++){
+   const[xi,zi]=p[i],[xj,zj]=p[j];
+   if(((zi>z)!==(zj>z))&&(x<(xj-xi)*(z-zi)/(zj-zi)+xi))inside=!inside}
+  if(inside)best=w.elev_m-260}
+ return best}
+let treeMesh=null,canopyGrid=null;
+const ERA_FOREST=[[1830,.80],[1870,.55],[1900,.18],[1920,.12],[1940,.16],[1960,.20],[1980,.24],[2000,.27],[2026,.29]];
+function eraForest(y){for(let i=1;i<ERA_FOREST.length;i++){const[a,fa]=ERA_FOREST[i-1],[b,fb]=ERA_FOREST[i];
+ if(y<=b)return fa+(fb-fa)*(y-a)/(b-a)}return .29}
+function treeAgeScale(age){if(age<0||age>90)return 0;
+ if(age<40)return .12+.88*(1-Math.exp(-age/14));
+ if(age<70.2)return 1;return Math.max(.35,1-.55*((age-70.2)/19.8))}
 function buildTrees(){if(treeMesh){scene.remove(treeMesh);treeMesh.geometry.dispose();treeMesh.material.dispose()}
- if(!treeData.length)return;
- const inst=new THREE.InstancedMesh(new THREE.ConeGeometry(3.2,10,6),new THREE.MeshLambertMaterial({color:0xffffff}),treeData.length);
+ // Existing yard/wood trees aged by seeded birth + canopy scatter
+ // matched to NLCD TCC satellite coverage (estimated, audited).
+ const eraF=eraForest(year)/eraForest(2026),list=[];
+ treeData.forEach((q,i)=>{const seed=hashU(q[0],q[1]);
+  const birth=2026-Math.min(110,4+(-Math.log(1-seed*.999))*34);
+  let age=year-birth;if(age>90)age=age%45;
+  const sc=treeAgeScale(age);if(sc<=0)return;
+  if(hashU(q[1],q[0])>Math.min(1,eraF*1.6)&&year<2026)return;
+  list.push([q[0],q[1],(q[2]||6)/6*sc,seed])});
+ if(canopyGrid&&canopyGrid.tiles){
+  for(const[k,tile]of Object.entries(canopyGrid.tiles)){
+   const[tx,tz]=k.split('_').map(Number);
+   const cx=tx*4000+2000,cz=tz*4000+2000;
+   if(Math.hypot(cx-pos.x,cz-pos.z)>5200)continue;
+   const grid=tile.grid,n=20,cell=200;
+   for(let i=0;i<grid.length;i++){const tcc=grid[i];if(!tcc)continue;
+    const gx=tx*4000+(i%n)*cell,gz=tz*4000+Math.floor(i/n)*cell;
+    if(Math.hypot(gx-pos.x,gz-pos.z)>2600)continue;
+    const tf=Math.min(.92,tcc/100);
+    let count=Math.min(Math.round(-Math.log(1-tf)*cell*cell/45*eraF),
+                       Math.round(cell*cell/20));
+    for(let t=0;t<count;t++){
+     const seed=hashU(gx*3+t*17,gz*3-t*13),seed2=hashU(gz*5-t*7,gx*5+t*11);
+     const x=gx+seed*cell,z=gz+seed2*cell;
+     const birth=2026-Math.min(110,4+(-Math.log(1-seed*.999))*34);
+     let age=year-birth;if(age>90)age=age%45;
+     const sc=treeAgeScale(age);if(sc<=0)continue;
+     list.push([x,z,sc*(0.8+seed2*0.5),seed])}}}}
+ if(!list.length)return;
+ list.sort((a,b)=>Math.hypot(a[0]-pos.x,a[1]-pos.z)-Math.hypot(b[0]-pos.x,b[1]-pos.z));
+ const cap=Math.min(list.length,70000);
+ const inst=new THREE.InstancedMesh(new THREE.ConeGeometry(3.2,10,6),new THREE.MeshLambertMaterial({color:0xffffff}),cap);
  const m=new THREE.Matrix4(),col=new THREE.Color();
- treeData.forEach((q,i)=>{const s=(q[2]||6)/6;m.makeScale(s,s,s);m.setPosition(q[0],groundHeight(q[0],q[1])+5*s,q[1]);inst.setMatrixAt(i,m);
-  col.setHSL(0.29+((i*37)%17)/220,0.42,0.24+((i*53)%13)/90);inst.setColorAt(i,col)});
- inst.visible=treesOn;treeMesh=inst;scene.add(inst)}
+ for(let i=0;i<cap;i++){const[x,z,s,seed]=list[i];
+  m.makeScale(s,s,s);m.setPosition(x,groundHeight(x,z)+5*s,z);inst.setMatrixAt(i,m);
+  col.setHSL(0.29+seed*0.06,0.42,0.22+seed*0.14);inst.setColorAt(i,col)}
+ inst.visible=treesOn&&region==='mi';treeMesh=inst;scene.add(inst);
+ window.__mitmTrees={rendered:cap,canopy:!!canopyGrid,eraForest:eraForest(year)}}
 let roadMesh=null;
 function buildRoads(){if(roadMesh){scene.remove(roadMesh);roadMesh.geometry.dispose()}
  const verts=[];
@@ -317,22 +592,53 @@ function buildLandmarks(){if(landmarkMesh){scene.remove(landmarkMesh);landmarkMe
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));g.setAttribute('color',new THREE.Float32BufferAttribute(cols,3));g.computeVertexNormals();
  landmarkMesh=new THREE.Mesh(g,new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide}));scene.add(landmarkMesh)}
 const aerialMeshes=new Map(),texLoader=new THREE.TextureLoader();
+const AERIAL_EPOCHS=[[1998,'Michigan_NAPP_1998'],[2005,'Michigan_NAIP_2005'],
+ [2006,'Michigan_NAIP_2006'],[2009,'Michigan_NAIP_2009'],[2010,'Michigan_NAIP_2010'],
+ [2012,'Michigan_NAIP_2012'],[2014,'Michigan_NAIP_2014']];
+function aerialEpoch(y){let e=null;for(const[ey,svc]of AERIAL_EPOCHS)if(y>=ey)e=[ey,svc];return e}
+function mercX(lon){return lon*20037508.34/180}
+function mercY(lat){return Math.log(Math.tan((90+lat)*Math.PI/360))*20037508.34/Math.PI}
+function epochChunkURL(c,svc){
+ const lon0=ORIGIN.lon+c.x/82244.91,lon1=ORIGIN.lon+(c.x+c.w)/82244.91;
+ const lat1=ORIGIN.lat-c.z/111082.29,lat0=ORIGIN.lat-(c.z+c.h)/111082.29;
+ const bbox=[mercX(lon0),mercY(lat0),mercX(lon1),mercY(lat1)].map(v=>v.toFixed(1)).join(',');
+ return 'https://imagery.michigan.gov/server/rest/services/'+svc+
+  '/ImageServer/exportImage?bbox='+bbox+'&bboxSR=3857&imageSR=3857&size=512,512&format=jpg&f=image'}
 function updateAerial(){
- const want=aerialOn&&year>=2015;
+ if(region!=='mi')return;
+ const epoch=year<2015?aerialEpoch(year):null;
+ const want=aerialOn&&(year>=2015||epoch);
+ const note=document.getElementById('aerialnote');
+ if(note)note.textContent=!aerialOn?'Aerial off.':
+  year>=2015?'Aerial: modern USDA NAIP chunks (vintage sampled 2022, per-chunk dates not verified).':
+  epoch?'Aerial epoch '+epoch[0]+' streaming live from State of Michigan imagery ('+
+   (epoch[0]===1998?'USGS NAPP, ground condition 1997–2000':'USDA NAIP public domain')+
+   '); needs connection, not in offline zip.':
+  'No open aerial epoch before 1998 for this region — modelled ground shown. '+
+  'Pre-1998 frames are a maintainer-gated source decision.';
  for(const c of aerialChunks){
-  const cx=c.x+c.w/2,cz=c.z+c.h/2,d=Math.hypot(cx-pos.x,cz-pos.z),key=c.file;
+  const cx=c.x+c.w/2,cz=c.z+c.h/2,d=Math.hypot(cx-pos.x,cz-pos.z),
+   key=c.file+(epoch?'@'+epoch[0]:'');
   if(want&&d<4200&&!aerialMeshes.has(key)){
-   const geo=new THREE.PlaneGeometry(c.w,c.h,16,16);geo.rotateX(-Math.PI/2);
+   // Drape on the DEM: ~42 m vertex spacing matches the 40 m DEM grid
+   // (Tyler QA 2026-12-28), +0.18 m offset above terrain. Era epoch
+   // chunks share this geometry. PH extension view stays flat by design.
+   const segX=Math.max(16,Math.min(56,Math.ceil(c.w/42))),segZ=Math.max(16,Math.min(56,Math.ceil(c.h/42)));
+   const geo=new THREE.PlaneGeometry(c.w,c.h,segX,segZ);geo.rotateX(-Math.PI/2);
    const pa=geo.attributes.position;
    for(let i=0;i<pa.count;i++)pa.setY(i,groundHeight(cx+pa.getX(i),cz+pa.getZ(i))+0.18);
    geo.computeVertexNormals();
    const mat=new THREE.MeshLambertMaterial({color:0x8aa873});
    const mesh=new THREE.Mesh(geo,mat);mesh.position.set(cx,0,cz);scene.add(mesh);
    aerialMeshes.set(key,mesh);
-   texLoader.load('data/'+c.file,t=>{t.colorSpace=THREE.SRGBColorSpace;mat.map=t;mat.color.setHex(0xffffff);mat.needsUpdate=true},undefined,()=>{});
+   texLoader.load(epoch?epochChunkURL(c,epoch[1]):'data/'+c.file,t=>{t.colorSpace=THREE.SRGBColorSpace;mat.map=t;mat.color.setHex(0xffffff);mat.needsUpdate=true},undefined,()=>{});
   }else if((!want||d>6000)&&aerialMeshes.has(key)){
    const mesh=aerialMeshes.get(key);scene.remove(mesh);
    if(mesh.material.map)mesh.material.map.dispose();
+   mesh.geometry.dispose();mesh.material.dispose();aerialMeshes.delete(key)}}
+ for(const[key,mesh]of[...aerialMeshes]){
+  const cur=key.endsWith(epoch?'@'+epoch[0]:'')&&(epoch||!key.includes('@'));
+  if(!cur){scene.remove(mesh);if(mesh.material.map)mesh.material.map.dispose();
    mesh.geometry.dispose();mesh.material.dispose();aerialMeshes.delete(key)}}}
 function rebuildLoaded(){
  buildings=[];roads=[];waterItems=[];treeData=[];
@@ -343,10 +649,10 @@ function rebuildLoaded(){
   else if(layer==='trees'||layer==='trees_listing')treeData.push(...recs);
   else if(layer==='roads'){for(const r of recs){const k=r.src_id+'|'+r.p[0]+'|'+r.p.length;if(!seenR.has(k)){seenR.add(k);roads.push(r)}}}
   else if(layer==='water'){for(const r of recs){const k=r.src_id+'|'+r.p[0]+'|'+r.p.length;if(!seenW.has(k)){seenW.add(k);waterItems.push(r)}}}}
- buildBuildings();buildRoads();buildWater();buildTrees();updateStatus()}
+ buildBuildings();buildRoads();buildWater();buildTrees();updateStatus();if(parity)parity.tilesChanged()}
 let tilesBusy=false;
 async function updateTiles(){
- if(!tileIndex||tilesBusy)return;tilesBusy=true;
+ if(region!=='mi'||!tileIndex||tilesBusy)return;tilesBusy=true;
  try{
   const TM=tileIndex.tile_m,want=new Set();
   for(const[layer,info]of Object.entries(tileIndex.layers)){
@@ -367,6 +673,11 @@ async function updateTiles(){
   if(changed)rebuildLoaded();
  }finally{tilesBusy=false}}
 function updateStatus(){
+ if(region==='ph'&&ph){
+  document.getElementById('status').textContent=
+   `Port Huron flagship region (live-synced, not bundled): ${ph.counts.buildings.toLocaleString()} buildings (${ph.yearKnown.toLocaleString()} documented year, ${ph.yearUnknown.toLocaleString()} unknown-year estimated share) · ${ph.counts.streets.toLocaleString()} street segments · ${ph.counts.addresses.toLocaleString()} addresses · ${ph.counts.trees.toLocaleString()} trees · modern aerial 2015+ · flat extension ground — relief/interiors/traffic in the full Port Huron build`;
+  document.getElementById('perf').textContent=ph.nearBuildings.toLocaleString()+' buildings loaded here';
+  return}
  const tot=tileIndex?tileIndex.layers:null;
  const nb=tot?tot.buildings.count:buildings.length;
  const nt=tot?(tot.trees.count+tot.trees_listing.count):treeData.length;
@@ -377,15 +688,19 @@ const loadmsg=(t,p)=>{const m=document.getElementById('loadmsg');if(m)m.textCont
 async function load(){
  loadmsg('Loading real terrain, buildings, addresses and trees…',25);
  try{await j('data/manifest.json')}catch(e){}
- const [a,p,d,lm,rg,ai,ti]=await Promise.allSettled([j('data/addresses.json'),j('data/pois.json'),j('data/dem_web.json'),j('data/landmarks.json'),j('data/address_ranges.json'),j('data/aerial-index.json'),j('data/tiles/index.json')]);
+ const [a,p,d,lm,rg,ai,ti,pl,lb]=await Promise.allSettled([j('data/addresses.json'),j('data/pois.json'),j('data/dem_web.json'),j('data/landmarks.json'),j('data/address_ranges.json'),j('data/aerial-index.json'),j('data/tiles/index.json'),j('data/places.json'),j('data/labels.json')]);
+ if(pl.status==='fulfilled')window.__mitmPlaces=pl.value;
+ if(lb.status==='fulfilled')contentLabels=(lb.value.labels||[]).filter(l=>l.category&&l.category!=='landmark');
  if(d.status==='fulfilled'){dem=d.value;try{const buf=await(await fetch('data/'+(dem.file||'dem.bin'))).arrayBuffer();const u=new Uint16Array(buf);const step=1;const nx=Math.floor(dem.nx/step),nz=Math.floor(dem.nz/step);const h=new Float32Array(nx*nz);for(let r=0;r<nz;r++)for(let c=0;c<nx;c++){const v=u[(r*step)*dem.nx+c*step];h[r*nx+c]=(v===65535?260:dem.datum_m+v/10)-260}dem={nx,nz,x0:dem.x0,z0:dem.z0,dx:dem.dx*step,dz:dem.dz*step,h}}catch(e){dem=null}}
  // terrain sized/centred from the DEM extent (region rectangle)
  const W=dem?dem.nx*dem.dx:55000,D=dem?dem.nz*dem.dz:59000;
  const cxT=dem?dem.x0+W/2:0,czT=dem?dem.z0+D/2:0;
- const tg=new THREE.PlaneGeometry(W,D,dem?Math.min(220,dem.nx-1):1,dem?Math.min(160,dem.nz-1):1);tg.rotateX(-Math.PI/2);
+ // ~150 m terrain vertex spacing (was ~247x368 m) so the terrain mesh
+ // itself tracks the DEM the aerial drapes on (Tyler QA 2026-12-28).
+ const tg=new THREE.PlaneGeometry(W,D,dem?Math.min(420,Math.round(W/150)):1,dem?Math.min(420,Math.round(D/150)):1);tg.rotateX(-Math.PI/2);
  if(dem){const pa=tg.attributes.position;for(let i=0;i<pa.count;i++)pa.setY(i,groundHeight(cxT+pa.getX(i),czT+pa.getZ(i)));tg.computeVertexNormals()}
  const terrain=new THREE.Mesh(tg,new THREE.MeshLambertMaterial({color:0x6f9a52}));
- terrain.position.set(cxT,0,czT);scene.add(terrain);
+ terrain.position.set(cxT,0,czT);scene.add(terrain);miTerrain=terrain;
  if(lm.status==='fulfilled'){landmarks=lm.value;buildLandmarks();landmarkChips()}
  if(rg.status==='fulfilled')ranges=rg.value;
  if(ai.status==='fulfilled'){aerialChunks=ai.value.chunks||[];updateAerial()}
@@ -394,23 +709,46 @@ async function load(){
  if(ti.status==='fulfilled')tileIndex=ti.value;
  pos.y=groundHeight(pos.x,pos.z)+2;
  loadmsg('Streaming vector tiles and aerial chunks near you…',70);
- await updateTiles();updateStatus();
+ await updateTiles();updateStatus();initParitySystems();initBandSystems();
+ j('data/canopy.json').then(c=>{canopyGrid=c;buildTrees()}).catch(()=>{});
+ bands.loadManifest().catch(()=>{});
  loadmsg('Ready',100);
  const lp=document.getElementById('loading');if(lp)lp.style.display='none';
  const qp=new URLSearchParams(location.search);
- if(qp.has('x')&&qp.has('z')){pos.x=+qp.get('x');pos.z=+qp.get('z');if(qp.has('yaw'))yaw=+qp.get('yaw');
-  if(qp.has('year')){era.value=qp.get('year');era.dispatchEvent(new Event('input'))}
+ if(qp.has('year')){era.value=qp.get('year');era.dispatchEvent(new Event('input'))}
+ if(qp.get('region')==='band'){
+  const lat=+qp.get('lat')||42.2808,lon=+qp.get('lon')||-83.7430;
+  switchRegion('band',{lat,lon,yaw:qp.has('yaw')?+qp.get('yaw'):undefined})
+   .catch(e=>{document.getElementById('status').textContent='Southern counties failed to load: '+e.message});
+ }else if(qp.get('region')==='ph'){
+  const dest=(qp.has('x')&&qp.has('z'))?{x:+qp.get('x'),z:+qp.get('z'),yaw:qp.has('yaw')?+qp.get('yaw'):undefined}:null;
+  switchRegion('ph',dest).catch(e=>{document.getElementById('status').textContent='Port Huron region failed to load: '+e.message});
+ }else if(qp.has('x')&&qp.has('z')){pos.x=+qp.get('x');pos.z=+qp.get('z');if(qp.has('yaw'))yaw=+qp.get('yaw');
   pos.y=groundHeight(pos.x,pos.z)+2;updateTiles();updateAerial()}
  const at=new URLSearchParams(location.search).get('at');if(at)search(at,true);
 }
-function teleport(x,z,label){pos.set(x,groundHeight(x,z)+(fly?120:2),z);if(label)nearLabel=label;document.getElementById('status').textContent=label||'';updateTiles();updateAerial()}
+function teleport(x,z,label){pos.set(x,groundHeight(x,z)+(fly?120:2),z);if(label)nearLabel=label;document.getElementById('status').textContent=label||'';if(region==='ph')phRefresh();else if(region==='band'&&bands)bands.refresh(true);else{updateTiles();updateAerial()}}
+async function teleportBand(hit,label){
+ if(region!=='band')await switchRegion('band',{lat:hit.lat,lon:hit.lon});
+ else if(hit.lat!=null)await bands.enter(hit.lat,hit.lon,label);
+ else{pos.x=hit.x;pos.z=hit.z;await bands.refresh(true);
+  pos.y=groundHeight(pos.x,pos.z)+(fly?120:2)}
+ if(label)nearLabel=label;
+ document.getElementById('status').textContent=label||''}
+const ADDR_CANON={st:'street',str:'street',rd:'road',ave:'avenue',av:'avenue',dr:'drive',ln:'lane',ct:'court',blvd:'boulevard',hwy:'highway',pkwy:'parkway',sq:'square',ter:'terrace',cir:'circle',trl:'trail',pl:'place',n:'north',s:'south',e:'east',w:'west',ne:'northeast',nw:'northwest',se:'southeast',sw:'southwest',mi:'michigan',rr:'route',hc:'route'};
+function addrTokens(t){return String(t||'').toLowerCase().replace(/p\.?\s*o\.?\s*box/g,' box ').replace(/[^a-z0-9]+/g,' ').split(/\s+/).filter(Boolean).map(w=>ADDR_CANON[w]||w)}
+function addrMatch(qT,rT){return qT.every(t=>rT.some(r=>r===t||r.startsWith(t)))}
 function rangeHit(q){
  const m=q.match(/^(\d+)\s+(.+)$/);if(!m)return null;
- const num=+m[1],tokens=m[2].replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(t=>t&&!['st','street','rd','road','ave','avenue','dr','drive','ln','lane','mi','michigan'].includes(t));
+ const num=+m[1];let tokens=addrTokens(m[2]).filter(t=>t!=='michigan');
+ const zip=tokens.find(t=>/^\d{5}$/.test(t));
+ tokens=tokens.filter(t=>!/^\d{5}$/.test(t));
  if(!tokens.length)return null;
  for(const rg of ranges){
-  const name=rg.name.toLowerCase();
-  if(!tokens.every(t=>name.includes(t)))continue;
+  const nameT=rg._nt||(rg._nt=addrTokens(rg.name));
+  if(zip){if(rg.zip_l!==zip&&rg.zip_r!==zip)continue;
+   if(!tokens.some(t=>nameT.includes(t)))continue}
+  else if(!tokens.every(t=>nameT.includes(t)))continue;
   for(const side of ['l','r']){
    const r=rg[side];if(!r)continue;
    const lo=Math.min(r[0],r[1]),hi=Math.max(r[0],r[1]);
@@ -430,25 +768,70 @@ function rangeHit(q){
  return null}
 function search(q,auto){q=(q||'').trim().toLowerCase();const box=document.getElementById('results');box.textContent='';if(!q)return;
  const hits=[];
+ if(region==='ph'&&ph){
+  for(const[n,c]of Object.entries(PH_TOWNS))if(n.toLowerCase().includes(q)){const[x,z]=phXZ(...c);hits.push({label:n,sub:'Port Huron region town',x,z})}
+  for(const a of ph.index.addr)if(a[0].toLowerCase().includes(q))hits.push({label:a[0],sub:'address · Port Huron region',x:a[1],z:a[2]});
+  for(const a of ph.index.named)if(String(a[0]).toLowerCase().includes(q))hits.push({label:String(a[0]),sub:'named place · Port Huron region',x:a[1],z:a[2]});
+  const seenSt=new Set();
+  for(const a of ph.index.streets)if(a[0].toLowerCase().includes(q)&&!seenSt.has(a[0])){seenSt.add(a[0]);hits.push({label:a[0],sub:'street · Port Huron region',x:a[1],z:a[2]})}
+ }else{
  for(const[n,c]of Object.entries(TOWNS))if(n.toLowerCase().includes(q)){const[x,z]=toXZ(...c);hits.push({label:n,sub:'town',x,z})}
  for(const lm of landmarks)if(lm.name.toLowerCase().includes(q))
   hits.push({label:lm.name,sub:`landmark · ${lm.town} · ${lm.year_from?(lm.confidence==='bracketed'?'standing by ':'from ')+lm.year_from:'year not documented'} · ${lm.confidence}`,x:lm.x,z:lm.z,note:lm.basis});
+ for(const l of contentLabels)if(l.title.toLowerCase().includes(q))hits.push({label:l.title,sub:'exhibit label · '+l.category+' · '+l.era+' · '+l.confidence,x:l.x,z:l.z,note:l.text});
  for(const p of pois)if((p.n||p.name||'').toLowerCase().includes(q))hits.push({label:p.n||p.name,sub:p.kind||'place',x:p.x,z:p.z});
- for(const a of addresses)if((a.a||'').toLowerCase().includes(q))hits.push({label:a.a,sub:'address',x:a.x,z:a.z});
+ const qT=addrTokens(q);
+ for(const a of addresses){const rT=a._nt||(a._nt=addrTokens(a.a));
+  if(addrMatch(qT,rT))hits.push({label:a.a,sub:'address',x:a.x,z:a.z,score:(rT[0]===qT[0]?100:0)+qT.length*10-rT.length})}
  const rh=rangeHit(q);if(rh)hits.push(rh);
+ if(bands&&region!=='ph')hits.push(...bands.searchHits(q));
+ }
+ hits.sort((a,b)=>((b.score||0)-(a.score||0))||((a.band?1:0)-(b.band?1:0)));
  hits.slice(0,30).forEach(h=>{const d=document.createElement('div');
   d.textContent=h.label+' ';const sm=document.createElement('small');sm.textContent=h.sub;d.appendChild(sm);
-  d.onclick=()=>{teleport(h.x,h.z,h.label+(h.note?' — '+h.note:''));box.textContent=''};box.appendChild(d)});
- if(auto&&hits[0])teleport(hits[0].x,hits[0].z,hits[0].label+(hits[0].note?' — '+hits[0].note:''));
- if(!hits.length){const d=document.createElement('div');d.textContent='No match in this region yet.';box.appendChild(d)}}
+  const ib=document.createElement('button');ib.className='impbtn';ib.textContent='Improve';
+  ib.onclick=e=>{e.stopPropagation();openWiki('improve',h)};d.appendChild(ib);
+  d.onclick=()=>{if(h.band)teleportBand(h,h.label+(h.note?' — '+h.note:''));else teleport(h.x,h.z,h.label+(h.note?' — '+h.note:''));box.textContent=''};box.appendChild(d)});
+ if(auto&&hits[0]){const h=hits[0];if(h.band)teleportBand(h,h.label+(h.note?' — '+h.note:''));else teleport(h.x,h.z,h.label+(h.note?' — '+h.note:''))}
+ if(bands&&region!=='ph'&&bands.loadSearch&&!bands.searchReady()){
+  const d=document.createElement('div');d.textContent='Loading county-band address index…';box.appendChild(d);
+  bands.loadSearch().then(()=>{if(document.getElementById('q').value.trim().toLowerCase()===q)search(q,auto)})}
+ else if(!hits.length){const d=document.createElement('div');d.textContent='No match in this region yet.';box.appendChild(d)}}
 document.getElementById('go').onclick=()=>search(document.getElementById('q').value);
 document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')search(e.target.value,true)});
 const chips=document.getElementById('chips');
-for(const n of Object.keys(TOWNS)){const b=document.createElement('button');b.textContent=n;b.onclick=()=>{const[x,z]=toXZ(...TOWNS[n]);teleport(x,z,n)};chips.appendChild(b)}
-function landmarkChips(){for(const lm of landmarks){const b=document.createElement('button');b.textContent=lm.name;
- b.title=lm.town+' · '+(lm.year_from?(lm.confidence==='bracketed'?'standing by ':'from ')+lm.year_from:'year not documented')+' · '+lm.confidence;
- b.onclick=()=>teleport(lm.x,lm.z,lm.name+(lm.basis?' — '+lm.basis:''));chips.appendChild(b)}}
-document.querySelectorAll('[data-town]').forEach(b=>b.onclick=()=>{const[x,z]=toXZ(...TOWNS[b.dataset.town]);teleport(x,z,b.dataset.town)});
+function buildChips(){
+ chips.textContent='';
+ if(region==='ph'){
+  for(const n of Object.keys(PH_TOWNS)){const b=document.createElement('button');b.textContent=n;
+   b.onclick=()=>{const[x,z]=phXZ(...PH_TOWNS[n]);teleport(x,z,n)};chips.appendChild(b)}
+  const back=document.createElement('button');back.textContent='← Michigan towns';
+  back.onclick=()=>switchRegion('mi');chips.appendChild(back);
+  return}
+ if(region==='band'){
+  for(const n of Object.keys(BAND_TOWNS)){const b=document.createElement('button');b.textContent=n;
+   b.onclick=()=>teleportBand({lat:BAND_TOWNS[n][0],lon:BAND_TOWNS[n][1]},n);chips.appendChild(b)}
+  const back=document.createElement('button');back.textContent='← Delton towns';
+  back.onclick=()=>switchRegion('mi');chips.appendChild(back);return}
+ for(const n of Object.keys(TOWNS)){const b=document.createElement('button');b.textContent=n;b.onclick=()=>{const[x,z]=toXZ(...TOWNS[n]);teleport(x,z,n)};chips.appendChild(b)}
+ for(const n of ['Detroit','Grand Rapids','Lansing','Ann Arbor','Holland','Pontiac','Flint','Saginaw','Muskegon']){
+  const b=document.createElement('button');b.textContent=n+' ↓';
+  b.title='Southern counties band';
+  b.onclick=()=>teleportBand({lat:BAND_TOWNS[n][0],lon:BAND_TOWNS[n][1]},n);
+  chips.appendChild(b)}
+ for(const lm of landmarks){const b=document.createElement('button');b.textContent=lm.name;
+  b.title=lm.town+' · '+(lm.year_from?(lm.confidence==='bracketed'?'standing by ':'from ')+lm.year_from:'year not documented')+' · '+lm.confidence;
+  b.onclick=()=>teleport(lm.x,lm.z,lm.name+(lm.basis?' — '+lm.basis:''));chips.appendChild(b)}}
+function landmarkChips(){if(region!=='ph')buildChips()}
+buildChips();
+document.querySelectorAll('[data-bandtown]').forEach(b=>b.onclick=()=>{
+ const c=BAND_TOWNS[b.dataset.bandtown];
+ teleportBand({lat:c[0],lon:c[1]},b.dataset.bandtown)});
+document.querySelectorAll('[data-town]').forEach(b=>b.onclick=async()=>{
+ if(region!=='mi')await switchRegion('mi');
+ const[x,z]=toXZ(...TOWNS[b.dataset.town]);teleport(x,z,b.dataset.town)});
+document.getElementById('phwalk').onclick=()=>{
+ switchRegion('ph').catch(e=>{document.getElementById('status').textContent='Port Huron region failed to load (needs connection to /PortHuron/): '+e.message})};
 const dlpanel=document.getElementById('dlpanel');let dlLoaded=false;
 function openDl(){dlpanel.classList.add('open');
  if(dlLoaded)return;dlLoaded=true;
@@ -468,8 +851,8 @@ fetch('https://argutus.party/games/michigan-time-machine/version.json').then(r=>
   document.getElementById('updatebanner').classList.add('open');
   document.getElementById('updatetext').textContent='A newer Michigan Time Machine (v'+v.version+') is live.'}}).catch(()=>{});
 document.getElementById('updateclose').onclick=()=>document.getElementById('updatebanner').classList.remove('open');
-document.getElementById('aerialOn').onchange=e=>{aerialOn=e.target.checked;updateAerial()};
-function setTrees(on){treesOn=on;if(treeMesh)treeMesh.visible=on;document.getElementById('vegOn').checked=on}
+document.getElementById('aerialOn').onchange=e=>{aerialOn=e.target.checked;if(region==='ph')phRefresh(true);else if(region==='band'&&bands)bands.refresh(true);else updateAerial()};
+function setTrees(on){treesOn=on;if(treeMesh)treeMesh.visible=on&&region==='mi';if(ph&&ph.treeMesh)ph.treeMesh.visible=on;if(region==='band'&&bands)bands.refresh(true);document.getElementById('vegOn').checked=on}
 document.getElementById('vegOn').onchange=e=>setTrees(e.target.checked);
 function toggleFly(){fly=!fly;pos.y=groundHeight(pos.x,pos.z)+(fly?120:2);
  document.getElementById('flybtn').textContent='Fly: '+(fly?'on':'off');
@@ -479,7 +862,7 @@ document.getElementById('tod').oninput=e=>setTOD(+e.target.value);setTOD(10);
 document.getElementById('hudtoggle').onclick=()=>document.getElementById('hud').classList.toggle('collapsed');
 document.getElementById('slidertoggle').onclick=()=>document.getElementById('sliders').classList.toggle('open');
 document.getElementById('share').onclick=()=>{const u=new URL(location.href);
- u.search='?x='+Math.round(pos.x)+'&z='+Math.round(pos.z)+'&year='+year+'&yaw='+yaw.toFixed(3);
+ u.search=region==='band'&&bands?('?region=band&lat='+bands.latLon()[0].toFixed(5)+'&lon='+bands.latLon()[1].toFixed(5)+'&year='+year+'&yaw='+yaw.toFixed(3)):('?region='+region+'&x='+Math.round(pos.x)+'&z='+Math.round(pos.z)+'&year='+year+'&yaw='+yaw.toFixed(3));
  const done=()=>{document.getElementById('share').textContent='Link copied';
   setTimeout(()=>document.getElementById('share').textContent='Copy view link',1800)};
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(u.href).then(done).catch(()=>prompt('Copy view link',u.href));
@@ -487,10 +870,17 @@ document.getElementById('share').onclick=()=>{const u=new URL(location.href);
 fetch('/PortHuron/version.json').then(r=>r.json()).then(v=>document.getElementById('phver').textContent='live v'+v.version+', synced').catch(()=>document.getElementById('phver').textContent='Port Huron live');
 const era=document.getElementById('era');
 let eraTimer=null;
+function setEraNote(){
+ document.getElementById('eranote').textContent=region==='ph'&&ph?
+  `Port Huron flagship region: ${ph.yearKnown.toLocaleString()} buildings appear from their documented year; ${ph.yearUnknown.toLocaleString()} unknown-year buildings use the estimated-stock share (${Math.round(eraShare(year)*100)}% shown, labelled estimate). Streets appear from their documented/estimated born year. Modern aerial 2015+ only in this extension view.`:
+  eraNote(year)+` Estimated building stock shown: ${Math.round(eraShare(year)*100)}%.`}
 era.oninput=()=>{year=+era.value;document.getElementById('eraval').textContent=year;
- document.getElementById('eranote').textContent=eraNote(year)+` Estimated building stock shown: ${Math.round(eraShare(year)*100)}%.`;
- clearTimeout(eraTimer);eraTimer=setTimeout(()=>{buildBuildings();buildRoads();buildLandmarks();updateAerial()},120)};
-document.getElementById('eranote').textContent=eraNote(2026)+' Estimated building stock shown: 100%.';
+ setEraNote();
+ clearTimeout(eraTimer);eraTimer=setTimeout(()=>{
+  if(region==='ph')phRefresh(true);
+  else if(region==='band'&&bands)bands.eraChanged();
+  else{buildBuildings();buildRoads();buildLandmarks();buildWater();buildTrees();updateAerial();if(parity)parity.eraChanged()}},120)};
+setEraNote();
 const keys={};
 function setBar(hidden){document.body.classList.toggle('barhidden',hidden);
  document.getElementById('barhide').setAttribute('aria-expanded',String(!hidden));
@@ -505,7 +895,9 @@ addEventListener('keydown',e=>{const t=e.target.tagName;
  if(e.code==='KeyF')toggleFly();
  if(e.code==='KeyH')setBar(!document.body.classList.contains('barhidden'));
  if(e.code==='KeyT')setTrees(!treesOn);
- if(e.key==='Escape'){dlpanel.classList.remove('open');document.getElementById('results').textContent=''}});
+ if(e.code==='KeyG'&&region==='band'&&bands)document.getElementById('status').textContent='Ghosts '+(bands.toggleGhosts()?'on (estimated stock)':'off');
+ else if(parity&&(e.code==='KeyG'||e.code==='KeyE'||e.code==='KeyI'))parity.key(e.code);
+ if(e.key==='Escape'){dlpanel.classList.remove('open');document.getElementById('wikpanel').classList.remove('open');document.getElementById('results').textContent=''}});
 addEventListener('keyup',e=>{keys[e.code]=0;keys[e.key.toLowerCase()]=0});
 let drag=null;const pointers=new Map();let pinchD=0;
 canvas.addEventListener('pointerdown',e=>{pointers.set(e.pointerId,[e.clientX,e.clientY]);drag=[e.clientX,e.clientY];
@@ -541,13 +933,213 @@ hold('tup',v=>touchUp=v);hold('tdown',v=>touchDown=v);
 document.getElementById('tfly').onclick=toggleFly;
 document.getElementById('tspeed').onclick=()=>{speedMul=speedMul>=4?0.5:speedMul*2;
  document.getElementById('status').textContent='Speed x'+speedMul};
+// ---------- Port Huron flagship region adapter ----------
+// One Time Machine: Michigan regions are the extension; Port Huron is
+// the flagship. Walk transports here in-page. Data is fetched live
+// same-origin from /PortHuron/data/... only on transport, so it stays
+// synced with the flagship build and is never rebaked or bundled.
+// Adapter layers: buildings (documented years; unknown-year by
+// labelled estimated-stock share), streets (born-year gate), water,
+// trees (2 km tiles near camera), modern aerial (1 km chunks, 2015+),
+// address/named/street search. Named cuts in this extension view:
+// flat diorama ground (DEM relief stays in the full build — dem.bin
+// is 69.7 MB served uncompressed), interiors/traffic/weather/ghosts/
+// heroes/era-aerial epochs stay in the full Port Huron build.
+async function loadPH(){
+ if(ph)return ph;
+ const st=document.getElementById('status');
+ st.textContent='Transporting to Port Huron flagship region — loading live data from /PortHuron/ …';
+ const man=await fetch('/PortHuron/data/manifest.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('manifest '+r.status);return r.json()});
+ const V='?v='+man.data_version;
+ const pj=n=>fetch('/PortHuron/data/'+n+V).then(r=>{if(!r.ok)throw new Error(n+' '+r.status);return r.json()});
+ const [bld,streets,water,index,treesIndex]=await Promise.all(
+  [pj('buildings.json'),pj('streets.json'),pj('water.json'),pj('index.json'),pj('trees-index.json')]);
+ const bucket=(items,pt)=>{const m=new Map();
+  for(const it of items){const[x,z]=pt(it);const k=Math.floor(x/4000)+'_'+Math.floor(z/4000);
+   if(!m.has(k))m.set(k,[]);m.get(k).push(it)}return m};
+ const centroid=flat=>{let x=0,z=0;const n=flat.length/2;
+  for(let i=0;i<flat.length;i+=2){x+=flat[i];z+=flat[i+1]}return[x/n,z/n]};
+ ph={manifest:man,V,kinds:bld.kinds,buildings:bld.b,streets:streets.segments||[],
+  water:water.water||[],index,treesIndex,
+  counts:man.counts,yearUnknown:man.counts.buildings_unknown_year,
+  yearKnown:man.counts.buildings-man.counts.buildings_unknown_year,
+  nearBuildings:0,treeMesh:null,vectorMeshes:[]};
+ ph.bBuckets=bucket(ph.buildings,r=>centroid(r[4]));
+ ph.sBuckets=bucket(ph.streets,r=>r.pts[Math.floor(r.pts.length/2)]);
+ ph.wBuckets=bucket(ph.water,r=>centroid(r[1]));
+ ph.wBig=ph.water.filter(r=>{const f=r[1];let mnx=1e18,mxx=-1e18,mnz=1e18,mxz=-1e18;
+  for(let i=0;i<f.length;i+=2){mnx=Math.min(mnx,f[i]);mxx=Math.max(mxx,f[i]);mnz=Math.min(mnz,f[i+1]);mxz=Math.max(mxz,f[i+1])}
+  return Math.hypot(mxx-mnx,mxz-mnz)>5000});
+ phGroup=new THREE.Group();phGroup.visible=false;scene.add(phGroup);
+ const W=PHF.x1-PHF.x0,D=PHF.z1-PHF.z0;
+ const ground=new THREE.Mesh(new THREE.PlaneGeometry(W,D),
+  new THREE.MeshLambertMaterial({color:0x6f9a52}));
+ ground.rotation.x=-Math.PI/2;ground.position.set((PHF.x0+PHF.x1)/2,0,(PHF.z0+PHF.z1)/2);
+ phGroup.add(ground);
+ const sheet=new THREE.Mesh(new THREE.PlaneGeometry(W,D),
+  new THREE.MeshLambertMaterial({color:0x1d4e63,transparent:true,opacity:0.9}));
+ sheet.rotation.x=-Math.PI/2;sheet.position.set((PHF.x0+PHF.x1)/2,-0.25,(PHF.z0+PHF.z1)/2);
+ phGroup.add(sheet);
+ return ph}
+function setMiVisible(v){
+ for(const m of[buildingMesh,roadMesh,waterMesh,landmarkMesh,miTerrain])if(m)m.visible=v;
+ if(treeMesh)treeMesh.visible=v&&treesOn;
+ for(const m of aerialMeshes.values())m.visible=v}
+async function switchRegion(to,dest){
+ if(to===region&&!dest)return;
+ if(region==='mi')miPos={x:pos.x,z:pos.z,yaw};
+ else if(region==='ph')phPos={x:pos.x,z:pos.z,yaw};
+ if(to==='ph'){
+  await loadPH();
+  region='ph';setMiVisible(false);phGroup.visible=true;
+  const d=dest||phPos||(()=>{const[x,z]=phXZ(...PH_TOWNS['Port Huron']);return{x,z,yaw:Math.PI/2}})();
+  pos.set(d.x,0,d.z);if(d.yaw!=null)yaw=d.yaw;
+  nearLabel='Port Huron — flagship region';
+  buildChips();setEraNote();phRefresh(true);updateStatus();
+ }else if(to==='band'){
+  if(!bands)initBandSystems();
+  region='band';if(phGroup)phGroup.visible=false;setMiVisible(false);
+  const d=dest||{lat:42.2808,lon:-83.7430};
+  await bands.enter(d.lat,d.lon,d.label||'Southern counties');
+  if(d.yaw!=null)yaw=d.yaw;
+  buildChips();setEraNote();
+ }else{
+  region='mi';if(phGroup)phGroup.visible=false;if(bands)bands.exit();setMiVisible(true);
+  const d=dest||miPos||(()=>{const[x,z]=toXZ(...TOWNS.Delton);return{x,z}})();
+  pos.set(d.x,0,d.z);if(d.yaw!=null)yaw=d.yaw;
+  nearLabel='Delton';buildChips();setEraNote();
+  updateTiles();updateAerial();updateStatus();
+ }
+ pos.y=groundHeight(pos.x,pos.z)+(fly?120:2);
+ document.getElementById('phwalk').textContent=region==='ph'?'← Michigan towns':'Walk';
+ if(region==='band')document.getElementById('status').textContent=document.getElementById('status').textContent;
+ document.getElementById('results').textContent='';if(parity)parity.regionChanged()}
+function phNearBuckets(map,radius){
+ const out=[];
+ for(const[k,items]of map){
+  const[bx,bz]=k.split('_').map(Number);
+  if(Math.hypot((bx+0.5)*4000-pos.x,(bz+0.5)*4000-pos.z)<radius)out.push(...items)}
+ return out}
+function phBuildVector(){
+ for(const m of ph.vectorMeshes){phGroup.remove(m);m.geometry.dispose();m.material.dispose()}
+ ph.vectorMeshes=[];
+ // buildings
+ roofStats={gable:0,hip:0,flat:0,buildMs:0};const _rt0=performance.now();
+ const recs=phNearBuckets(ph.bBuckets,5600);
+ const verts=[],cols=[],tmp=new THREE.Color();
+ const cHouse=new THREE.Color(0xb8a88e),cOld=new THREE.Color(0x8a6f55),
+  cCivic=new THREE.Color(0xa33f2e),cInd=new THREE.Color(0x8d9299),cCom=new THREE.Color(0xc0a878);
+ let shown=0;
+ for(const[h,kindIdx,by,side,flat]of recs){
+  const cx=flat[0],cz=flat[1];
+  if(by){if(by>year)continue}
+  else if(!stockVisible(cx,cz,year))continue; // unknown-year: labelled estimated share
+  shown++;
+  const kind=ph.kinds[kindIdx]||'';
+  tmp.copy(/church|school|civic|government|library|hospital|fire/.test(kind)?cCivic:
+   /industrial|warehouse|storage|utility/.test(kind)?cInd:
+   /retail|commercial|office|hotel|food/.test(kind)?cCom:(by&&by<1940?cOld:cHouse));
+  const p=[];for(let i=0;i<flat.length;i+=2)p.push([flat[i],flat[i+1]]);
+  for(let i=0;i<p.length;i++){const a=p[i],d=p[(i+1)%p.length];
+   verts.push(a[0],0,a[1],d[0],0,d[1],d[0],h,d[1],a[0],0,a[1],d[0],h,d[1],a[0],h,a[1]);
+   for(let k=0;k<6;k++)cols.push(tmp.r,tmp.g,tmp.b)}
+  const roofC=tmp.clone().multiplyScalar(0.55);
+  pushRoof(verts,cols,p,0,h,kind,'',tmp,roofC)}
+ ph.nearBuildings=shown;roofStats.buildMs=Math.round(performance.now()-_rt0);window.__mitmRoofs=roofStats;
+ const bg=new THREE.BufferGeometry();
+ bg.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));
+ bg.setAttribute('color',new THREE.Float32BufferAttribute(cols,3));
+ bg.computeVertexNormals();
+ const bm=new THREE.Mesh(bg,new THREE.MeshLambertMaterial({vertexColors:true,side:THREE.DoubleSide}));
+ phGroup.add(bm);ph.vectorMeshes.push(bm);
+ // streets (segments; footways/driveways/lots stay in the full build)
+ const sverts=[];
+ for(const seg of phNearBuckets(ph.sBuckets,5600)){
+  if(seg.born&&seg.born>year)continue;
+  const p=seg.pts,wd=(seg.width||6)/2;
+  for(let i=0;i<p.length-1;i++){const[a1,b1]=p[i],[a2,b2]=p[i+1];
+   let dx=a2-a1,dz=b2-b1;const L=Math.hypot(dx,dz)||1;dx/=L;dz/=L;
+   const nx=-dz*wd,nz=dx*wd;
+   sverts.push(a1+nx,0.35,b1+nz,a1-nx,0.35,b1-nz,a2-nx,0.35,b2-nz,
+    a1+nx,0.35,b1+nz,a2-nx,0.35,b2-nz,a2+nx,0.35,b2+nz)}}
+ const sg=new THREE.BufferGeometry();
+ sg.setAttribute('position',new THREE.Float32BufferAttribute(sverts,3));
+ sg.computeVertexNormals();
+ const sm=new THREE.Mesh(sg,new THREE.MeshLambertMaterial({color:0x555a5e,side:THREE.DoubleSide}));
+ phGroup.add(sm);ph.vectorMeshes.push(sm);
+ // water polygons
+ const witems=[...phNearBuckets(ph.wBuckets,7000),...ph.wBig];
+ const wseen=new Set(),wpolys=[];
+ for(const[name,flat]of witems){if(wseen.has(flat))continue;wseen.add(flat);
+  const p=[];for(let i=0;i<flat.length;i+=2)p.push([flat[i],flat[i+1]]);wpolys.push({p})}
+ const wm=polyMesh(wpolys,0x2e6f9e,0.4);phGroup.add(wm);ph.vectorMeshes.push(wm);
+ phBuildAt={x:pos.x,z:pos.z}}
+function phUpdateAerial(){
+ const want=aerialOn&&year>=2015&&region==='ph';
+ const cx0=Math.floor(pos.x/1000),cz0=Math.floor(pos.z/1000);
+ for(let cx=cx0-4;cx<=cx0+4;cx++)for(let cz=cz0-4;cz<=cz0+4;cz++){
+  const key=cx+'_'+cz,ccx=cx*1000+500,ccz=cz*1000+500;
+  if(Math.hypot(ccx-pos.x,ccz-pos.z)>4200)continue;
+  if(cx<ph.manifest.cx0||cx>=ph.manifest.cx1||cz<ph.manifest.cz0||cz>=ph.manifest.cz1)continue;
+  if(want&&!phAerialMeshes.has(key)){
+   const geo=new THREE.PlaneGeometry(1000,1000);geo.rotateX(-Math.PI/2);
+   const mat=new THREE.MeshLambertMaterial({color:0x8aa873});
+   const mesh=new THREE.Mesh(geo,mat);mesh.position.set(ccx,0.18,ccz);
+   phGroup.add(mesh);phAerialMeshes.set(key,mesh);
+   texLoader.load('/PortHuron/data/aerial/'+key+'.jpg'+ph.V,
+    t=>{t.colorSpace=THREE.SRGBColorSpace;mat.map=t;mat.color.setHex(0xffffff);mat.needsUpdate=true},
+    undefined,()=>{})}}
+ for(const[key,mesh]of[...phAerialMeshes]){
+  const[cx,cz]=key.split('_').map(Number);
+  if(!want||Math.hypot(cx*1000+500-pos.x,cz*1000+500-pos.z)>6000){
+   phGroup.remove(mesh);if(mesh.material.map)mesh.material.map.dispose();
+   mesh.geometry.dispose();mesh.material.dispose();phAerialMeshes.delete(key)}}}
+let phTreesBusy=false;
+async function phUpdateTrees(){
+ if(!ph||phTreesBusy)return;phTreesBusy=true;
+ try{
+  const want=ph.treesIndex.tiles.filter(([tx,tz])=>
+   Math.hypot(tx*2000+1000-pos.x,tz*2000+1000-pos.z)<3600);
+  const missing=want.filter(([tx,tz])=>!phTreeTiles.has(tx+'_'+tz));
+  if(missing.length){
+   const got=await Promise.allSettled(missing.map(([tx,tz])=>
+    fetch('/PortHuron/data/trees/'+tx+'_'+tz+'.json'+ph.V).then(r=>r.json())));
+   got.forEach((g,i)=>{if(g.status==='fulfilled')
+    phTreeTiles.set(missing[i][0]+'_'+missing[i][1],g.value.t||[])})}
+  const list=[];
+  for(const[tx,tz]of want){const t=phTreeTiles.get(tx+'_'+tz);if(t)list.push(...t)}
+  if(ph.treeMesh){phGroup.remove(ph.treeMesh);ph.treeMesh.geometry.dispose();
+   ph.treeMesh.material.dispose();ph.treeMesh=null}
+  if(list.length){
+   const inst=new THREE.InstancedMesh(new THREE.ConeGeometry(3.2,10,6),
+    new THREE.MeshLambertMaterial({color:0xffffff}),list.length);
+   const m=new THREE.Matrix4(),q=new THREE.Quaternion(),sc=new THREE.Vector3(),
+    pv=new THREE.Vector3(),col=new THREE.Color();
+   list.forEach((t,i)=>{const s=Math.max(t[2]||6,1.2)/6,h=t[4]||8;
+    sc.set(s,h/10,s);pv.set(t[0],h/2,t[1]);m.compose(pv,q,sc);
+    inst.setMatrixAt(i,m);
+    col.setHSL(0.29+((i*37)%17)/220,0.42,0.24+((i*53)%13)/90);inst.setColorAt(i,col)});
+   inst.visible=treesOn;ph.treeMesh=inst;phGroup.add(inst)}
+ }finally{phTreesBusy=false}}
+function phRefresh(force){
+ if(!ph||region!=='ph')return;
+ if(force||!phBuildAt||Math.hypot(pos.x-phBuildAt.x,pos.z-phBuildAt.z)>1800)phBuildVector();
+ phUpdateAerial();phUpdateTrees();updateStatus()}
+// phwalk button doubles as the way back when already in Port Huron
+document.getElementById('phwalk').onclick=()=>{
+ const to=region==='ph'?'mi':'ph';
+ switchRegion(to).catch(e=>{document.getElementById('status').textContent=
+  'Port Huron region failed to load (needs connection to /PortHuron/): '+e.message})};
+
 let last=performance.now(),lastAerial=0,lastAerialPos=[0,0],lastHud=0,padPrev=[],padEraT=0;
 const labelEls=new Map();
 function updateLabels(){
  const box=document.getElementById('labels'),want=new Map();
  const cand=[];
- for(const[n,c]of Object.entries(TOWNS)){const[x,z]=toXZ(...c);cand.push([n,x,z])}
- for(const lm of landmarks)cand.push([lm.name,lm.x,lm.z]);
+ if(region==='band'){/* band labels via status/search; town labels need TM local coords from bands module */}
+ else if(region==='ph'){for(const[n,c]of Object.entries(PH_TOWNS)){const[x,z]=phXZ(...c);cand.push([n,x,z])}}
+ else{for(const[n,c]of Object.entries(TOWNS)){const[x,z]=toXZ(...c);cand.push([n,x,z])}
+ for(const lm of landmarks)cand.push([lm.name,lm.x,lm.z])}
  for(const[n,x,z]of cand){const d=Math.hypot(x-pos.x,z-pos.z);if(d<2600)want.set(n,[x,z,d])}
  const sorted=[...want.entries()].sort((a,b)=>a[1][2]-b[1][2]).slice(0,24);
  const keep=new Set(sorted.map(([n])=>n));
@@ -568,7 +1160,7 @@ function padTick(dt){
  yaw-=rx*dt*2.4;pitch=Math.max(-1.45,Math.min(1.45,pitch-ry*dt*1.8));
  const pressed=i=>!!(bt[i]&&bt[i].pressed),edge=i=>pressed(i)&&!padPrev[i];
  if(edge(0)){const r=document.querySelector('#results div');if(r)r.click()} // A: first search result
- if(edge(1)){dlpanel.classList.remove('open');document.getElementById('results').textContent=''} // B: close
+ if(edge(1)){dlpanel.classList.remove('open');document.getElementById('wikpanel').classList.remove('open');document.getElementById('results').textContent=''} // B: close
  if(edge(2))toggleFly(); // X
  if(edge(3)){const hud=document.getElementById('hud');hud.classList.toggle('collapsed'); // Y teleport menu
   if(!hud.classList.contains('collapsed'))document.getElementById('q').focus()}
@@ -579,7 +1171,9 @@ function padTick(dt){
  if(pressed(6))pos.y-=28*speedMul*dt*0.9; // LT down (fly)
  if(pressed(7))pos.y+=28*speedMul*dt*0.9; // RT up (fly)
  if(edge(12))setTrees(!treesOn); // D-pad up trees/bushes
- if(edge(14)){aerialOn=!aerialOn;document.getElementById('aerialOn').checked=aerialOn;updateAerial()} // D-pad left aerial
+ if(edge(14)){aerialOn=!aerialOn;document.getElementById('aerialOn').checked=aerialOn;if(region==='ph')phRefresh(true);else if(region==='band'&&bands)bands.refresh(true);else updateAerial()} // D-pad left aerial
+ if(edge(15))openWiki('improve'); // D-pad right improve this place
+ if(edge(13)){if(region==='band'&&bands)document.getElementById('status').textContent='Ghosts '+(bands.toggleGhosts()?'on (estimated stock)':'off');else if(parity)parity.padEdge(13)} // D-pad down ghosts
  if(edge(9))document.getElementById('sliders').classList.toggle('open'); // Start
  if(edge(8))setBar(!document.body.classList.contains('barhidden')); // Back
  padPrev=bt.map(b=>!!b.pressed);
@@ -591,23 +1185,188 @@ function frame(now){requestAnimationFrame(frame);const dt=Math.min(0.05,(now-las
  const sp=(keys.shift?260:28)*speedMul*dt;
  let f=(keys.w||keys.arrowup?1:0)-(keys.s||keys.arrowdown?1:0)-joyVec[1]+pf;
  let s=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+joyVec[0]+ps;
- pos.x+=(Math.sin(yaw)*f+Math.cos(yaw)*s)*sp;pos.z+=(Math.cos(yaw)*f-Math.sin(yaw)*s)*sp;
+ // facing F=(sin yaw,cos yaw) x-east/z-south; right hand R=(-cos yaw,sin yaw)
+ pos.x+=(Math.sin(yaw)*f-Math.cos(yaw)*s)*sp;pos.z+=(Math.cos(yaw)*f+Math.sin(yaw)*s)*sp;
  if(fly){if(keys.Space||touchUp)pos.y+=sp*0.9;if(keys.KeyC||touchDown)pos.y-=sp*0.9;
   pos.y=Math.max(groundHeight(pos.x,pos.z)+1.2,Math.min(900,pos.y))}
  else pos.y=groundHeight(pos.x,pos.z)+2;
  if(now-lastHud>250){lastHud=now;
   const dirs=['N','NE','E','SE','S','SW','W','NW'];
-  document.getElementById('compass').textContent=dirs[Math.round(((yaw%(Math.PI*2))+Math.PI*2)%(Math.PI*2)/(Math.PI/4))%8];
+  const bearing=((180-yaw*180/Math.PI)%360+360)%360; // clockwise from north
+  document.getElementById('compass').textContent=dirs[Math.round(bearing/45)%8];
   document.getElementById('near').textContent=nearLabel;
-  const lat=ORIGIN.lat-pos.z/111082.29,lon=ORIGIN.lon+pos.x/82244.91;
+  const[lat,lon]=region==='band'&&bands?bands.latLon():
+   region==='ph'?[PHF.origin_lat-pos.z/PHF.mLat,PHF.origin_lon+pos.x/PHF.mLon]
+   :[ORIGIN.lat-pos.z/111082.29,ORIGIN.lon+pos.x/82244.91];
   document.getElementById('coords').textContent=lat.toFixed(5)+'°N · '+Math.abs(lon).toFixed(5)+'°W · '+year;
   updateLabels()}
  camera.position.copy(pos);camera.rotation.order='YXZ';camera.rotation.y=yaw+Math.PI;camera.rotation.x=pitch;
- if(now-lastAerial>1500&&Math.hypot(pos.x-lastAerialPos[0],pos.z-lastAerialPos[1])>400){lastAerial=now;lastAerialPos=[pos.x,pos.z];updateAerial();updateTiles()}
+ if(now-lastAerial>1500&&Math.hypot(pos.x-lastAerialPos[0],pos.z-lastAerialPos[1])>400){lastAerial=now;lastAerialPos=[pos.x,pos.z];if(region==='ph')phRefresh();else if(region==='band'&&bands)bands.refresh();else{updateAerial();updateTiles();buildTrees()}}
+ if(parity&&region!=='band')parity.tick(dt);
+ if(bands&&region==='band')bands.tick(dt);
  renderer.render(scene,camera)}
 requestAnimationFrame(frame);load();
+// ---------- Wikipedia-style contribute (rules v1.3.0) ----------
+// Improve a place from local knowledge, or create a region from
+// nothing. Proposals match pipeline/proposal_schema.json and enter a
+// review queue (Gord first reviewer, Tyler final approver); nothing
+// publishes itself. Local knowledge = oral-history tier, never
+// silently documented. Nostr proposals are append-only regular
+// events, kind 1837 (Michigan statehood year; regular range, no
+// Argutus/NIP collision found 2026-12-28), signed in the
+// contributor's signer extension — never an nsec paste form.
+// relay.argutus.party writes are whitelist-only and nostr-rs-relay
+// cannot express per-kind exemptions (verified 2026-12-28), so relay
+// publish is attempted honestly and a refusal still leaves the
+// signed-event export + GitHub paths, which work today.
+const WIKI_KIND=1837,WIKI_RELAY='wss://relay.argutus.party';
+let wikiMode='improve',wikiProposal=null,wikiSigned=null;
+const wikEl=id=>document.getElementById(id);
+function wikiSlug(t){return (t||'proposal').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,48)||'proposal'}
+function wikiLatLon(x,z){return region==='band'&&bands?bands.latLon():region==='ph'?
+ [PHF.origin_lat-z/PHF.mLat,PHF.origin_lon+x/PHF.mLon]:
+ [ORIGIN.lat-z/111082.29,ORIGIN.lon+x/82244.91]}
+function openWiki(mode,hit){
+ wikiMode=mode||'improve';
+ wikEl('wikImprove').style.display=wikiMode==='improve'?'':'none';
+ wikEl('wikCreate').style.display=wikiMode==='create'?'':'none';
+ wikEl('wikTabImprove').classList.toggle('on',wikiMode==='improve');
+ wikEl('wikTabCreate').classList.toggle('on',wikiMode==='create');
+ if(wikiMode==='improve'){
+  if(hit){wikEl('impTarget').value=hit.label;
+   wikEl('impCurrent').value=hit.sub||'';
+   wikiProposal=null}
+  else if(!wikEl('impTarget').value){
+   let best=null,bd=1e18;
+   if(region==='mi')for(const lm of landmarks){const d=Math.hypot(lm.x-pos.x,lm.z-pos.z);
+    if(d<bd){bd=d;best=lm}}
+   if(best&&bd<3000){wikEl('impTarget').value=best.name;
+    wikEl('impCurrent').value=(best.year_from?('from '+best.year_from):'year not documented')+' · '+best.confidence+' · '+best.town}
+   else wikEl('impTarget').value=nearLabel||'';
+  }}
+ wikEl('wikpanel').classList.add('open');
+ const f=wikiMode==='improve'?wikEl('impField'):wikEl('crName');
+ if(f&&matchMedia('(pointer:fine)').matches)f.focus()}
+function wikiValidate(p){
+ const errs=[];
+ if(!p.contributor.name)errs.push('your name or handle is required (no anonymous edits)');
+ if(!p.basis||p.basis.trim().length<20)errs.push('basis must state how you know (20+ characters, your own words)');
+ if(p.confidence_tier==='documented'&&!p.citation)
+  errs.push('documented tier requires a citation (checkable primary source); local knowledge alone is oral_history');
+ if(p.kind!=='region_claim'&&!String(p.proposed_value||'').trim())
+  errs.push('proposed value is required');
+ if(p.kind==='region_claim'&&!p.target.label)errs.push('region name is required');
+ const blob=JSON.stringify(p);
+ if(/\b\d{3}[-. ]\d{3}[-. ]\d{4}\b/.test(blob))errs.push('personal-data tripwire: phone-number-like string');
+ if(/[\w.+-]+@[\w-]+\.[\w.]+/.test(blob))errs.push('personal-data tripwire: email-like string');
+ if(/\bnsec1[0-9a-z]+\b/.test(blob))errs.push('never submit an nsec (private key)');
+ return errs}
+function buildProposal(){
+ const name=wikEl('wikName').value.trim(),gh=wikEl('wikGithub').value.trim()||null;
+ const now=new Date().toISOString();
+ let p;
+ if(wikiMode==='create'){
+  const rname=wikEl('crName').value.trim();
+  p={schema_version:1,id:wikiSlug(rname)+'-region-'+Date.now().toString(36),
+   kind:'region_claim',region:wikiSlug(rname),
+   target:{type:'region',label:rname,record_id:null,field:null,lat:null,lon:null},
+   current_value:null,
+   proposed_value:{towns:wikEl('crTowns').value.trim(),
+    anchor:wikEl('crAnchor').value.trim(),box_or_radius:wikEl('crBox').value.trim(),
+    sources:wikEl('crSources').value.trim(),
+    approval_gate:'publish (rules v1.3.0 s15)'},
+   basis:wikEl('crBasis').value.trim(),confidence_tier:'oral_history',
+   citation:null,contributor:{name,github:gh,nostr_pubkey:null,agent:null},
+   created_at:now,status:'proposed',sample:false,supersedes:null,reverts:null,review:null};
+ }else{
+  const[lat,lon]=wikiLatLon(pos.x,pos.z);
+  const citeT=wikEl('impCiteTitle').value.trim(),citeU=wikEl('impCiteUrl').value.trim();
+  p={schema_version:1,
+   id:wikiSlug(wikEl('impTarget').value)+'-'+Date.now().toString(36),
+   kind:'correction',
+   region:region==='ph'?'port-huron':'delton-kalamazoo-battle-creek',
+   target:{type:'place',label:wikEl('impTarget').value.trim(),record_id:null,
+    field:wikEl('impField').value.trim()||null,
+    lat:+lat.toFixed(6),lon:+lon.toFixed(6)},
+   current_value:wikEl('impCurrent').value.trim()||null,
+   proposed_value:wikEl('impProposed').value.trim(),
+   basis:wikEl('impBasis').value.trim(),
+   confidence_tier:wikEl('impTier').value,
+   citation:(citeT||citeU)?{title:citeT||null,url:citeU||null,
+    archive_or_publisher:null,date:null,identifier:null,rights:null}:null,
+   contributor:{name,github:gh,nostr_pubkey:null,agent:null},
+   created_at:now,status:'proposed',sample:false,supersedes:null,reverts:null,review:null};
+ }
+ const errs=wikiValidate(p);
+ if(errs.length){wikiProposal=null;
+  wikEl('wikmsg').textContent='Not ready:\n- '+errs.join('\n- ');
+  wikEl('wikjson').value='';return null}
+ wikiProposal=p;wikiSigned=null;
+ wikEl('wikjson').value=JSON.stringify(p,null,1);
+ const title=encodeURIComponent('[proposal] '+p.target.label+' ('+p.kind+', '+p.confidence_tier+')');
+ const body=encodeURIComponent('Time Machine improvement proposal (rules v1.3.0). Review queue: Gord first, Tyler final.\n\n```json\n'+JSON.stringify(p,null,1)+'\n```');
+ wikEl('wikGithubLink').href='https://github.com/NerdTyler/Michigan-time-machine/issues/new?title='+title+'&body='+body;
+ wikEl('wikmsg').textContent='Proposal built and valid against the schema rules. It is NOT submitted yet — use GitHub issue, download the JSON, or sign with your Nostr extension.';
+ return p}
+function wikiDownload(obj,name){
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,1)],{type:'application/json'}));
+ a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+async function wikiSignPublish(){
+ const p=wikiProposal||buildProposal();if(!p)return;
+ if(!window.nostr||!window.nostr.signEvent){
+  wikEl('wikmsg').textContent='No Nostr signer extension found in this browser, so nothing was signed or submitted. Working paths today: GitHub issue button, or download the proposal JSON. Signing always happens in your signer — never paste an nsec into this page.';
+  return}
+ try{
+  const pubkey=await window.nostr.getPublicKey();
+  p.contributor.nostr_pubkey=pubkey;
+  const ev=await window.nostr.signEvent({kind:WIKI_KIND,
+   created_at:Math.floor(Date.now()/1000),
+   tags:[['t','time-machine-proposal'],['t',p.region],
+    ['proposal',p.id],['tier',p.confidence_tier]],
+   content:JSON.stringify(p)});
+  wikiSigned=ev;wikEl('wikjson').value=JSON.stringify(ev,null,1);
+  wikEl('wikmsg').textContent='Signed kind '+WIKI_KIND+' event '+ev.id.slice(0,12)+'… Publishing to '+WIKI_RELAY+' …';
+  const ok=await new Promise(resolve=>{
+   let done=false;const ws=new WebSocket(WIKI_RELAY);
+   const fin=v=>{if(!done){done=true;try{ws.close()}catch(e){}resolve(v)}};
+   ws.onopen=()=>ws.send(JSON.stringify(['EVENT',ev]));
+   ws.onmessage=m=>{try{const d=JSON.parse(m.data);
+    if(d[0]==='OK'&&d[1]===ev.id)fin(d[2]?['accepted','']:['refused',String(d[3]||'')])}catch(e){}};
+   ws.onerror=()=>fin(['error','websocket error']);
+   setTimeout(()=>fin(['timeout','no relay answer in 8s']),8000)});
+  if(ok[0]==='accepted')
+   wikEl('wikmsg').textContent='Published to '+WIKI_RELAY+' (kind '+WIKI_KIND+', event '+ev.id.slice(0,12)+'…). It now sits in the review queue — Gord first reviewer, Tyler final approver. Nothing publishes to the map without review.';
+  else{
+   wikEl('wikmsg').textContent='Signed, but the relay did not accept it ('+ok[0]+(ok[1]?': '+ok[1]:'')+'). relay.argutus.party writes are whitelist-only today and cannot exempt one kind, so this path is gated — your signed event is downloading now; attach it to a GitHub issue or keep it for the queue. Nothing was submitted to the map.';
+   wikiDownload(ev,p.id+'-signed-event.json')}
+ }catch(e){wikEl('wikmsg').textContent='Signing failed ('+e.message+'). Nothing was submitted. GitHub issue and JSON download still work.'}}
+wikEl('improveBtn').onclick=()=>openWiki('improve');
+wikEl('createBtn').onclick=()=>openWiki('create');
+wikEl('createBtn2').onclick=()=>openWiki('create');
+wikEl('dlImprove').onclick=()=>{dlpanel.classList.remove('open');openWiki('improve')};
+wikEl('dlCreate').onclick=()=>{dlpanel.classList.remove('open');openWiki('create')};
+wikEl('wikTabImprove').onclick=()=>openWiki('improve');
+wikEl('wikTabCreate').onclick=()=>openWiki('create');
+wikEl('wikclose').onclick=()=>wikEl('wikpanel').classList.remove('open');
+wikEl('wikpanel').addEventListener('click',e=>{if(e.target===wikEl('wikpanel'))wikEl('wikpanel').classList.remove('open')});
+wikEl('wikBuild').onclick=buildProposal;
+wikEl('wikSign').onclick=wikiSignPublish;
+wikEl('wikDownload').onclick=()=>{const p=wikiSigned||wikiProposal||buildProposal();
+ if(p)wikiDownload(p,(wikiSigned?wikiProposal.id+'-signed-event':wikiProposal.id)+'.json')};
+wikEl('wikCopy').onclick=()=>{const p=wikiProposal||buildProposal();if(!p)return;
+ const t=JSON.stringify(wikiSigned||p,null,1);
+ if(navigator.clipboard&&navigator.clipboard.writeText)
+  navigator.clipboard.writeText(t).then(()=>wikEl('wikmsg').textContent='Proposal JSON copied. Paste it into a GitHub issue to submit.')
+   .catch(()=>prompt('Copy proposal JSON',t));
+ else prompt('Copy proposal JSON',t)};
+if(new URLSearchParams(location.search).get('contribute')==='create')openWiki('create');
+else if(new URLSearchParams(location.search).has('contribute'))openWiki('improve');
+
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))
+ navigator.serviceWorker.register('sw.js').catch(()=>{});
 if(window.PHTMMuseum)PHTMMuseum.init({
- teleportTo:({x,z,label})=>{teleport(x,z,label);
+ teleportTo:async({x,z,label})=>{if(region!=='mi')await switchRegion('mi');teleport(x,z,label);
   const lm=landmarks.reduce((best,l)=>{const d=Math.hypot(l.x-x,l.z-(z-55));return d<best[0]?[d,l]:best},[1e9,null])[1];
   if(lm)yaw=Math.atan2(lm.x-pos.x,lm.z-pos.z)},
  setYear:y=>{era.value=y;era.dispatchEvent(new Event('input'))},
