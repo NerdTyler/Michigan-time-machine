@@ -1,6 +1,6 @@
 # Michigan Time Machine — Hastings landmarks (research lane)
 
-Prepared 2026-12-28 for Tyler's order "expand to hastings" (2026-12-28).
+Prepared 2026-12-28 for the maintainer's order "expand to hastings" (2026-12-28).
 Research only; not site data. Editor must match each candidate to an OSM
 footprint before shipping. Hastings is the Barry County seat on the
 Thornapple River, approx. 42.646, -85.292 (task brief).

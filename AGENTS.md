@@ -1,7 +1,7 @@
 # AGENTS.md — Michigan Time Machine
 
 You are contributing to a museum-grade, 1:1, era-aware replica of
-Michigan. Identity (Tyler, 2026-12-28): Michigan Time Machine is an
+Michigan. Identity (the maintainer, 2026-12-28): Michigan Time Machine is an
 EXTENSION of the Port Huron Time Machine for people outside Port
 Huron — one Time Machine, Port Huron the flagship/home region
 getting specific love (bespoke depth, hero models, interiors, era

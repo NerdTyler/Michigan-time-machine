@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generic band vector bake for Michigan Time Machine bottom-up expansion.
 
-Tyler order 2026-12-29 "expand the map, start from the bottom and work
+the maintainer order 2026-12-29 "expand the map, start from the bottom and work
 up"; Band 1 revised scope same day: full county extents of 10 counties
 (Berrien, Cass, St. Joseph, Branch, Hillsdale, Lenawee, Monroe,
 Van Buren, Jackson, Washtenaw) only -- no Wayne/Kalamazoo/Calhoun/

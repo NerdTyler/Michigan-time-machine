@@ -1,6 +1,6 @@
 # Tree canopy coverage + aging — design
 
-Tyler orders 2026-12-28: "make sure trees create the same type of
+the maintainer orders 2026-12-28: "make sure trees create the same type of
 coverage as the sat images", "and age the same [era slider]",
 "you can estimate, but get the sat images accurate with the tree
 coverage". Estimated model explicitly approved; priority is

@@ -9,7 +9,7 @@ its address ranges are documented potential ranges; the renderer
 interpolates a searched number along the segment and labels the result
 estimated. No individual address is fabricated as a record.
 
-Scope (expanded 2026-12-28, Tyler: Kalamazoo + Battle Creek added):
+Scope (expanded 2026-12-28, the maintainer: Kalamazoo + Battle Creek added):
 segments from Kalamazoo County (26077) and Calhoun County (26025)
 addrfeat intersecting the region bbox, deduped by TLID+range keeping
 the longest street-name variant. Calhoun has no county address-point

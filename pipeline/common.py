@@ -1,6 +1,6 @@
 """Shared constants/helpers for the Delton Time Machine data pipeline.
 
-Extent (Tyler orders 2026-12-27 + 2026-12-28 "add kalamazoo county" /
+Extent (the maintainer orders 2026-12-27 + 2026-12-28 "add kalamazoo county" /
 "i want kalamazoo and battle creek added"): Delton / Prairieville /
 Banfield / Plainwell + Kalamazoo County + City of Battle Creek, MI.
 County/city bboxes verified Census TIGERweb Jan 1 2026 vintage

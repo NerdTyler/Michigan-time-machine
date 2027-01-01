@@ -206,7 +206,7 @@ for key, n in [("buildings", len(b)), ("roads", len(r_uniq)), ("water", len(w_un
                ("address_ranges_tiger", len(rg)), ("aerial_chunks", ai["count"])]:
     check(man["counts"].get(key) == n, f"manifest count {key}={man['counts'].get(key)} == file {n}")
 
-# bottom-up band 1: 10 new counties cap (Tyler 2026-12-29)
+# bottom-up band 1: 10 new counties cap (the maintainer 2026-12-29)
 _band_path=os.path.join(SITE_DATA,"bands","band1","manifest.json")
 if os.path.exists(_band_path):
     _band=json.load(open(_band_path))
@@ -229,7 +229,7 @@ if os.path.exists(_band_path):
     _w_elev=[r for r in w if r.get("elev_m") is not None]
     check(len(_w_elev)==len(w),f"detail water elev_m on all records {len(_w_elev)}/{len(w)}")
 
-# bottom-up band 2: next 10 counties (Tyler 2026-12-29)
+# bottom-up band 2: next 10 counties (the maintainer 2026-12-29)
 _band2_path=os.path.join(SITE_DATA,"bands","band2","manifest.json")
 if os.path.exists(_band2_path):
     _b2=json.load(open(_band2_path))
@@ -241,7 +241,7 @@ if os.path.exists(_band2_path):
     check(_b2.get("counts",{}).get("landmarks")==40,
           f"band2 landmarks={_b2.get('counts',{}).get('landmarks')}")
 
-# bottom-up band 3: next 10 counties (Tyler 2026-12-30)
+# bottom-up band 3: next 10 counties (the maintainer 2026-12-30)
 _band3_path=os.path.join(SITE_DATA,"bands","band3","manifest.json")
 if os.path.exists(_band3_path):
     _b3=json.load(open(_band3_path))

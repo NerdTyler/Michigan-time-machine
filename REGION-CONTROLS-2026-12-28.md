@@ -1,13 +1,13 @@
 # Michigan Time Machine — Port Huron in-map + controls fix, 2026-12-28
 
-Tyler report (2026-12-28 14:04 ET): "why does the port huron one
+the maintainer report (2026-12-28 14:04 ET): "why does the port huron one
 open the port huron page instead of transporting to port huron
 region of the map. also why are the controls left and right backwards"
 
 ## Diagnosis (parent, from source)
 1. Port Huron: regions card Walk is a plain link href="/PortHuron/"
    (site/index.html:177); Port Huron data was never in the Michigan
-   map — registry card + live version sync only. Tyler's original
+   map — registry card + live version sync only. the maintainer's original
    order was Port Huron included in proper place, kept up to date
    from the Port Huron source. Fix = in-map region transport.
 2. Controls: z-south frame sign error. At yaw=0 camera faces +z
@@ -44,7 +44,7 @@ region of the map. also why are the controls left and right backwards"
 ## Phase log
 - 2026-12-28 14:04 ET: report received, diagnosis above, lane out.
 
-## Architecture ruling (Tyler, 2026-12-28 14:08 ET)
+## Architecture ruling (the maintainer, 2026-12-28 14:08 ET)
 "i want the michigan timemachine to be an extension of the port
 huron one. just meant for people outside of port huron with port
 huron getting specific love"
@@ -120,5 +120,5 @@ version.json 0.4.0, live index sha256 1439080e... == local, manifest
 0.4.0 counts 203,704/868/48, zip range 206, PH data endpoints 200
 (aerial range 206), siblings games/PortHuron/root hashes unchanged
 from pre-deploy baseline. Screenshots NOT taken (renderer blocked,
-same as v0.3.0); Tyler QA owed: D key + mouse look feel, Walk to
+same as v0.3.0); the maintainer QA owed: D key + mouse look feel, Walk to
 Port Huron and back, Deck/phone.

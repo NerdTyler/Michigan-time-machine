@@ -42,7 +42,7 @@ never be merged directly.
   detail pass. DEM is bare-earth 3DEP dynamic service, ~10 m.
 - No interiors, no era layers, no Street View reference pass yet.
 
-## Expanded search 2026-12-27 (Tyler: "Expand your search i guess?")
+## Expanded search 2026-12-27 (the maintainer: "Expand your search i guess?")
 - Addresses 631 -> 19,384: Barry County AddressPoints (8,796 in bbox,
   Barry County Open Data licence: non-exclusive limited revocable
   use/reproduce/distribute) + Allegan County address points (10,390,
@@ -59,7 +59,7 @@ never be merged directly.
 - Year-built: no free bulk route found. County parcel layers carry no
   year field; Regrid $300/$500/$150 per county, 56-75% coverage,
   derivative use allowed, raw redistribution forbidden — paid decision
-  for Tyler. Sanborn LOC public domain: Plainwell 6 editions/14 sheets,
+  for the maintainer. Sanborn LOC public domain: Plainwell 6 editions/14 sheets,
   Otsego 6/23, Richland 3/3 (1884-1931); Delton/Martin/Hickory Corners/
   Prairieville/Banfield no LOC edition found. Historic aerial free
   backbone USGS EarthExplorer (1937+ frames, NAPP/DOQQ 1992+1998 MI);
@@ -69,7 +69,7 @@ never be merged directly.
   internal-only, NG911 restricted, Michigan not in USDOT NAD.
 
 ## Realtor / listing exterior reference 2026-12-27
-Tyler order: realtor pages may be used especially for outside images and
+the maintainer order: realtor pages may be used especially for outside images and
 tree placement. Aggregate town-level look-notes only (Delton, Plainwell,
 Prairieville, Banfield/Johnstown; ~20 deduped listing observations,
 current-market/for-sale biased): style, siding/roof material, porch/deck/
@@ -104,7 +104,7 @@ rules v1.2.0 in CONTRIBUTING.md section 1.7).
   in raw/trees_removed_2026-12-28.json, never deployed.
 
 ## Kalamazoo County + Battle Creek expansion 2026-12-28 (v0.2.0)
-Tyler: "add kalamazoo county" / "i want kalamazoo and battle creek
+the maintainer: "add kalamazoo county" / "i want kalamazoo and battle creek
 added". Extent lon -85.78..-85.12, lat 42.05..42.58 (union of slice-1
 bbox, Kalamazoo County bbox + 0.01, Battle Creek city bbox + 0.01,
 rounded outward; rectangle includes neighbouring-county fringes).
@@ -166,7 +166,7 @@ verified unchanged.
 - GHCN station USC00203661 HASTINGS added (1893-2026 documented).
 
 ## Bottom-up southern counties sources (v1.0.0, 2026-12-29)
-Tyler cap: exactly 10 NEW counties this run — Berrien, Cass,
+the maintainer cap: exactly 10 NEW counties this run — Berrien, Cass,
 St Joseph, Branch, Hillsdale, Lenawee, Monroe, Van Buren,
 Jackson, Washtenaw. Wayne/Detroit is county 11 and was not
 started. Full county extents clipped to Census TIGERweb county

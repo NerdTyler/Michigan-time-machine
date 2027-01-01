@@ -90,7 +90,7 @@ def main():
     canopy=json.load(open(os.path.join(B,"canopy.json")))
     manifest={
       "band":1,"name":"Southern counties (bottom-up, 10 new counties)",
-      "counties":COUNTIES,"county_cap_note":"Tyler 2026-12-29: 10 counties for right now only; Wayne is county 11, not started",
+      "counties":COUNTIES,"county_cap_note":"the maintainer 2026-12-29: 10 counties for right now only; Wayne is county 11, not started",
       "bbox":vec.get("bbox_wsen"),"frame":vec.get("frame"),
       "layers":layers,"counts":counts,
       "point_files":vec.get("point_files"),

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Adapter logic test against Port Huron source data (read-only):
 bucket radius, era gates, search — mirrors site/index.html ph adapter.
-Not a render test; screenshots remain Tyler QA (renderer blocked)."""
+Not a render test; screenshots remain the maintainer QA (renderer blocked)."""
 import json, math, pathlib, sys
 PH = pathlib.Path.home() / "workspace/port-huron-diorama/site/data"
 fails = []

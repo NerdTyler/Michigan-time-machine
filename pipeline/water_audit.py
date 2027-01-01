@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Water accuracy audit, Michigan Time Machine (Tyler 2026-12-28).
+"""Water accuracy audit, Michigan Time Machine (the maintainer 2026-12-28).
 
 Measures, from shipped data + DEM, how wrong the current renderer is:
 site/index.html buildWater() draws every water polygon/line as a flat

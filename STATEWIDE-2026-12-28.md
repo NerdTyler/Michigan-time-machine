@@ -1,6 +1,6 @@
 # Statewide Michigan Time Machine, 2026-12-28
 
-Tyler order 2026-12-28 20:55 ET: "no, make all of michigan
+the maintainer order 2026-12-28 20:55 ET: "no, make all of michigan
 accurate, this is an entire map of the state"
 
 Supersedes region-by-region-only growth: Michigan Time Machine is

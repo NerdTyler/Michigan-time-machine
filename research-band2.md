@@ -1,6 +1,6 @@
 # Michigan Time Machine - Band 2 Landmarks/Labels Research
 
-Date: 2026-12-29. Order: Tyler, 2026-12-29 12:59 ET, "Do the next 10" (EXPAND-BAND2-2026-12-29.md). Counties (exact 10): Wayne, Ottawa, Kent, Ionia, Eaton, Ingham, Livingston, Oakland, Macomb, St. Clair. Rules: CONTRIBUTING.md v1.3.0. Status: research/staged only; coordinator merges; nothing museum-bound until Tyler says so.
+Date: 2026-12-29. Order: the maintainer, 2026-12-29 12:59 ET, "Do the next 10" (EXPAND-BAND2-2026-12-29.md). Counties (exact 10): Wayne, Ottawa, Kent, Ionia, Eaton, Ingham, Livingston, Oakland, Macomb, St. Clair. Rules: CONTRIBUTING.md v1.3.0. Status: research/staged only; coordinator merges; nothing museum-bound until the maintainer says so.
 
 ## Method and limits
 
@@ -352,11 +352,11 @@ year_from is the standing fabric / site-opening year stated in basis, not instit
 
 ## Tour proposal
 
-Band 2: Lakes, Capitals and County Seats (proposal) - Holland Harbor Light (Big Red) (Holland), Meyer May House (Grand Rapids), Fallasburg Covered Bridge (Lowell), Ionia County Courthouse (Ionia), Eaton County Courthouse (Courthouse Square Museum) (Charlotte), Michigan State Capitol (Lansing), Livingston County Courthouse (Howell), Strand Theatre (Pontiac), Macomb County Building (Mount Clemens), St. Clair Inn (St. Clair). Proposal only; coordinator/Tyler approve routing and era presentation.
+Band 2: Lakes, Capitals and County Seats (proposal) - Holland Harbor Light (Big Red) (Holland), Meyer May House (Grand Rapids), Fallasburg Covered Bridge (Lowell), Ionia County Courthouse (Ionia), Eaton County Courthouse (Courthouse Square Museum) (Charlotte), Michigan State Capitol (Lansing), Livingston County Courthouse (Howell), Strand Theatre (Pontiac), Macomb County Building (Mount Clemens), St. Clair Inn (St. Clair). Proposal only; coordinator/the maintainer approve routing and era presentation.
 
 ## Cut / gated leads not in staged JSON
 
-- James McColl House, Yale (St. Clair): Queen Anne, erected 1899, marker L870, NRHP 85000170 - but a private house (sold/restored as a residence 2019), so cut under the private-home boundary; revisit only as a marker-label with Tyler/reviewer approval, no interior/address-identifiable modelling. Sources: https://www.hmdb.org/m.asp?m=154915 accessed 2026-12-29; https://npgallery.nps.gov/AssetDetail/NRIS/85000170 accessed 2026-12-29. Note one local article erroneously says built 1985 - conflict preserved, marker/NRHP 1899 stands.
+- James McColl House, Yale (St. Clair): Queen Anne, erected 1899, marker L870, NRHP 85000170 - but a private house (sold/restored as a residence 2019), so cut under the private-home boundary; revisit only as a marker-label with the maintainer/reviewer approval, no interior/address-identifiable modelling. Sources: https://www.hmdb.org/m.asp?m=154915 accessed 2026-12-29; https://npgallery.nps.gov/AssetDetail/NRIS/85000170 accessed 2026-12-29. Note one local article erroneously says built 1985 - conflict preserved, marker/NRHP 1899 stands.
 - Fort Gratiot Light / Port Huron sites: excluded, flagship depth area.
 - Selfridge ANGB / museum (Macomb), The Henry Ford/Greenfield Village (Wayne), Holland Museum, Grand Rapids Public Museum, R.E. Olds Transportation Museum, Troy Historic Village, Algonac/Chris-Craft sites: identified but not researched to citation bar in this lane; do not invent anchors/dates.
 

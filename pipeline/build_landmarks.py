@@ -15,7 +15,7 @@ Cut for this slice (named, not silent): Eesley Mill and Bridge Street
 Elementary (no footprint match in shipped data), W.K. Kellogg Manor
 (no anchor in shipped data), Otsego churches/library (next town slice).
 
-2026-12-28 expansion (Tyler: Kalamazoo + Battle Creek added): curated
+2026-12-28 expansion (the maintainer: Kalamazoo + Battle Creek added): curated
 Kalamazoo County + Battle Creek landmarks from
 research-kalamazoo-battlecreek.md (32 candidates, documented 28 /
 estimated 4; Street View was not viewed). Shipped below: those with a

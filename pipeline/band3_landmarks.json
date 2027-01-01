@@ -15,7 +15,7 @@
    "Saginaw",
    "Newaygo"
   ],
-  "note": "Staged data, coordinator merges. p null: coordinator anchors to nearest building footprint. lat/lon anchors approx./estimated (marker coords rounded where cited); dimensions estimated unless basis says documented. Street View was NOT viewed. Library of Michigan searches QUEUED per Tyler - credential not used or asked. Commercial sites (Bronner's, Holz Brucke, Cadillac House, Gerber) labelled honestly, plain-text names only."
+  "note": "Staged data, coordinator merges. p null: coordinator anchors to nearest building footprint. lat/lon anchors approx./estimated (marker coords rounded where cited); dimensions estimated unless basis says documented. Street View was NOT viewed. Library of Michigan searches QUEUED per the maintainer - credential not used or asked. Commercial sites (Bronner's, Holz Brucke, Cadillac House, Gerber) labelled honestly, plain-text names only."
  },
  "landmarks": [
   {

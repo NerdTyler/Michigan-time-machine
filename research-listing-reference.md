@@ -1,6 +1,6 @@
 # Realtor / listing exterior reference — aggregate sample, 2026-12-27
 
-Tyler order, 2026-12-27 16:58 EST: "You can also use realtor pages
+the maintainer order, 2026-12-27 16:58 EST: "You can also use realtor pages
 especially for outside images and tree placement."
 
 ## Method and boundary

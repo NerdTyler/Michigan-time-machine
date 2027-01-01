@@ -1,4 +1,4 @@
-// Michigan Time Machine — bottom-up county bands (Tyler 2026-12-29:
+// Michigan Time Machine — bottom-up county bands (the maintainer 2026-12-29:
 // "expand the map, start from the bottom and work up"; cap 10 new
 // counties this run). Band data: TM frame lon0=-85.5 lat0=44 k0=1
 // (statewide design), 4 km vector tiles, 8 km DEM tiles, aerial
@@ -570,7 +570,7 @@ export function initBands(ctx){
   updateStatus()}
  function exit(){S.active=false;S.group.visible=false}
 
- // Address search normalization (Tyler 2026-12-30: all addresses
+ // Address search normalization (the maintainer 2026-12-30: all addresses
  // searchable): abbreviation/directional/ZIP variants match.
  const ADDR_CANON={st:'street',str:'street',rd:'road',ave:'avenue',av:'avenue',
   dr:'drive',ln:'lane',ct:'court',blvd:'boulevard',hwy:'highway',

@@ -1,10 +1,10 @@
 # Michigan Time Machine - Band 3 Landmarks/Labels Research
 
-Date: 2026-12-30. Counties (exact 10): Clinton, Shiawassee, Genesee, Lapeer, Muskegon, Montcalm, Gratiot, Sanilac, Saginaw, Newaygo. Rules: CONTRIBUTING.md v1.3.0. Status: research/staged only; coordinator merges; nothing museum-bound until Tyler says so.
+Date: 2026-12-30. Counties (exact 10): Clinton, Shiawassee, Genesee, Lapeer, Muskegon, Montcalm, Gratiot, Sanilac, Saginaw, Newaygo. Rules: CONTRIBUTING.md v1.3.0. Status: research/staged only; coordinator merges; nothing museum-bound until the maintainer says so.
 
 ## Method and limits
 
-Primary/official sources first (NRHP nominations and NPS records, Michigan historical markers, USCG Historian, Naval Vessel Register, state/county/city histories, institution histories); SAH Archipedia and tertiary summaries used as finding aids/corroboration only, and where a tier rests on tertiary/institution-date support alone it is marked estimated (Gerber plant fabric). Confidence tiers documented / bracketed / estimated are never blended; conflicts are preserved in each basis rather than resolved by fiat. **Street View was NOT viewed** in this lane; no Street View, facade, or screenshot claims are made. **Library of Michigan searches are QUEUED per Tyler** - no credential was used or asked for. Private-home boundary: public house-museums and the Port Sanilac keeper dwelling are exterior-only records; no address-identifiable interiors. Indigenous history: general-area acknowledgment only where published sources mention it (Flint, Muskegon, Saginaw, Newaygo museum contexts); no pinpointing, no burial treatment, detailed treatment requires tribal consultation. Commercial sites (Bronner's, Holz Brucke, Cadillac House, Gerber) are labelled honestly as commercial, plain-text names only, no logos/trade dress, superlatives labelled as marketing claims.
+Primary/official sources first (NRHP nominations and NPS records, Michigan historical markers, USCG Historian, Naval Vessel Register, state/county/city histories, institution histories); SAH Archipedia and tertiary summaries used as finding aids/corroboration only, and where a tier rests on tertiary/institution-date support alone it is marked estimated (Gerber plant fabric). Confidence tiers documented / bracketed / estimated are never blended; conflicts are preserved in each basis rather than resolved by fiat. **Street View was NOT viewed** in this lane; no Street View, facade, or screenshot claims are made. **Library of Michigan searches are QUEUED per the maintainer** - no credential was used or asked for. Private-home boundary: public house-museums and the Port Sanilac keeper dwelling are exterior-only records; no address-identifiable interiors. Indigenous history: general-area acknowledgment only where published sources mention it (Flint, Muskegon, Saginaw, Newaygo museum contexts); no pinpointing, no burial treatment, detailed treatment requires tribal consultation. Commercial sites (Bronner's, Holz Brucke, Cadillac House, Gerber) are labelled honestly as commercial, plain-text names only, no logos/trade dress, superlatives labelled as marketing claims.
 
 ## Counts
 
@@ -323,18 +323,18 @@ year_from is the standing fabric / site-opening year stated in basis, not instit
 
 ## Tour proposal
 
-Band 3: Carriage Towns, Lumber Ports and the Thumb (proposal) - Paine-Gillam-Scott House (Clinton County Historical Museum) (St. Johns), Steam Railroading Institute / Pere Marquette 1225 (Owosso), Durant-Dort Factory One (Flint), Lapeer County Courthouse (Lapeer), USS Silversides (SS-236) (Muskegon), Montcalm County Courthouse (County Building) (Stanton), Sanilac County Courthouse (Sandusky), Castle Museum of Saginaw County History (Castle Station) (Saginaw), Holz Brucke (Frankenmuth Covered Bridge) (Frankenmuth), Heritage Museum of Newaygo County (Newaygo). Proposal only; coordinator/Tyler approve routing and era presentation.
+Band 3: Carriage Towns, Lumber Ports and the Thumb (proposal) - Paine-Gillam-Scott House (Clinton County Historical Museum) (St. Johns), Steam Railroading Institute / Pere Marquette 1225 (Owosso), Durant-Dort Factory One (Flint), Lapeer County Courthouse (Lapeer), USS Silversides (SS-236) (Muskegon), Montcalm County Courthouse (County Building) (Stanton), Sanilac County Courthouse (Sandusky), Castle Museum of Saginaw County History (Castle Station) (Saginaw), Holz Brucke (Frankenmuth Covered Bridge) (Frankenmuth), Heritage Museum of Newaygo County (Newaygo). Proposal only; coordinator/the maintainer approve routing and era presentation.
 
 ## Cut / gated leads not in staged JSON
 
 - Center Avenue Historic District: Bay City, Bay County - outside the exact 10 band-3 counties; do not stage under Saginaw. Source found in search: https://www.baycitymi.gov/DocumentCenter/View/492/Center-Avenue-Study-Report-Part-1-PDF accessed 2026-12-30.
 - Sanilac Petroglyphs: Indigenous rock carvings mentioned in county museum material - acknowledgment-only, no pinpointing/rendering without tribal consultation; not staged as a landmark anchor.
 - Hardy Dam (1931, Newaygo), Wright Opera House Block (Alma), Shiawassee County Courthouse (Corunna), Buick City/Buick Gallery fabric, Frankenmuth Bavarian Inn/Zehnder's: identified but not researched to citation bar in this lane or cut for the 40-count; do not invent anchors/dates.
-- Private houses in Lexington/Frankenmuth/Center Ave-style districts: cut under private-home boundary; revisit only as marker-labels with Tyler/reviewer approval, no interior/address-identifiable modelling.
+- Private houses in Lexington/Frankenmuth/Center Ave-style districts: cut under private-home boundary; revisit only as marker-labels with the maintainer/reviewer approval, no interior/address-identifiable modelling.
 
 ## Open items for coordinator/reviewer
 
 1. Footprint-match all p-null anchors; replace estimated coords/dims with measured geometry.
 2. Resolve gates before era rendering: bracketed completion years, moved-building provenance (Crossroads/Heritage/Sanilac villages), locomotive/submarine/ship site dates, Castle/Sloan/MMA later massing, Gerber plant fabric years, Croswell bridge surviving fabric, active-utility presentation (Saginaw Water Works, Croton Dam, Gerber).
-3. Library of Michigan queued searches (Sanborn/city directories/newspapers) remain Tyler-gated; several bracketed years are the named targets when that queue opens.
+3. Library of Michigan queued searches (Sanborn/city directories/newspapers) remain the maintainer-gated; several bracketed years are the named targets when that queue opens.
 4. No edits were made to site files, manifest, or version files in this lane.

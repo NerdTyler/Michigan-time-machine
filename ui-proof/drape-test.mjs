@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Deterministic aerial-drape test (Tyler QA 2026-12-28): satellite
+// Deterministic aerial-drape test (the maintainer QA 2026-12-28): satellite
 // chunks must sit on the terrain height map. Replicates groundHeight()
 // bilinear sampling over the shipped 40 m DEM and asserts chunk vertex
 // Y == groundHeight + 0.18, reporting max between-vertex deviation at

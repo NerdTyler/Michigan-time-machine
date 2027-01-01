@@ -73,7 +73,7 @@ check("edge(15))openWiki('improve')" in src, "gamepad D-pad right improve")
 check("ib.textContent='Improve'" in src, "search-result Improve buttons")
 check("documented tier requires a citation" in src
       and "oral_history" in src, "client validator mirrors tier law")
-# pitched roofs (Tyler QA 2026-12-28)
+# pitched roofs (the maintainer QA 2026-12-28)
 check("function roofTris" in src and "ROOF_FLAT_KINDS" in src,
       "pitched roof generator present")
 check(src.count("pushRoof(verts,cols,p,") >= 2,
@@ -87,7 +87,7 @@ bundled = [p.name for p in (ROOT / "site/data").iterdir()
 check(not [b for b in bundled if b in ("buildings.json", "streets.json")],
       "no Port Huron data files bundled in Michigan site/data")
 
-# bottom-up 10-county band (Tyler 2026-12-29)
+# bottom-up 10-county band (the maintainer 2026-12-29)
 _bands=(ROOT/"site/bands.js").read_text() if (ROOT/"site/bands.js").exists() else ""
 check("bands.js" in src and "initBands" in src and "data-bandtown" in src,
       "southern counties band wired (module + town buttons)")

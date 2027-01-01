@@ -1,6 +1,6 @@
 # Michigan Time Machine — Band 1 southern tier landmarks/labels (research lane)
 
-Prepared 2026-12-29. Tyler order 10:59 ET "expand the map, start from the
+Prepared 2026-12-29. the maintainer order 10:59 ET "expand the map, start from the
 bottom and work up"; 11:00 ET limit: 10 NEW counties only — Berrien, Cass,
 St. Joseph, Branch, Hillsdale, Lenawee, Monroe, Van Buren, Jackson,
 Washtenaw. No Wayne/Detroit. Rules version 1.3.0 (CONTRIBUTING.md §§1-2).

@@ -1,6 +1,6 @@
 # Michigan <- Port Huron feature parity: inventory + design (phase 1)
 
-Tyler order 2026-12-28 14:11 ET. Systems parity, not bespoke-content
+the maintainer order 2026-12-28 14:11 ET. Systems parity, not bespoke-content
 parity: Port Huron flagship keeps specific love; Michigan regions get
 the same capabilities, content depth follows attention. No dead
 buttons. Rules: CONTRIBUTING v1.2.0. Phase 2 gated: REGION-CONTROLS
@@ -96,7 +96,7 @@ load >2MB gzip excl. aerial; per-slice tile payload measured.
    estimated labelled.
 8. Era aerial epochs — USGS/NAIP historic + Michigan SWOOP open
    epochs; aerial fades to modelled ground where no epoch exists
-   (PH aerial-era law); pay-once frames = Tyler decision.
+   (PH aerial-era law); pay-once frames = the maintainer decision.
 9. Interiors/basements/style — archetype plans by era/type labelled
    estimated, style persistence (some keep old style), I key +
    gamepad A/B; private-home boundary: no address-identifiable
@@ -142,4 +142,4 @@ ranked order: checkpoint each, validate.py extended, wiring audit,
 private scan, package, deploy rsync route, live-verify
 version/hash/counts/siblings. A system that cannot honestly work on
 Michigan data stays control-absent with blocker named.
-Tyler QA owed per shipped slice (eye-level feel, Deck/phone, kiosk).
+the maintainer QA owed per shipped slice (eye-level feel, Deck/phone, kiosk).

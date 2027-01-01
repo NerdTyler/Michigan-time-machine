@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Barry County BuildingOutlines gap-fill (Tyler: expand search, 2026-12-27).
+"""Barry County BuildingOutlines gap-fill (the maintainer: expand search, 2026-12-27).
 County outlines (Esri deep-learning on 2019 aerial, refined by county) via
 public ArcGIS service discovered in OpenAddresses us/mi/barry.json.
 Only outlines with no polygon overlap vs existing buildings and area>=20 m2

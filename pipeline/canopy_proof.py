@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Canopy coverage proof: modelled tree crowns vs satellite canopy.
 
-Tyler orders 2026-12-28: "make sure trees create the same type of
+the maintainer orders 2026-12-28: "make sure trees create the same type of
 coverage as the sat images" + "and age the same" + "you can
 estimate, but get the sat images accurate with the tree coverage".
 

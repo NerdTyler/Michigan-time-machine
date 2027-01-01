@@ -91,7 +91,7 @@ def main():
     canopy=json.load(open(os.path.join(B,"canopy.json")))
     manifest={
       "band":2,"name":"Next 10 counties (bottom-up: Wayne..St Clair)",
-      "counties":COUNTIES,"county_cap_note":"Tyler 2026-12-29: do the next 10; county 21 not started. St Clair band overlay does not duplicate Port Huron flagship depth (live-synced, never rebaked)",
+      "counties":COUNTIES,"county_cap_note":"the maintainer 2026-12-29: do the next 10; county 21 not started. St Clair band overlay does not duplicate Port Huron flagship depth (live-synced, never rebaked)",
       "bbox":vec.get("bbox_wsen"),"frame":vec.get("frame"),
       "layers":layers,"counts":counts,
       "point_files":vec.get("point_files"),

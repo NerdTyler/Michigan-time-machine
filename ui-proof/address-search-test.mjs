@@ -1,4 +1,4 @@
-// Address search audit (Tyler 2026-12-30: all addresses searchable).
+// Address search audit (the maintainer 2026-12-30: all addresses searchable).
 // Every shipped address point must match its own label under the
 // shipped normalization; sample variant searches scan like the UI.
 import fs from 'fs';

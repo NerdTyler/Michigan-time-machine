@@ -2,7 +2,7 @@
 """Append interiors/statues/events exhibit labels (v0.8.2) to labels.json.
 
 Source: research-landmark-interiors-statues-events.md (44 candidates,
-36 ship-ready, 8 gated). Tyler approved shipping 2026-12-28. S-grade
+36 ship-ready, 8 gated). the maintainer approved shipping 2026-12-28. S-grade
 snippet sources were opened and checked in this lane before publish
 (2026-12-28); label text states only what those sources support.
 Text labels only: no photo/plan/sculpture geometry (rights gated).

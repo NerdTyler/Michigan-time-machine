@@ -647,7 +647,7 @@ Wikipedia model under museum law. Design record:
   never disabled and all kinds are never opened. Signed-event
   export + GitHub are the working submission paths meanwhile,
   and the UI says exactly that.
-- **Review.** Gord is first reviewer, the maintainer (Tyler) is
+- **Review.** Gord is first reviewer, the maintainer (the maintainer) is
   final approver, region stewards as they emerge; no turnaround
   promise until volume exists. Section 1.6 applies unchanged:
   reviewer != author where possible, citations and tiers checked

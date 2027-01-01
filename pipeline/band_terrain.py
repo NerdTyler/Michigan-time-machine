@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Band terrain / canopy / wetlands / weather / water-elevation lane.
 
-Generic south-to-north band builder (Tyler 2026-12-29 "expand the map,
+Generic south-to-north band builder (the maintainer 2026-12-29 "expand the map,
 start from the bottom and work up"; coordinator EXPAND-BOTTOM-UP file).
-Default scope = Band 1 as limited by Tyler 2026-12-29 11:00 ET to TEN
+Default scope = Band 1 as limited by the maintainer 2026-12-29 11:00 ET to TEN
 counties only: Berrien, Cass, St. Joseph, Branch, Hillsdale, Lenawee,
 Monroe, Van Buren, Jackson, Washtenaw (full extents, bbox approx
 lon -86.85..-83.45, lat 41.69..42.55, sparse land tiles). No Wayne /
@@ -89,7 +89,7 @@ TODAY = datetime.date.today().isoformat()
 DEFAULT_COUNTIES = ["Berrien", "Cass", "St. Joseph", "Branch",
                     "Hillsdale", "Lenawee", "Monroe", "Van Buren",
                     "Jackson", "Washtenaw"]
-DEFAULT_BBOX = (-86.85, 41.69, -83.45, 42.55)  # w,s,e,n (Tyler limit)
+DEFAULT_BBOX = (-86.85, 41.69, -83.45, 42.55)  # w,s,e,n (the maintainer limit)
 
 # GHCN anchors for the 10 counties: long-record, geographically spread,
 # chosen from ghcnd-stations/inventory filtered to the band bbox
@@ -818,7 +818,7 @@ def canopy_audit(band, out_tiles):
     tile (forest) and tile whose mean is closest to 8% (farm-belt). Target = mean TCC of
     a fresh 256x256 TCC export over the 2 km box; modelled = seeded
     TCC-weighted placement (canopy_proof.place_to_target) crown-union
-    coverage. Ratio must land 0.9-1.1 (Tyler coverage law).
+    coverage. Ratio must land 0.9-1.1 (the maintainer coverage law).
     """
     from canopy_proof import place_to_target
     # Town centres are GHCN station coordinates (documented

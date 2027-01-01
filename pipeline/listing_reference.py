@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Aggregate realtor/listing exterior reference -> facade + yard-tree layer.
 
-Tyler order 2026-12-27: realtor pages may be used especially for outside
+the maintainer order 2026-12-27: realtor pages may be used especially for outside
 images and tree placement. This pipeline uses only aggregate, town-level
 patterns recorded in research-listing-reference.md. It stores no listing
 address, photo, copy, price, agent, owner, interior, or floorplan data.

@@ -1,6 +1,6 @@
 # Time Machine — Wikipedia-style regions + cleanup, 2026-12-28
 
-Tyler order (2026-12-28 14:09 ET): "i want people to be able to make
+the maintainer order (2026-12-28 14:09 ET): "i want people to be able to make
 a region from nothing, or go through and clean things up based on
 their own knowledge so we have a sort of wikipedia thing going on"
 
@@ -96,17 +96,17 @@ provenance, confidence tiers, peer review, corrections/appeals).
      site/contributing.md sync.
   4. Version bump, validate, private scan, package, deploy proven
      route, live-verify.
-- Tyler decisions owed: (1) Nostr proposal event kind (replaceable
+- the maintainer decisions owed: (1) Nostr proposal event kind (replaceable
   30000-range vs regular) + relay write policy; (2) review staffing
   / queue turnaround; (3) region creation approval before scaffold
   (current s8 reading) vs only before publish.
 
-## Tyler decisions (2026-12-28 14:13 ET, approved Gord recommendations)
+## the maintainer decisions (2026-12-28 14:13 ET, approved Gord recommendations)
 1. Proposal events: append-only regular Nostr events (immutable edit
    history), exact kind chosen in phase 2 avoiding Argutus collisions;
    relay writes open to signed identities, rate-limited, review queue
    is the gate.
-2. Review: maintainer (Tyler) final approver, Gord first reviewer,
+2. Review: maintainer (the maintainer) final approver, Gord first reviewer,
    region stewards as they emerge; no turnaround promise yet.
 3. Region approval at PUBLISH gate only, not scaffold — anyone can
    start a region; nothing goes live without review.
@@ -119,8 +119,8 @@ disable whitelist.
 ## Phase 2 claim (2026-12-28 ~14:21 ET)
 REGION-CONTROLS completion marker present (v0.4.0 LIVE). Wiki
 phase 2 lane CLAIMS site/index.html now; parity lane queues behind.
-Tyler decisions applied: append-only regular proposal events,
-relay writes open signed+rate-limited, Tyler final/Gord first
+the maintainer decisions applied: append-only regular proposal events,
+relay writes open signed+rate-limited, the maintainer final/Gord first
 review, publish-gate region approval. Ship target v0.5.0.
 
 ## Phase 2 COMPLETE 2026-12-28 ~14:35 ET — v0.5.0 LIVE, index RELEASED
@@ -155,6 +155,6 @@ contributing 1.3.0 live, manifest 0.5.0 counts, zip range 206,
 siblings games 200 / Port Huron 1.0.91 unchanged. Screenshots NOT
 taken (renderer blocked, as before).
 INDEX CLAIM RELEASED — parity lane may claim site/index.html.
-Tyler QA owed: Improve/Create forms desktop/Deck/phone, D-pad
+the maintainer QA owed: Improve/Create forms desktop/Deck/phone, D-pad
 right, sign with his extension (expect honest relay refusal +
 signed download until proposal relay exists), GitHub issue path.

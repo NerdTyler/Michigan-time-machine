@@ -1,6 +1,6 @@
 # Expand bottom-up, 2026-12-29
 
-Tyler order 2026-12-29 10:59 ET: "expand the map, start from
+the maintainer order 2026-12-29 10:59 ET: "expand the map, start from
 the bottom and work up"
 
 Statewide accurate Michigan built south-to-north in bands:
@@ -42,7 +42,7 @@ Phase log:
   elev_m/elev_src, addresses a/lon/lat, pois/places/signage points,
   dem tiles uint16, canopy TCC grid, weather stations.
   Existing-region canopy+water renderer upgrade folds into B1 ship.
-- 2026-12-29 11:00 ET TYLER LIMIT: "do 10 counties for right now
+- 2026-12-29 11:00 ET MAINTAINER LIMIT: "do 10 counties for right now
   only". Cap = 10 NEW counties, existing detail counties excluded.
   THE 10: southern tier Berrien, Cass, St Joseph, Branch,
   Hillsdale, Lenawee, Monroe (7) + next row west-to-east
@@ -92,5 +92,5 @@ Phase log:
   the Michigan Time Machine game page. Validate/wiring/bands/
   roofs/drape/controls/transport/wiki/canopy/water/parity-runtime
   tests ALL OK before packaging.
-  Index claim RELEASED. Expansion STOPPED at Tyler's 10-county cap.
+  Index claim RELEASED. Expansion STOPPED at the maintainer's 10-county cap.
   Wayne/county 11 was not started.

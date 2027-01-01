@@ -18,7 +18,7 @@ museum use remain the maintainer's decision.
 
 ---
 
-## Bottom line for Tyler's pay-once decision gate
+## Bottom line for the maintainer's pay-once decision gate
 
 1. **The first pre-1998 epoch probably costs $0, not a purchase.** Michigan had
    statewide NAPP flights initiated in **1992 and 1998** [search snippet only,
@@ -72,7 +72,7 @@ museum use remain the maintainer's decision.
   is at ers.cr.usgs.gov/register [search snippet only].
   https://hddsexplorer.usgs.gov/help
 - No account was created for this research, per instructions. Creating the
-  free account is a Tyler step (or an explicitly authorised later step).
+  free account is a the maintainer step (or an explicitly authorised later step).
 
 ### 1.2 What is free vs. what costs money [all verified page text]
 
@@ -418,7 +418,7 @@ https://historicalsite.org/articles/find-old-maps-aerial-photos-property.html
 — unconfirmed against NETR's own table, and per-selected-area (not
 per-frame), so it does not map onto bbox tiling anyway. Subscriptions are
 recurring/auto-renewing per the terms [verified page text] — the opposite
-of Tyler's pay-once gate.
+of the maintainer's pay-once gate.
 
 **Verdict: free watermarked viewing is useful for scouting which years
 exist over a town; the licence forbids redistribution/display, so nothing
@@ -483,7 +483,7 @@ Multi-epoch illustration [estimated]: three early county epochs
 (e.g. 1938 + 1960s + 1970s) at 1:20,000 full-bbox = 867 frames =
 **$26,010 at $30** or **$11,271 at $13**, before any bulk discount
 (USDA: "Quantity discounts upon eligibility" [verified page text]; MSU bulk
-by enquiry). That is the number Tyler's gate is really deciding.
+by enquiry). That is the number the maintainer's gate is really deciding.
 
 ### 4.2 Town-centre-only scenarios [estimated]
 
@@ -518,9 +518,9 @@ full-bbox early epochs.
 
 ---
 
-## 5. Recommendation options for Tyler
+## 5. Recommendation options for the maintainer
 
-**Option A — $0, do first regardless:** Tyler creates the free ERS account;
+**Option A — $0, do first regardless:** the maintainer creates the free ERS account;
 pull the **1992–93 DOQ quarter-quads (99 tiles)** for the bbox and check
 each tile's acquisition date, plus **NHAP 1980s** frames (B/W + CIR) and
 any free 1,000 dpi single frames. Ships clean under public domain with
@@ -536,7 +536,7 @@ written redistribution permission. Modelled ground stays labelled between
 towns.
 
 **Option C — full-bbox early epoch, $3,757–$8,670/epoch [estimated]:**
-only if Tyler wants a true wall-to-wall pre-1980 ground layer. USDA route
+only if the maintainer wants a true wall-to-wall pre-1980 ground layer. USDA route
 first (cheapest published scan, federal source); MSU bulk quote as the
 comparison (ask Nick Weil for county years, scale, dpi, bulk price, and
 licence in one email). At 1:12,000–1:14,400 county scales this balloons to

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""County address points for Delton region (Tyler: expand search, 2026-12-27).
+"""County address points for Delton region (the maintainer: expand search, 2026-12-27).
 
 Sources (public county GIS services, discovered via OpenAddresses source
 registry sources/us/mi/{barry,allegan,kalamazoo}.json):

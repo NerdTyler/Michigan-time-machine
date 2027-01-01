@@ -1,6 +1,6 @@
 # Statewide Michigan Time Machine — architecture design
 
-Tyler order 2026-12-28 20:55 ET: "no, make all of michigan
+the maintainer order 2026-12-28 20:55 ET: "no, make all of michigan
 accurate, this is an entire map of the state".
 Rules: CONTRIBUTING.md v1.3.0. Checkpoint: STATEWIDE-2026-12-28.md.
 Status: PHASE 1 DESIGN (no site/index edits; roofs + Hastings lanes
@@ -88,7 +88,7 @@ Empty tiles (open lake) are absent from index, not zero-filled.
   Michigan_NAPP_1998, Michigan_NAIP_2005/06/09/10/12/14 (already
   wired in detail region), same chunk geometry statewide.
   Pre-1998: 1992-93 USGS DOQ/NAPP likely $0 behind free ERS
-  account = Tyler step; MSU $30/frame licence unpublished = do
+  account = the maintainer step; MSU $30/frame licence unpublished = do
   not ship. Nothing bought, no accounts created by agents.
 - **Vector base**: Census TIGER (public domain) roads primary/
   secondary + local (addrfeat carries geometry+ranges), areawater,
@@ -166,7 +166,7 @@ visibility/uniform, not full rebuilds, where feasible.
   origin + TM frame; detail regions unchanged on top.
   Gate: drape registration test, frame roundtrip test, validate,
   wiring, controls/transport/wiki/labels/roofs regression, private
-  scan, version/zip/deploy/live-verify, Tyler QA Detroit/UP/TC.
+  scan, version/zip/deploy/live-verify, the maintainer QA Detroit/UP/TC.
 - **S2** Statewide roads/rail/water/places vector tiles (8 km).
   Gate: counts vs TIGER source, era gating test, same ship gate.
 - **S3** Statewide buildings tiled (4 km, OSM+MS dedupe, pitched
@@ -179,7 +179,7 @@ Detail regions/landmarks/labels/tours deepen continuously via
 wiki contributor model; Port Huron flagship specific love first
 for bespoke work.
 
-## 10. Open decisions for Tyler
+## 10. Open decisions for the maintainer
 
 1. Direct service streaming vs ThinkPad cache-through for aerial/
    DEM tiles (bandwidth vs home-uplink load).

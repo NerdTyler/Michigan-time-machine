@@ -1,6 +1,6 @@
 # Expand next 10 counties, 2026-12-29
 
-Tyler order 2026-12-29 12:59 ET: "Do the next 10"
+the maintainer order 2026-12-29 12:59 ET: "Do the next 10"
 
 Bottom-up continuation after v1.0.0 southern 10 (Berrien, Cass,
 St Joseph, Branch, Hillsdale, Lenawee, Monroe, Van Buren,

@@ -11,7 +11,7 @@
   Licence: federal public data, attribution to USFS; pin exact
   vintage baked (proof used time request for 2021).
 - NAIP aerial (already shipped/streamed) is the visual reference
-  Tyler named; TCC is derived from Landsat-class imagery and is
+  the maintainer named; TCC is derived from Landsat-class imagery and is
   the auditable coverage fraction. NDVI from NAIP 4-band is a
   finer placement refinement, not the coverage authority.
 

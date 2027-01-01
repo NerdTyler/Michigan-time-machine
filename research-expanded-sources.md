@@ -274,7 +274,7 @@ FileGDB/SHP/GeoPKG/GeoJSON/CSV:
   license; Allegan county GIS license; Kalamazoo parcel situs
   centroids, labelled). No statewide layer will replace those.
 
-## 5. Recommended acquisition order (for Tyler's call, nothing bought)
+## 5. Recommended acquisition order (for the maintainer's call, nothing bought)
 
 1. **Free now**: LOC Sanborn Plainwell/Otsego/Richland (+Augusta
    fringe) via loc.gov JSON/IIIF; verify Delton/Martin/etc. absence

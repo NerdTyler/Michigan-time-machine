@@ -1,6 +1,6 @@
 # Expand band 3 next 10, 2026-12-30
 
-Tyler order 2026-12-30 13:23 ET: "do it" (next 10 counties).
+the maintainer order 2026-12-30 13:23 ET: "do it" (next 10 counties).
 Exact 10: Clinton, Shiawassee, Genesee, Lapeer, Muskegon,
 Montcalm, Gratiot, Sanilac, Saginaw, Newaygo. Verify against
 coverage before bake; full parity band1/2 standard; ship live;
@@ -15,7 +15,7 @@ Phase log:
   26121, Montcalm 26117, Gratiot 26057, Sanilac 26151, Saginaw
   26145, Newaygo 26123. Bbox approx -86.40,42.78,-82.40,43.90.
   County 31 NOT started. Library of Michigan queued, not used.
-- 2026-12-30 13:24 ET TYLER: "make sure all addresses are
+- 2026-12-30 13:24 ET MAINTAINER: "make sure all addresses are
   searchable" folded into band3 ship. Baseline audit: detail
   53,553 + band1 28,337 + band2 206,888 address points, ranges
   20,168+93,853+282,037; current search is exact substring
@@ -39,7 +39,7 @@ Phase log:
   1896-, Owosso 1896-, Saginaw 1898-, Flint 1948-...);
   landmarks/labels 40/40 (29 documented/10 bracketed/1 estimated,
   22 gated flags, tour proposal not wired).
-  ADDRESS SEARCH (Tyler 13:24): normalized token search detail+
+  ADDRESS SEARCH (the maintainer 13:24): normalized token search detail+
   bands (abbrev/directional/ZIP/city variants, PO Box + rural
   route tokens), exact ranking, lazy index async re-run.
   Audit ui-proof/address-search-test.mjs ALL OK: indexed/total

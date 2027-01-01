@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Expand OSM layers into the Kalamazoo County + Battle Creek rectangle.
 
-Tyler 2026-12-28: "add kalamazoo county" / "i want kalamazoo and battle
+the maintainer 2026-12-28: "add kalamazoo county" / "i want kalamazoo and battle
 creek added". Append-only merge: existing v0.1.4 records are never
 rewritten (origin/frame unchanged, so existing coordinates stay
 identical); new elements dedupe by src_id (+ first point/length for

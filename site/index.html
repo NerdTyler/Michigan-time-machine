@@ -172,7 +172,7 @@
  <div id="wikcard">
   <button id="wikclose" aria-label="Close contribute panel">Close</button>
   <h2 id="wiktitle">Contribute — Wikipedia-style, museum-grade</h2>
-  <p>Clean up a place from your own local knowledge, or start a whole new region from nothing. Proposals are signed records that enter a review queue — nothing publishes itself. Local knowledge is <b>oral-history tier</b>: named contributor, basis stated, never silently documented. Review: Gord first, Tyler final approver. Rules: <a href="contributing.md">contributor rules v1.3.0</a>.</p>
+  <p>Clean up a place from your own local knowledge, or start a whole new region from nothing. Proposals are signed records that enter a review queue — nothing publishes itself. Local knowledge is <b>oral-history tier</b>: named contributor, basis stated, never silently documented. Review: Gord first, the maintainer final approver. Rules: <a href="contributing.md">contributor rules v1.3.0</a>.</p>
   <div class="row"><button id="wikTabImprove">Improve a place</button><button id="wikTabCreate">Create a region</button></div>
   <div id="wikImprove">
    <h3>Improve this place</h3>
@@ -292,7 +292,7 @@ const eraShare=y=>{for(let i=1;i<ERA_CDF.length;i++){const[a,fa]=ERA_CDF[i-1],[b
 const hashU=(x,z)=>{let h=Math.imul(Math.round(x*10),374761393)^Math.imul(Math.round(z*10),668265263);h=Math.imul(h^(h>>>13),1274126177);return((h^(h>>>16))>>>0)/4294967296};
 const stockVisible=(x,z,y)=>hashU(x,z)<eraShare(y);
 // ROOFS-BEGIN pure geometry (no THREE): pitched roofs, estimated archetype
-// form where roof form is not documented. Tyler QA 2026-12-28: generic
+// form where roof form is not documented. the maintainer QA 2026-12-28: generic
 // buildings had flat caps only. Gable/hip over the oriented bounding box
 // for rectangular footprints; hip-tent over the actual polygon for
 // irregular footprints; flat retained where flat is right.
@@ -621,7 +621,7 @@ function updateAerial(){
    key=c.file+(epoch?'@'+epoch[0]:'');
   if(want&&d<4200&&!aerialMeshes.has(key)){
    // Drape on the DEM: ~42 m vertex spacing matches the 40 m DEM grid
-   // (Tyler QA 2026-12-28), +0.18 m offset above terrain. Era epoch
+   // (the maintainer QA 2026-12-28), +0.18 m offset above terrain. Era epoch
    // chunks share this geometry. PH extension view stays flat by design.
    const segX=Math.max(16,Math.min(56,Math.ceil(c.w/42))),segZ=Math.max(16,Math.min(56,Math.ceil(c.h/42)));
    const geo=new THREE.PlaneGeometry(c.w,c.h,segX,segZ);geo.rotateX(-Math.PI/2);
@@ -696,7 +696,7 @@ async function load(){
  const W=dem?dem.nx*dem.dx:55000,D=dem?dem.nz*dem.dz:59000;
  const cxT=dem?dem.x0+W/2:0,czT=dem?dem.z0+D/2:0;
  // ~150 m terrain vertex spacing (was ~247x368 m) so the terrain mesh
- // itself tracks the DEM the aerial drapes on (Tyler QA 2026-12-28).
+ // itself tracks the DEM the aerial drapes on (the maintainer QA 2026-12-28).
  const tg=new THREE.PlaneGeometry(W,D,dem?Math.min(420,Math.round(W/150)):1,dem?Math.min(420,Math.round(D/150)):1);tg.rotateX(-Math.PI/2);
  if(dem){const pa=tg.attributes.position;for(let i=0;i<pa.count;i++)pa.setY(i,groundHeight(cxT+pa.getX(i),czT+pa.getZ(i)));tg.computeVertexNormals()}
  const terrain=new THREE.Mesh(tg,new THREE.MeshLambertMaterial({color:0x6f9a52}));
@@ -1209,7 +1209,7 @@ requestAnimationFrame(frame);load();
 // ---------- Wikipedia-style contribute (rules v1.3.0) ----------
 // Improve a place from local knowledge, or create a region from
 // nothing. Proposals match pipeline/proposal_schema.json and enter a
-// review queue (Gord first reviewer, Tyler final approver); nothing
+// review queue (Gord first reviewer, the maintainer final approver); nothing
 // publishes itself. Local knowledge = oral-history tier, never
 // silently documented. Nostr proposals are append-only regular
 // events, kind 1837 (Michigan statehood year; regular range, no
@@ -1304,7 +1304,7 @@ function buildProposal(){
  wikiProposal=p;wikiSigned=null;
  wikEl('wikjson').value=JSON.stringify(p,null,1);
  const title=encodeURIComponent('[proposal] '+p.target.label+' ('+p.kind+', '+p.confidence_tier+')');
- const body=encodeURIComponent('Time Machine improvement proposal (rules v1.3.0). Review queue: Gord first, Tyler final.\n\n```json\n'+JSON.stringify(p,null,1)+'\n```');
+ const body=encodeURIComponent('Time Machine improvement proposal (rules v1.3.0). Review queue: Gord first, the maintainer final.\n\n```json\n'+JSON.stringify(p,null,1)+'\n```');
  wikEl('wikGithubLink').href='https://github.com/NerdTyler/Michigan-time-machine/issues/new?title='+title+'&body='+body;
  wikEl('wikmsg').textContent='Proposal built and valid against the schema rules. It is NOT submitted yet — use GitHub issue, download the JSON, or sign with your Nostr extension.';
  return p}
@@ -1336,7 +1336,7 @@ async function wikiSignPublish(){
    ws.onerror=()=>fin(['error','websocket error']);
    setTimeout(()=>fin(['timeout','no relay answer in 8s']),8000)});
   if(ok[0]==='accepted')
-   wikEl('wikmsg').textContent='Published to '+WIKI_RELAY+' (kind '+WIKI_KIND+', event '+ev.id.slice(0,12)+'…). It now sits in the review queue — Gord first reviewer, Tyler final approver. Nothing publishes to the map without review.';
+   wikEl('wikmsg').textContent='Published to '+WIKI_RELAY+' (kind '+WIKI_KIND+', event '+ev.id.slice(0,12)+'…). It now sits in the review queue — Gord first reviewer, the maintainer final approver. Nothing publishes to the map without review.';
   else{
    wikEl('wikmsg').textContent='Signed, but the relay did not accept it ('+ok[0]+(ok[1]?': '+ok[1]:'')+'). relay.argutus.party writes are whitelist-only today and cannot exempt one kind, so this path is gated — your signed event is downloading now; attach it to a GitHub issue or keep it for the queue. Nothing was submitted to the map.';
    wikiDownload(ev,p.id+'-signed-event.json')}

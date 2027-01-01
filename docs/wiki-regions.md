@@ -1,6 +1,6 @@
 # Wikipedia-style regions and local-knowledge cleanup
 
-Design record, 2026-12-28. Tyler's order: "i want people to be able
+Design record, 2026-12-28. the maintainer's order: "i want people to be able
 to make a region from nothing, or go through and clean things up
 based on their own knowledge so we have a sort of wikipedia thing
 going on."
@@ -16,7 +16,7 @@ CONTRIBUTING conflict, CONTRIBUTING wins until amended.
 
 One Time Machine. Port Huron is the flagship region and gets
 specific love (bespoke depth, hero models, interiors, era detail
-concentrate there first — Tyler, 2026-12-28). Michigan regions are
+concentrate there first — the maintainer, 2026-12-28). Michigan regions are
 the extension for people outside Port Huron: broader coverage, same
 engine, same UI, same laws, detail follows attention. The
 Wikipedia model is how the extension grows: anyone — a person or
@@ -138,7 +138,7 @@ Two submission paths, one review queue:
    contributor's own key, using Argutus login / signer patterns.
    Signing happens in the contributor's signer (extension/bunker/
    Argutus app) — the Time Machine page never asks a visitor to
-   paste an nsec into a form. (Tyler's existing Argutus ruling
+   paste an nsec into a form. (the maintainer's existing Argutus ruling
    about nsec paste on his own sites is his; this design does not
    extend it to a public museum surface, and prefers
    extension/bunker signing.) The event content is the proposal
@@ -149,7 +149,7 @@ Two submission paths, one review queue:
      30000 range fits "edit with history", with `d` tag =
      proposal id; a regular kind fits "append-only log"). Either
      works with the schema; the queue reader must match the
-     choice. Recorded as a Tyler decision owed in the checkpoint.
+     choice. Recorded as a the maintainer decision owed in the checkpoint.
 2. **GitHub path** (the package/code path). Region scaffolds,
    pipeline changes, override tables, and proposal JSON files go
    through pull requests to the project repos
@@ -227,7 +227,7 @@ CONTRIBUTING 2.12).
 
 ## 6. Port Huron flagship rule
 
-Detail budget is finite and Tyler has ruled where it concentrates:
+Detail budget is finite and the maintainer has ruled where it concentrates:
 Port Huron gets specific love. Concretely for contributors:
 
 - New bespoke/hero/interior work defaults to Port Huron first.
@@ -264,7 +264,7 @@ D-pad right), proposal builder mirroring the validator, NIP-07
 signer signing, signed-event export, GitHub issue path,
 CONTRIBUTING v1.3.0 section 15.
 
-## 8. Decisions (Tyler, 2026-12-28 14:13 ET — approved)
+## 8. Decisions (the maintainer, 2026-12-28 14:13 ET — approved)
 
 1. Proposal events are **append-only regular Nostr events, kind
    1837** (project-local, Michigan statehood year; regular range
@@ -281,7 +281,7 @@ CONTRIBUTING v1.3.0 section 15.
    maintainer infrastructure decision. Until then signed-event
    export + GitHub issue/PR are the working paths and the UI
    says so plainly.
-2. Review: Gord first reviewer, maintainer (Tyler) final
+2. Review: Gord first reviewer, maintainer (the maintainer) final
    approver, region stewards as they emerge; no turnaround
    promise until volume exists.
 3. Region approval at the **publish gate only**: anyone may

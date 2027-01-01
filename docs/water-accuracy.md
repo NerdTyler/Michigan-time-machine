@@ -1,4 +1,4 @@
-# Water accuracy — design (Tyler 2026-12-28 21:12 ET)
+# Water accuracy — design (the maintainer 2026-12-28 21:12 ET)
 
 "make sure the water is accurately represented"
 Rules: CONTRIBUTING.md v1.3.0. Checkpoint: WATER-2026-12-28.md.
@@ -42,7 +42,7 @@ shipped 5,007 records (2,259 polygons, 2,748 lines, 1,491 named,
   249.2-288.9, Gun River 212.7-227.5. Render error at the
   Kalamazoo's low end +60.8 m, at its head -30.2 m.
 
-Tyler's eye is right: Delton-area lakes are buried, Gun Lake
+the maintainer's eye is right: Delton-area lakes are buried, Gun Lake
 floats a 35 m slab, rivers are wrong everywhere except where
 terrain crosses 261.2 m.
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ship Underground Railroad Memorial label (v0.8.3), labels 84->85.
 
-Tyler 2026-12-28: "Underground Railroad didnt happen?" The v0.8.2 gate
+the maintainer 2026-12-28: "Underground Railroad didnt happen?" The v0.8.2 gate
 was the memorial's dedication-date conflict (1993 vs 1994), not the
 history. Resolution 2026-12-28: the bronze plaque itself is dated
 1993 (transcribed in Harriet Tubman Monuments, Contemporary Monuments

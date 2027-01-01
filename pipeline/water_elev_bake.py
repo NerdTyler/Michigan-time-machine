@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""W1 water elevation bake for existing detail region (Tyler 2026-12-28
+"""W1 water elevation bake for existing detail region (the maintainer 2026-12-28
 water accuracy; folds into bottom-up band ship 2026-12-29).
 Adds elev_m/elev_src (polygon), elev_profile/width_m (lines), kind2
 to every water tile record. DEM-median estimated tier, labelled.
